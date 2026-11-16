@@ -67,6 +67,7 @@ def main():
     if os.geteuid() == 0:
         for f in [EVAL_HOME / "summarize.py", EVAL_HOME / "tasks", *(EVAL_HOME / "tasks").iterdir()]:
             shutil.chown(f, EVAL_USER, EVAL_USER)
+    bad = []
     for name in names:
         dst = out / f"{name}.jsonl"
         if dst.exists():
@@ -83,6 +84,8 @@ def main():
             cmd += ["--seed", str(SEED)]
         if "ids" in t:
             ids = (REPO / t["ids"]).read_text().split()
+            if a.quick:  # inspect refuses --sample-id with --limit
+                ids = ids[:5]
             cmd += ["--sample-id", ",".join(ids)]
         for k, v in t.get("args", {}).items():
             cmd += ["-T", f"{k}={v}"]
@@ -90,7 +93,7 @@ def main():
             cmd += ["--epochs", str(t["epochs"])]
         if t.get("shuffle"):
             cmd += ["--sample-shuffle", str(SEED)]
-        lim = 5 if a.quick else t.get("limit")
+        lim = None if "ids" in t else 5 if a.quick else t.get("limit")
         if lim:
             cmd += ["--limit", str(lim)]
         start = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
@@ -100,6 +103,7 @@ def main():
         if r.returncode != 0 or not logs:
             print(f"{name}: FAILED\n{(r.stderr or r.stdout)[-2000:]}", flush=True)
             man["tests"][name] = {"status": "failed", "started": start}
+            bad.append(f"{name}: failed")
             mf.write_text(json.dumps(man, indent=1)); continue
         s = as_user(f".venv/bin/python summarize.py {shlex.quote(str(logs[-1]))}", {})
         if s.returncode != 0:
@@ -114,8 +118,16 @@ def main():
         mf.write_text(json.dumps(man, indent=1))
         rows = [json.loads(l) for l in lines[:-1]]
         sc = [x["score"] for x in rows if x["score"] is not None]
+        errs = sum(1 for x in rows if x.get("error"))
+        if errs:
+            bad.append(f"{name}: {errs} of {len(rows)} samples errored")
         print(f"{name}: {run['status']}, {len(rows)} samples, mean {sum(sc) / max(len(sc), 1):.3f}, "
               f"{sum(x['output_tokens'] or 0 for x in rows):,} output tokens", flush=True)
+    if bad:
+        print("PROBLEMS:\n  " + "\n  ".join(bad), flush=True)
+        # a quick check is a wiring check: any failure or errored sample fails it
+        if a.quick:
+            sys.exit(1)
 
 
 if __name__ == "__main__":
