@@ -42,6 +42,7 @@ def main():
     p.add_argument("--timeout", type=int, default=7200, help="seconds per request")
     p.add_argument("--note", default="")
     p.add_argument("--quick", action="store_true")
+    p.add_argument("--sample-ids", help="rerun only these samples (comma list; one test via --only), e.g. ones that timed out")
     a = p.parse_args()
     if not EVAL_USER:
         sys.exit("set EVAL_USER (the unprivileged account that owns the Inspect venv)")
@@ -87,13 +88,15 @@ def main():
             if a.quick:  # inspect refuses --sample-id with --limit
                 ids = ids[:5]
             cmd += ["--sample-id", ",".join(ids)]
+        if a.sample_ids:
+            cmd += ["--sample-id", a.sample_ids]
         for k, v in t.get("args", {}).items():
             cmd += ["-T", f"{k}={v}"]
         if "epochs" in t:
             cmd += ["--epochs", str(t["epochs"])]
         if t.get("shuffle"):
             cmd += ["--sample-shuffle", str(SEED)]
-        lim = None if "ids" in t else 5 if a.quick else t.get("limit")
+        lim = None if "ids" in t or a.sample_ids else 5 if a.quick else t.get("limit")
         if lim:
             cmd += ["--limit", str(lim)]
         start = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
