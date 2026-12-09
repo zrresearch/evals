@@ -1,0 +1,40 @@
+{
+ "label": "ornith-122b-lsb-v3c-q-gpqa-h",
+ "model": "Ornith-1.5-122B-lsb-v3c",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-int2 (coordinator 2026-12-09): Ornith final candidate v3c = Ornith-122B-lsb-v2a-mtp (v2a + MTP draft head), engine lsb/r4-int2 33eef8d (R4-R6 E0 speed defaults, R4-A drafting, R4-C1 kv8, R4-C2 proportional saves) native server, NEMOTRON_KV8=1, drafts on, NEMOTRON_SHARED_STREAMS=1, gqa, 256K window, 4 streams, request timeout 21600 s. Second queue (coordinator 2026-12-09): gpqa, ifeval, bfcl_live, bfcl_multi_turn on v3c itself, so all 8 Tier 2 tests are on the build, not borrowed from the r4-kv kv8 subset. gpqa split by sample ids (coordinator 2026-12-09, as R4-A did): part h = the ids evals/v3c-gpqa-claims.json lists under h, claimed from the end of the dataset order while spark-main runs the whole set from the front; merged with mergesamples.py into ornith-122b-lsb-v3c-q-gpqa-m. Host spark-max: spark-max serves Ornith-122B-lsb-v2a WITHOUT the draft head (no space for v2a-mtp; drafts are class D, greedy hash 416d09e375ae equal to the drafted hosts'), tf-r4int2 binary copied from the spark-main build.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "gpqa": {
+   "status": "cancelled",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8305084745762712,
+     "stderr": 0.049264267709845745
+    }
+   },
+   "started": "2026-12-09T20:53:53+00:00",
+   "completed": "2026-12-09T23:41:41+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-09T20-53-53-00-00_gpqa-diamond_DfKbNXPvcszxzJVMQdDyXD.eval",
+   "request_seed": 2026
+  }
+ }
+}

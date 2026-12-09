@@ -1,0 +1,41 @@
+{
+ "label": "ornith-122b-lsb-v3c-q-ruler",
+ "model": "Ornith-1.5-122B-lsb-v3c",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-int2 (coordinator 2026-12-09): Ornith final candidate v3c = Ornith-122B-lsb-v2a-mtp (v2a + MTP draft head), engine lsb/r4-int2 33eef8d (R4-R6 E0 speed defaults, R4-A drafting, R4-C1 kv8, R4-C2 proportional saves) native server, NEMOTRON_KV8=1, drafts on, NEMOTRON_SHARED_STREAMS=1, gqa, 256K window, 4 streams, request timeout 21600 s. RULER on spark-shark (coordinator 2026-12-09, option a: aime could not be split by id, Inspect runs its 4 epochs epoch-major): the first RULER with kv8 and drafts together; R4-C's kv8 RULER ran without drafts, R4-A's drafted RULER with bf16 caches. Build ornith-v3c (Ornith-122B-lsb-v2a-mtp, engine tf-r4int2, 4 streams) on spark-shark. Job v3c-ruler.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.95,
+     "stderr": 0.0245207223136842
+    }
+   },
+   "started": "2026-12-09T16:41:43+00:00",
+   "completed": "2026-12-09T20:12:16+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-09T16-41-43-00-00_ruler_YLcDaWDX39R9PKvdeFqzeM.eval",
+   "request_seed": 2026
+  }
+ }
+}

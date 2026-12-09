@@ -1,0 +1,9 @@
+{"id": "rec0VuKUjt1SZ7NYv", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1400, "input_tokens": 180, "seconds": 65.7, "limit": null}
+{"id": "rec1oj2DveQWl9Rpw", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 10111, "input_tokens": 203, "seconds": 585.4, "limit": null}
+{"id": "rec32C1ZEapBnCC0E", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 705, "input_tokens": 253, "seconds": 50.7, "limit": null}
+{"id": "rec47oNPXudlTIk4y", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 6715, "input_tokens": 294, "seconds": 690.7, "limit": null}
+{"id": "recYOzCsevNz61Lyn", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8919, "input_tokens": 324, "seconds": 597.7, "limit": null}
+{"id": "recYt8xx80OTyDsL0", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1700, "input_tokens": 180, "seconds": 101.9, "limit": null}
+{"id": "recZ13cwgDQf9jRd9", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 270, "seconds": 2259.1, "limit": null}
+{"id": "recZSGUkn56v9kEp1", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 26844, "input_tokens": 218, "seconds": 1881.8, "limit": null}
+{"id": "recZWeueB7lSPR6wN", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 246, "seconds": 2275.6, "limit": null}

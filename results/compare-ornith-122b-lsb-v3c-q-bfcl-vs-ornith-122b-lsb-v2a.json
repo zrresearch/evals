@@ -1,0 +1,36 @@
+{
+ "bfcl_live": {
+  "items": 200,
+  "a": 0.805,
+  "b": 0.815,
+  "diff": -0.01,
+  "ci95": [
+   -0.04,
+   0.02
+  ],
+  "a_better": 3,
+  "b_better": 5,
+  "p_sign": 0.7265625,
+  "median_output_tokens": [
+   186.5,
+   190.0
+  ]
+ },
+ "bfcl_multi_turn": {
+  "items": 100,
+  "a": 0.77,
+  "b": 0.74,
+  "diff": 0.03,
+  "ci95": [
+   -0.03,
+   0.09
+  ],
+  "a_better": 6,
+  "b_better": 3,
+  "p_sign": 0.5078125,
+  "median_output_tokens": [
+   1937.5,
+   1927.0
+  ]
+ }
+}

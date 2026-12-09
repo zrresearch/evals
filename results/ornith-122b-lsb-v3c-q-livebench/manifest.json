@@ -1,0 +1,38 @@
+{
+ "label": "ornith-122b-lsb-v3c-q-livebench",
+ "model": "Ornith-1.5-122B-lsb-v3c",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-int2 (coordinator 2026-12-09): Ornith final candidate v3c = Ornith-122B-lsb-v2a-mtp (v2a + MTP draft head), engine lsb/r4-int2 33eef8d (R4-R6 E0 speed defaults, R4-A drafting, R4-C1 kv8, R4-C2 proportional saves) native server, NEMOTRON_KV8=1, drafts on, NEMOTRON_SHARED_STREAMS=1, gqa, 256K window, 4 streams, request timeout 21600 s. Rest of its full Tier 2; the kv8 subset (gpqa/ifeval/bfcl) and RULER come from other runs. Build ornith-v3c (Ornith-122B-lsb-v2a-mtp, engine tf-r4int2, 4 streams) on spark-pny2. Job v3c-livebench.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.734375,
+     "livebench": 0.734375
+    }
+   },
+   "started": "2026-12-09T15:58:01+00:00",
+   "completed": "2026-12-09T19:36:26+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-09T15-58-01-00-00_livebench_2svdfoX5DdXc9bp9iHvFzF.eval",
+   "request_seed": 2026
+  }
+ }
+}
