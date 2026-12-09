@@ -1,0 +1,284 @@
+{
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v2",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "bolt-74b-lsb-v2",
+ "note": "learning-spark-builds R2-A v2, paired Tier 2 subset B (gpqa, ifeval, bfcl_live, bfcl_multi_turn) vs the v1 Tier 2. TensorFold lsb c281615 native server, NEMOTRON_SHARED_STREAMS=1 (E0), no drafts, 256K window, request timeout 21600 s (suite default 7200). Build bolt-v2 (Bolt-74B-lsb-v2, engine tf-v2, 4 streams) on spark-ascent. Job bolt-v2-gpqa.",
+ "concurrency": [
+  4
+ ],
+ "parts": [
+  "bolt-74b-lsb-v2-q-gpqa",
+  "bolt-74b-lsb-v2-q-ifeval",
+  "bolt-74b-lsb-v2-q-bfcl",
+  "bolt-74b-lsb-v2-q-ruler",
+  "bolt-74b-lsb-v2-q-mmlu",
+  "bolt-74b-lsb-v2-q-aime",
+  "bolt-74b-lsb-v2-q-livebench"
+ ],
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8282828282828283,
+     "stderr": 0.026869716187429872
+    }
+   },
+   "started": "2026-12-07T01:50:31+00:00",
+   "completed": "2026-12-07T13:14:11+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-07T01-50-31-00-00_gpqa-diamond_UerhaFQSCVKibXVkqkgnaT.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-q-gpqa",
+   "concurrency": 4
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.8539741219963032,
+     "prompt_strict_stderr": 0.015196388518142888,
+     "prompt_loose_acc": 0.8706099815157117,
+     "prompt_loose_stderr": 0.014443263302194753,
+     "inst_strict_acc": 0.8453237410071942,
+     "inst_strict_stderr": 0.017257667323455506,
+     "inst_loose_acc": 0.8585131894484412,
+     "inst_loose_stderr": 0.01693595884171321,
+     "final_acc": 0.8571052584919125,
+     "final_stderr": 0.018903815584919235
+    }
+   },
+   "started": "2026-12-07T01:40:35+00:00",
+   "completed": "2026-12-07T14:05:03+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-07T01-40-35-00-00_ifeval_fKFGjrhcHqEnZgwgx5NDuB.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-q-ifeval",
+   "concurrency": 4
+  },
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.795,
+     "stderr": 0.028617649261360224,
+     "live_multiple_acc": 0.795,
+     "all": 0.795,
+     "live_multiple_sterr": 0.028617649261360224,
+     "all2": 0.028617649261360224
+    }
+   },
+   "started": "2026-12-07T11:51:39+00:00",
+   "completed": "2026-12-07T12:31:02+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-07T11-51-39-00-00_bfcl_eDSEBuKjujTqEFJSt3Qm5w.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-q-bfcl",
+   "concurrency": 4
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.71,
+     "stderr": 0.045604802157206865,
+     "multi_turn_base_acc": 0.71,
+     "all": 0.71,
+     "multi_turn_base_sterr": 0.045604802157206865,
+     "all2": 0.045604802157206865
+    }
+   },
+   "started": "2026-12-07T12:31:06+00:00",
+   "completed": "2026-12-07T13:38:55+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-07T12-31-06-00-00_bfcl_gE4JCDUkQugjefSecNqfvv.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-q-bfcl",
+   "concurrency": 4
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.725,
+     "stderr": 0.050236781119167954
+    }
+   },
+   "started": "2026-12-07T14:58:30+00:00",
+   "completed": "2026-12-07T20:05:03+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-07T14-58-30-00-00_ruler_LxhahabgBjkcjpxX9A8gE3.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-q-ruler",
+   "concurrency": 4
+  },
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "request_seed": 2026,
+   "started": "2026-12-08T19:42:58+00:00",
+   "completed": "2026-12-09T00:52:50+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8328571428571429,
+   "samples": 700,
+   "split_by_samples": [
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p1",
+     "log": "2026-12-08T19-42-58-00-00_mmlu-pro_HnHYEAbSc9LFbRe7kEcJMD.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7885714285714286,
+       "stderr": 0.030954780758301464
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 1 of 4 = ids 1-175 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-dell1."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p2",
+     "log": "2026-12-08T19-43-29-00-00_mmlu-pro_QTybo5PLjx4nAL5BsQJpSW.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8285714285714286,
+       "stderr": 0.028571428571428574
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 2 of 4 = ids 176-350 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-dell3."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p3",
+     "log": "2026-12-08T19-44-00-00-00_mmlu-pro_oWRmMSXsGmPqfisGyZhcWT.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8914285714285715,
+       "stderr": 0.02358448660549466
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 3 of 4 = ids 351-525 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-pny2."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p4",
+     "log": "2026-12-08T19-44-31-00-00_mmlu-pro_W2XKxWMsTbMLERAhw3MZWC.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8228571428571428,
+       "stderr": 0.028943391569621345
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 4 of 4 = ids 526-700 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-max."
+    }
+   ],
+   "part": "bolt-74b-lsb-v2-q-mmlu",
+   "concurrency": 4
+  },
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.8333333333333334,
+     "stderr": 0.06920456654478331
+    }
+   },
+   "started": "2026-12-08T19:20:20+00:00",
+   "completed": "2026-12-09T04:17:23+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-08T19-20-20-00-00_aime2025_eVFvtVdE4rxsoQVPZXAxXt.eval",
+   "request_seed": null,
+   "part": "bolt-74b-lsb-v2-q-aime",
+   "concurrency": 4
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.7265625,
+     "livebench": 0.7265625
+    }
+   },
+   "started": "2026-12-08T19:20:37+00:00",
+   "completed": "2026-12-09T01:40:35+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-08T19-20-37-00-00_livebench_NJGWmgJiT49eHYAUoMUdHL.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-q-livebench",
+   "concurrency": 4
+  }
+ }
+}

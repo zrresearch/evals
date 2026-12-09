@@ -1,0 +1,61 @@
+{
+ "label": "ornith-122b-lsb-v1-h2-pc",
+ "model": "Ornith-1.5-122B-lsb-v1",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Ornith 1.5 122B, learning-spark-builds v1 H2 (routed experts NVFP4 with per-block scale search, layers 24-39 routed experts block-FP8, shared expert bf16), TensorFold lsb branch d4e280c native server, no drafts. Three identical single-Spark replicas, tests split between them, 2 streams each. Part pc.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.9,
+     "stderr": 0.055708601453115555
+    }
+   },
+   "started": "2026-12-05T17:13:48+00:00",
+   "completed": "2026-12-06T21:08:01+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-05T17-13-48-00-00_aime2025_DwSgDB5CiaSpbiWG7YBPyk.eval",
+   "request_seed": null
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.75,
+     "stderr": 0.04351941398892446,
+     "multi_turn_base_acc": 0.75,
+     "all": 0.75,
+     "multi_turn_base_sterr": 0.04351941398892446,
+     "all2": 0.04351941398892446
+    }
+   },
+   "started": "2026-12-06T21:08:05+00:00",
+   "completed": "2026-12-07T01:09:40+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-06T21-08-05-00-00_bfcl_jukQE2yMb3tCTRatXPZeTu.eval",
+   "request_seed": 2026
+  }
+ }
+}

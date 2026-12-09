@@ -1,0 +1,208 @@
+{
+ "label": "inkling-2-mini-1x-v3",
+ "model": "Inkling-2-Mini",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Inkling-2-Mini (ModelOpt NVFP4/MXFP8) on ONE Spark (spark-shark), Mia TensorFold recipe @df1a5ab (v3, patches 0001-0049, FP8 tensor-core prompt attention on), 8 x 256K, fp8 KV, DFlash2 drafts. Paired with inkling-2-mini-1x (v1 @9e3cf20).",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 8,
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.7424242424242424,
+     "stderr": 0.031156269519646826
+    }
+   },
+   "started": "2026-11-30T03:55:56+00:00",
+   "completed": "2026-11-30T06:36:56+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-30T03-55-56-00-00_gpqa-diamond_Hy6BDrshJ8QjVk2s7UDGFW.eval",
+   "request_seed": 2026
+  },
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.7771428571428571,
+     "stderr": 0.015740739118728
+    }
+   },
+   "started": "2026-11-30T06:37:04+00:00",
+   "completed": "2026-11-30T10:39:27+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-30T06-37-04-00-00_mmlu-pro_ND8yzaoQCRVQBDALEM7fNf.eval",
+   "request_seed": 2026
+  },
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.875,
+     "stderr": 0.05326953799462616
+    }
+   },
+   "started": "2026-11-30T10:39:32+00:00",
+   "completed": "2026-11-30T11:57:46+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-30T10-39-32-00-00_aime2025_6KySiJE2ocjeB8hpnLFDvS.eval",
+   "request_seed": null
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.8687615526802218,
+     "prompt_strict_stderr": 0.014530613740502803,
+     "prompt_loose_acc": 0.8835489833641405,
+     "prompt_loose_stderr": 0.01380352728407129,
+     "inst_strict_acc": 0.8848920863309353,
+     "inst_strict_stderr": 0.014006108060898116,
+     "inst_loose_acc": 0.89568345323741,
+     "inst_loose_stderr": 0.013623223733707524,
+     "final_acc": 0.8832215189031769,
+     "final_stderr": 0.016204832360815016
+    }
+   },
+   "started": "2026-11-30T11:57:51+00:00",
+   "completed": "2026-11-30T13:55:40+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-30T11-57-51-00-00_ifeval_VFtvMjSeK4hfThybBz7Kh4.eval",
+   "request_seed": 2026
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.6640625,
+     "livebench": 0.6640625
+    }
+   },
+   "started": "2026-11-30T13:55:46+00:00",
+   "completed": "2026-11-30T15:12:40+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-30T13-55-46-00-00_livebench_Jzu56m7G8eEcYHX2o9wbqG.eval",
+   "request_seed": 2026
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.52,
+     "stderr": 0.05021167315686782,
+     "multi_turn_base_acc": 0.52,
+     "all": 0.52,
+     "multi_turn_base_sterr": 0.05021167315686782,
+     "all2": 0.05021167315686782
+    }
+   },
+   "started": "2026-11-30T15:12:49+00:00",
+   "completed": "2026-11-30T15:52:09+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-30T15-12-49-00-00_bfcl_BzVZawxfSDuH3MrTABsGqd.eval",
+   "request_seed": 2026
+  },
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.745,
+     "stderr": 0.03089738243291865,
+     "live_multiple_acc": 0.745,
+     "all": 0.745,
+     "live_multiple_sterr": 0.03089738243291865,
+     "all2": 0.03089738243291865
+    }
+   },
+   "started": "2026-11-30T15:52:15+00:00",
+   "completed": "2026-11-30T15:56:47+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-30T15-52-15-00-00_bfcl_cbPmu3Z2wQTSjuMDbEmyg8.eval",
+   "request_seed": 2026
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.575,
+     "stderr": 0.05561793263309727
+    }
+   },
+   "started": "2026-11-30T15:56:51+00:00",
+   "completed": "2026-11-30T17:22:36+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-11-30T15-56-51-00-00_ruler_8EWwWKLTGqbgG2XLG8z2QP.eval",
+   "request_seed": 2026
+  }
+ }
+}

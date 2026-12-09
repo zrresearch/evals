@@ -1,0 +1,43 @@
+{
+ "label": "ornith-122b-lsb-v2b-q-ifeval",
+ "model": "Ornith-1.5-122B-lsb-v2b",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R2-A v2, paired Tier 2 subset B (gpqa, ifeval, bfcl_live, bfcl_multi_turn) vs the v1 Tier 2. TensorFold lsb c281615 native server, NEMOTRON_SHARED_STREAMS=1 (E0), no drafts, 256K window, request timeout 21600 s (suite default 7200). Build ornith-v2b (Ornith-122B-lsb-v2b, engine tf-v2, 2 streams) on spark-dell1. Job ornith-v2b-ifeval.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.8299445471349353,
+     "prompt_strict_stderr": 0.016166758064800196,
+     "prompt_loose_acc": 0.878003696857671,
+     "prompt_loose_stderr": 0.014083954960767047,
+     "inst_strict_acc": 0.8860911270983214,
+     "inst_strict_stderr": 0.010696914681230432,
+     "inst_loose_acc": 0.919664268585132,
+     "inst_loose_stderr": 0.009128421621893635,
+     "final_acc": 0.8784259099190148,
+     "final_stderr": 0.015469939830373267
+    }
+   },
+   "started": "2026-12-07T01:51:32+00:00",
+   "completed": "2026-12-07T07:21:59+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-07T01-51-32-00-00_ifeval_AYkPCnrc35k6pozPeseLEG.eval",
+   "request_seed": 2026
+  }
+ }
+}

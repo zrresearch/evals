@@ -1,0 +1,41 @@
+{
+ "label": "ornith-122b-lsb-v2a-gqa-q-ruler",
+ "model": "Ornith-1.5-122B-lsb-v2a",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R3-A2 quality gate: Ornith v2a with NEMOTRON_ATTN256=gqa (engine ac836c7, grouped split-sequence decode attention, E1), paired with the v2a runs on the old kernel. NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, request timeout 21600 s. Build ornith-v2a@gqa (Ornith-122B-lsb-v2a, engine tf-r3, 2 streams) on spark-pny1. Job gqa-ruler.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.95,
+     "stderr": 0.0245207223136842
+    }
+   },
+   "started": "2026-12-07T18:34:53+00:00",
+   "completed": "2026-12-07T23:21:51+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-07T18-34-53-00-00_ruler_LK7aaz7hYQjPhVNJxGA4WB.eval",
+   "request_seed": 2026
+  }
+ }
+}

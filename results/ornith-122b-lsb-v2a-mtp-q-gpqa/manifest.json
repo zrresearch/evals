@@ -1,0 +1,40 @@
+{
+ "label": "ornith-122b-lsb-v2a-mtp-q-gpqa",
+ "model": "Ornith-1.5-122B-lsb-v2a-mtp",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-A: Ornith v2a + its MTP head drafting (class D), paired Tier 2 subset (gpqa, ifeval, bfcl_live, bfcl_multi_turn, ruler) vs the v2a labels (ornith-122b-lsb-v2a-q-*, tf-v2, old attention kernel, no drafts). Engine lsb/r4-draft 294af11 (tf-r4a) native server: drafts on, NEMOTRON_SHARED_STREAMS=1, NEMOTRON_ATTN256 default gqa (R3-A2), 256K window, 2 streams, request timeout 21600 s. Build ornith-v2a-mtp (Ornith-122B-lsb-v2a-mtp, engine tf-r4a, 2 streams) on spark-pny1. Job mtp-gpqa.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "gpqa": {
+   "status": "cancelled",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8027210884353742,
+     "stderr": 0.03293413337570795
+    }
+   },
+   "started": "2026-12-09T04:00:56+00:00",
+   "completed": "2026-12-09T13:44:02+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-09T04-00-56-00-00_gpqa-diamond_5LC3vjc4WrVCfTWcnaJ5Jo.eval",
+   "request_seed": 2026
+  }
+ }
+}

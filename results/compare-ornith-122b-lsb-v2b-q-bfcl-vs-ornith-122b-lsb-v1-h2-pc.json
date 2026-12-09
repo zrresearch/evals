@@ -1,0 +1,19 @@
+{
+ "bfcl_multi_turn": {
+  "items": 100,
+  "a": 0.75,
+  "b": 0.75,
+  "diff": 0.0,
+  "ci95": [
+   -0.06,
+   0.06
+  ],
+  "a_better": 5,
+  "b_better": 5,
+  "p_sign": 1.0,
+  "median_output_tokens": [
+   1949.5,
+   1869.5
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "label": "ornith-122b-lsb-v1-h2-pf",
+ "model": "Ornith-1.5-122B-lsb-v1",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Ornith 1.5 122B, learning-spark-builds v1 H2 (routed experts NVFP4 with per-block scale search, layers 24-39 routed experts block-FP8, shared expert bf16), TensorFold lsb branch d9a5ee9 native server with NEMOTRON_SHARED_STREAMS=1 (E0), no drafts. Extra single-Spark replica (spark-pny1), 2 streams. Part pf: ruler, moved from part pc. Request timeout 21600 s (suite default 7200 s): long cwe answers at long context outlive 7200 s on this build.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.9125,
+     "stderr": 0.03179119972172858
+    }
+   },
+   "started": "2026-12-06T21:47:18+00:00",
+   "completed": "2026-12-07T13:16:20+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-06T21-47-18-00-00_ruler_WPeoifKmSN6ZYEdCeaVU4Q.eval",
+   "request_seed": 2026
+  }
+ }
+}

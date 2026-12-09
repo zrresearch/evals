@@ -1,0 +1,41 @@
+{
+ "label": "ornith-122b-lsb-v2b-q-ruler",
+ "model": "Ornith-1.5-122B-lsb-v2b",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R2-A v2, paired Tier 2 subset B (gpqa, ifeval, bfcl_live, bfcl_multi_turn) vs the v1 Tier 2. TensorFold lsb c281615 native server, NEMOTRON_SHARED_STREAMS=1 (E0), no drafts, 256K window, request timeout 21600 s (suite default 7200). Extra test beyond subset B: RULER, long-context check of v2 (added 12-07 08:05 on idle Sparks). Build ornith-v2b (Ornith-122B-lsb-v2b, engine tf-v2, 2 streams) on spark-dell1. Job ornith-v2b-ruler.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.925,
+     "stderr": 0.02963384141420118
+    }
+   },
+   "started": "2026-12-07T15:02:27+00:00",
+   "completed": "2026-12-08T05:45:22+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-07T15-02-27-00-00_ruler_M7mGDAe6NQFqQSJCM2Dnkc.eval",
+   "request_seed": 2026
+  }
+ }
+}

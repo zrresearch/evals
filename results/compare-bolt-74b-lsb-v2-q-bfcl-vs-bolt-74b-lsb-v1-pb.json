@@ -1,0 +1,19 @@
+{
+ "bfcl_live": {
+  "items": 200,
+  "a": 0.795,
+  "b": 0.8,
+  "diff": -0.005,
+  "ci95": [
+   -0.04,
+   0.025
+  ],
+  "a_better": 5,
+  "b_better": 6,
+  "p_sign": 1.0,
+  "median_output_tokens": [
+   203.0,
+   197.5
+  ]
+ }
+}

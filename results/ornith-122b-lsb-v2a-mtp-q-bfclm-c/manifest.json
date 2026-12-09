@@ -1,0 +1,42 @@
+{
+ "label": "ornith-122b-lsb-v2a-mtp-q-bfclm-c",
+ "model": "Ornith-1.5-122B-lsb-v2a-mtp",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-A drafted Tier 2 subset: bfcl_multi_turn split (part c) so idle Sparks finish it; the run on spark-pny2 (label ornith-122b-lsb-v2a-mtp-q-bfcl) keeps its done samples and the next 12 (part a) and is stopped after them. Engine lsb/r4-draft 294af11 (tf-r4a), Ornith-122B-lsb-v2a-mtp, drafts on, NEMOTRON_SHARED_STREAMS=1, NEMOTRON_ATTN256 default gqa, 2 streams. Host spark-ascent.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.9230769230769231,
+     "stderr": 0.07692307692307693,
+     "multi_turn_base_acc": 0.9230769230769231,
+     "all": 0.9230769230769231,
+     "multi_turn_base_sterr": 0.07692307692307693,
+     "all2": 0.07692307692307693
+    }
+   },
+   "started": "2026-12-09T13:52:12+00:00",
+   "completed": "2026-12-09T14:11:43+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-09T13-52-12-00-00_bfcl_fTpsgUX69rmy7N7Na9qwhG.eval",
+   "request_seed": 2026
+  }
+ }
+}

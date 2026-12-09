@@ -1,0 +1,35 @@
+{
+ "label": "inkling-2-small-4x-ref-nopc",
+ "model": "Inkling-2-Small",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Inkling-2-Small NVFP4 @e242a97e; reference build tp6 (attention never reads keys outside the sliding window) with prefix caching OFF: with it on, a prompt repeated across epochs got a prefix-cache hit leaving a short query and corrupted cached state shared by other requests (64/120 AIME replies junk). EP experts, Triton attention GEMV, CUDA graphs; TP=4/EP=4, 16 streams x 256K; tool parser inkling.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 16,
+ "tests": {
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.9333333333333333,
+     "stderr": 0.03156213843159996
+    }
+   },
+   "started": "2026-11-20T09:48:40+00:00",
+   "completed": "2026-11-20T14:09:33+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-20T09-48-40-00-00_aime2025_2nwAWZCaVb4fZMu5Sh33cs.eval",
+   "request_seed": null
+  }
+ }
+}

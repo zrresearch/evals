@@ -1,0 +1,36 @@
+{
+ "ruler128a": {
+  "items": 80,
+  "a": 0.7125,
+  "b": 0.67,
+  "diff": 0.0425,
+  "ci95": [
+   -0.0325,
+   0.1175
+  ],
+  "a_better": 7,
+  "b_better": 3,
+  "p_sign": 0.34375,
+  "median_output_tokens": [
+   670.0,
+   1004.0
+  ]
+ },
+ "ruler128b": {
+  "items": 80,
+  "a": 0.7375,
+  "b": 0.7375,
+  "diff": 0.0,
+  "ci95": [
+   -0.0625,
+   0.0625
+  ],
+  "a_better": 3,
+  "b_better": 3,
+  "p_sign": 1.0,
+  "median_output_tokens": [
+   493.0,
+   647.0
+  ]
+ }
+}

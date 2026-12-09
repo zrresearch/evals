@@ -1,0 +1,41 @@
+{
+ "label": "ornith-122b-lsb-v2a-mtp-q-ruler",
+ "model": "Ornith-1.5-122B-lsb-v2a-mtp",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-A: Ornith v2a + its MTP head drafting (class D), paired Tier 2 subset (gpqa, ifeval, bfcl_live, bfcl_multi_turn, ruler) vs the v2a labels (ornith-122b-lsb-v2a-q-*, tf-v2, old attention kernel, no drafts). Engine lsb/r4-draft 294af11 (tf-r4a) native server: drafts on, NEMOTRON_SHARED_STREAMS=1, NEMOTRON_ATTN256 default gqa (R3-A2), 256K window, 2 streams, request timeout 21600 s. Build ornith-v2a-mtp (Ornith-122B-lsb-v2a-mtp, engine tf-r4a, 2 streams) on spark-pny2. Job mtp-ruler.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.95,
+     "stderr": 0.0245207223136842
+    }
+   },
+   "started": "2026-12-09T04:21:51+00:00",
+   "completed": "2026-12-09T08:32:26+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-09T04-21-51-00-00_ruler_db3pfwY97gJsrKy2k8qJzZ.eval",
+   "request_seed": 2026
+  }
+ }
+}

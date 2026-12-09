@@ -1,0 +1,35 @@
+{
+ "label": "inkling-2-small-4x-ref-pc-fdo",
+ "model": "Inkling-2-Small",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Inkling-2-Small NVFP4 @e242a97e; reference build tp6 with prefix caching ON and cudagraph_mode FULL_DECODE_ONLY: piecewise CUDA graphs of small mixed batches corrupted prefix-hit prefills (fix check for the run with prefix caching off). EP experts, Triton attention GEMV; TP=4/EP=4, 16 streams x 256K; tool parser inkling.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 16,
+ "tests": {
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.9166666666666666,
+     "stderr": 0.038531471935314324
+    }
+   },
+   "started": "2026-11-21T03:48:42+00:00",
+   "completed": "2026-11-21T08:43:20+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-21T03-48-42-00-00_aime2025_LNGyZ9An2SUdXue8FEgvh9.eval",
+   "request_seed": null
+  }
+ }
+}

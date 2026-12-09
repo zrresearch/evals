@@ -1,0 +1,41 @@
+{
+ "label": "ornith-122b-lsb-v2a-kv8-q-ruler",
+ "model": "Ornith-1.5-122B-lsb-v2a",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-C1 live gate: Ornith v2a with NEMOTRON_KV8=1 (e4m3 attention caches, fp32 row scales; lsb/r4-kv engine, tf-kv build), Tier 2 RULER (32K and 128K, 80 items) paired against ornith-122b-lsb-v2a-gqa-q-ruler (same gqa decode schedule, bf16 caches). NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams, request timeout 21600 s. Build ornith-v2a-kv8 (Ornith-122B-lsb-v2a, engine tf-kv, 4 streams) on spark-max. Job ornith-v2a-kv8-ruler.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.95,
+     "stderr": 0.0245207223136842
+    }
+   },
+   "started": "2026-12-09T05:03:40+00:00",
+   "completed": "2026-12-09T09:08:13+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-09T05-03-40-00-00_ruler_BwTjxQudhEWrBLgJqmqXiu.eval",
+   "request_seed": 2026
+  }
+ }
+}

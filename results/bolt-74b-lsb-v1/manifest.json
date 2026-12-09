@@ -1,0 +1,249 @@
+{
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v1",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "bolt-74b-lsb-v1",
+ "note": "Nemotron 3.5 Bolt 74B-A9B, learning-spark-builds v1 (routed experts NVFP4 with per-block scale search, all else as released), TensorFold lsb branch d4e280c native server, no drafts. Three identical single-Spark replicas, tests split between them, 4 streams each. Part pa.",
+ "concurrency": [
+  4
+ ],
+ "parts": [
+  "bolt-74b-lsb-v1-pa",
+  "bolt-74b-lsb-v1-pb",
+  "bolt-74b-lsb-v1-pc"
+ ],
+ "tests": {
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8328571428571429,
+     "stderr": 0.014112065397015485
+    }
+   },
+   "started": "2026-12-05T03:37:31+00:00",
+   "completed": "2026-12-07T19:29:31+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-07T18-05-48-00-00_mmlu-pro_BY6A4LbtBvEc7PN3hZXkDZ.eval",
+   "request_seed": 2026,
+   "retried": {
+    "from_log": "2026-12-05T03-37-31-00-00_mmlu-pro_BY6A4LbtBvEc7PN3hZXkDZ.eval",
+    "errored_before": 5,
+    "errored_after": 0,
+    "started": "2026-12-07T18:05:42+00:00"
+   },
+   "part": "bolt-74b-lsb-v1-pa",
+   "concurrency": 4
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.8188539741219963,
+     "prompt_strict_stderr": 0.01657374894371447,
+     "prompt_loose_acc": 0.8391866913123844,
+     "prompt_loose_stderr": 0.015808599888607115,
+     "inst_strict_acc": 0.8141486810551559,
+     "inst_strict_stderr": 0.01810766293191974,
+     "inst_loose_acc": 0.8285371702637889,
+     "inst_loose_stderr": 0.017908014475890043,
+     "final_acc": 0.8251816291883314,
+     "final_stderr": 0.01929960050281221
+    }
+   },
+   "started": "2026-12-06T20:35:18+00:00",
+   "completed": "2026-12-07T18:05:01+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-06T20-35-18-00-00_ifeval_RhGzJQHP4MDhEeraASb3sQ.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v1-pa",
+   "concurrency": 4
+  },
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8181818181818182,
+     "stderr": 0.027479603010538825
+    }
+   },
+   "started": "2026-12-05T03:37:27+00:00",
+   "completed": "2026-12-06T23:32:32+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-06T21-52-13-00-00_gpqa-diamond_iCBjRKX52cnQkpNNfLYXRV.eval",
+   "request_seed": 2026,
+   "retried": {
+    "from_log": "2026-12-05T03-37-27-00-00_gpqa-diamond_iCBjRKX52cnQkpNNfLYXRV.eval",
+    "errored_before": 8,
+    "errored_after": 0,
+    "started": "2026-12-06T21:52:10+00:00"
+   },
+   "part": "bolt-74b-lsb-v1-pb",
+   "concurrency": 4
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.6875,
+     "livebench": 0.6875
+    }
+   },
+   "started": "2026-12-06T13:29:56+00:00",
+   "completed": "2026-12-06T21:25:44+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-06T13-29-56-00-00_livebench_BeLWMwVJhEZ3x38fYKW58D.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v1-pb",
+   "concurrency": 4
+  },
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.8,
+     "stderr": 0.02835524820033344,
+     "live_multiple_acc": 0.8,
+     "all": 0.8,
+     "live_multiple_sterr": 0.02835524820033344,
+     "all2": 0.02835524820033344
+    }
+   },
+   "started": "2026-12-06T21:25:52+00:00",
+   "completed": "2026-12-06T21:51:27+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-06T21-25-52-00-00_bfcl_cLiCBoroFVjBSB3NGZjfRc.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v1-pb",
+   "concurrency": 4
+  },
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.7666666666666667,
+     "stderr": 0.07854032324531729
+    }
+   },
+   "started": "2026-12-05T03:37:28+00:00",
+   "completed": "2026-12-06T20:40:12+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-06T17-40-23-00-00_aime2025_XUYR6iBFeBpqwED687qfG6.eval",
+   "request_seed": null,
+   "retried": {
+    "from_log": "2026-12-05T03-37-28-00-00_aime2025_XUYR6iBFeBpqwED687qfG6.eval",
+    "errored_before": 13,
+    "errored_after": 0,
+    "started": "2026-12-06T17:40:20+00:00"
+   },
+   "part": "bolt-74b-lsb-v1-pc",
+   "concurrency": 4
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.67,
+     "stderr": 0.04725815626252607,
+     "multi_turn_base_acc": 0.67,
+     "all": 0.67,
+     "multi_turn_base_sterr": 0.04725815626252607,
+     "all2": 0.04725815626252607
+    }
+   },
+   "started": "2026-12-06T10:35:43+00:00",
+   "completed": "2026-12-06T12:04:01+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-06T10-35-43-00-00_bfcl_BZfzsWFg2wJF5zSDcjf37Q.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v1-pc",
+   "concurrency": 4
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7875,
+     "stderr": 0.04602472505573168
+    }
+   },
+   "started": "2026-12-06T12:04:06+00:00",
+   "completed": "2026-12-06T17:38:20+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-06T12-04-06-00-00_ruler_SiWUbG2CgQYKhFJi4XonLW.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v1-pc",
+   "concurrency": 4
+  }
+ }
+}

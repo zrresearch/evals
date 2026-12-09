@@ -1,0 +1,38 @@
+{
+ "label": "bolt-74b-lsb-v1-r128b",
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v1",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "note": "learning-spark-builds R2-A v2 decision: bigger RULER sample at 128K for Bolt (Tier 2 RULER paired v2 vs v1 was -6.2 points, p 0.125, losses in capped niah items at 128K). Suite tier x ruler128a/b: 5 tasks x 32 new items at 131072 tokens, halves merged per build. Both builds on engine tf-v2 (c281615; v1 uses no fp8 dense, so its path is the v1 Tier 2 code), NEMOTRON_SHARED_STREAMS=1 (E0), no drafts, 256K window, 4 streams, request timeout 21600 s. Started 2026-12-07 on idle Sparks. Build bolt-v1@tf-v2 (Bolt-74B-lsb-nvfp4-v1, engine tf-v2, 4 streams) on spark-pny1. Job bolt-v1-r128b.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "ruler128b": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": 131072,
+    "per_task": 32,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7375,
+     "stderr": 0.0495030685661844
+    }
+   },
+   "started": "2026-12-08T01:29:25+00:00",
+   "completed": "2026-12-08T08:57:06+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-08T01-29-25-00-00_ruler_isBGBj5jtRcQ8CBqu3UPTL.eval",
+   "request_seed": 2026
+  }
+ }
+}

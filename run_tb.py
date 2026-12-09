@@ -37,17 +37,23 @@ def main():
     p.add_argument("--base-url", required=True)
     p.add_argument("--conc", type=int, default=4)
     p.add_argument("--quick", action="store_true")
+    p.add_argument("--agent", default="terminus-2", help="Harbor agent, e.g. terminus-2 or opencode")
+    p.add_argument("--dataset", default=DATASET)
+    p.add_argument("--provider", default="openai", help="provider prefix of the model name (OpenCode: a custom name, "
+                   "so it writes an openai-compatible provider instead of its built-in Responses-API one)")
+    p.add_argument("--extra", default="", help="extra harbor run arguments, shell-quoted")
     a = p.parse_args()
     if not EVAL_USER:
         raise SystemExit("set EVAL_USER (the unprivileged account that owns the Harbor venv)")
     label = f"quick-{a.label}" if a.quick else a.label
     out = REPO / "results" / label
     out.mkdir(parents=True, exist_ok=True)
-    cmd = [".venv-tb/bin/harbor", "run", "-d", DATASET, "-a", "terminus-2", "-m", f"openai/{a.model}",
+    cmd = [".venv-tb/bin/harbor", "run", "-d", a.dataset, "-a", a.agent, "-m", f"{a.provider}/{a.model}",
            "--base-url", a.base_url, "--api-format", "openai_chat_completions", "--api-key-name", "SPARK_API_KEY",
            "-n", str(a.conc), "-o", str(EVAL_HOME / "tb-jobs"), "--job-name", label, "--memory", "limit", "-y", "-q"]
     if a.quick:
         cmd += ["-l", "3"]
+    cmd += shlex.split(a.extra)
     r = as_user(" ".join(shlex.quote(c) for c in cmd), {"SPARK_API_KEY": os.environ.get("SPARK_API_KEY", "none")})
     if r.returncode != 0:
         print((r.stderr or r.stdout)[-3000:])

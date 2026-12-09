@@ -34,4 +34,12 @@ TIER2 = {
 # Run by their own harnesses (see README): terminal_bench (Terminal-Bench 2 via Harbor, run_tb.py) and
 # cybench (our CTF harness, Codex, 40 x 3).
 
-TIERS = {"2": TIER2}
+# Follow-up samples, run only when a Tier 2 result needs a bigger sample (not part of any tier's full run).
+# ruler128: RULER at 128K only, 5 tasks x 32 items (seed 2026; new items, not the Tier 2 ones), in two disjoint
+# halves (even / odd item) so a build can run on two servers and the halves merge (merge.py).
+EXTRA = {
+    "ruler128a": dict(task="tasks/ruler.py", args={"lengths": "131072", "per_task": 32}, ids="sets/ruler128-a.txt"),  # 80
+    "ruler128b": dict(task="tasks/ruler.py", args={"lengths": "131072", "per_task": 32}, ids="sets/ruler128-b.txt"),  # 80
+}
+
+TIERS = {"2": TIER2, "x": EXTRA}

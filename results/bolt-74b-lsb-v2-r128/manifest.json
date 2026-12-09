@@ -1,0 +1,70 @@
+{
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v2",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "bolt-74b-lsb-v2-r128",
+ "note": "learning-spark-builds R2-A v2 decision: bigger RULER sample at 128K for Bolt (Tier 2 RULER paired v2 vs v1 was -6.2 points, p 0.125, losses in capped niah items at 128K). Suite tier x ruler128a/b: 5 tasks x 32 new items at 131072 tokens, halves merged per build. Both builds on engine tf-v2 (c281615; v1 uses no fp8 dense, so its path is the v1 Tier 2 code), NEMOTRON_SHARED_STREAMS=1 (E0), no drafts, 256K window, 4 streams, request timeout 21600 s. Started 2026-12-07 on idle Sparks. Build bolt-v2@tf-v2 (Bolt-74B-lsb-v2, engine tf-v2, 4 streams) on spark-pny2. Job bolt-v2-r128a.",
+ "concurrency": [
+  4
+ ],
+ "parts": [
+  "bolt-74b-lsb-v2-r128a",
+  "bolt-74b-lsb-v2-r128b"
+ ],
+ "tests": {
+  "ruler128a": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": 131072,
+    "per_task": 32,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7125,
+     "stderr": 0.05092110427670921
+    }
+   },
+   "started": "2026-12-08T01:28:53+00:00",
+   "completed": "2026-12-08T07:26:29+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-08T01-28-53-00-00_ruler_J7uZezP9p5dwkzCxy2EjAy.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-r128a",
+   "concurrency": 4
+  },
+  "ruler128b": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": 131072,
+    "per_task": 32,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7375,
+     "stderr": 0.0495030685661844
+    }
+   },
+   "started": "2026-12-08T01:29:54+00:00",
+   "completed": "2026-12-08T07:01:51+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-08T01-29-54-00-00_ruler_8PNSJ2QYeoSEsXHHB5GFzR.eval",
+   "request_seed": 2026,
+   "part": "bolt-74b-lsb-v2-r128b",
+   "concurrency": 4
+  }
+ }
+}

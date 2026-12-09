@@ -1,0 +1,88 @@
+{
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v2",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "bolt-74b-lsb-v2-q-mmlu",
+ "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 1 of 4 = ids 1-175 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-dell1.",
+ "concurrency": 4,
+ "tests": {
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "request_seed": 2026,
+   "started": "2026-12-08T19:42:58+00:00",
+   "completed": "2026-12-09T00:52:50+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8328571428571429,
+   "samples": 700,
+   "split_by_samples": [
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p1",
+     "log": "2026-12-08T19-42-58-00-00_mmlu-pro_HnHYEAbSc9LFbRe7kEcJMD.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7885714285714286,
+       "stderr": 0.030954780758301464
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 1 of 4 = ids 1-175 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-dell1."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p2",
+     "log": "2026-12-08T19-43-29-00-00_mmlu-pro_QTybo5PLjx4nAL5BsQJpSW.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8285714285714286,
+       "stderr": 0.028571428571428574
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 2 of 4 = ids 176-350 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-dell3."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p3",
+     "log": "2026-12-08T19-44-00-00-00_mmlu-pro_oWRmMSXsGmPqfisGyZhcWT.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8914285714285715,
+       "stderr": 0.02358448660549466
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 3 of 4 = ids 351-525 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-pny2."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-q-mmlu-p4",
+     "log": "2026-12-08T19-44-31-00-00_mmlu-pro_W2XKxWMsTbMLERAhw3MZWC.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8228571428571428,
+       "stderr": 0.028943391569621345
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R2-A: Bolt v2 (build of record) mmlu_pro split 4 ways to finish tonight (operator 2026-12-08 yes); part 4 of 4 = ids 526-700 of sets/mmlu_pro_700.txt (same request seed 42; whole-run label bolt-74b-lsb-v2-q-mmlu was stopped after ~20 min). TensorFold lsb c281615 (tf-v2), NEMOTRON_SHARED_STREAMS=1, no drafts, 256K window, 4 streams. Host spark-max."
+    }
+   ]
+  }
+ }
+}

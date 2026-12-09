@@ -1,0 +1,59 @@
+{
+ "label": "inkling-2-small-4x-ref-128k",
+ "model": "Inkling-2-Small",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "LONGER LIMITS (not the official setting): max_tokens 131072 instead of 32768, per-request timeout 36000 s. Otherwise identical to inkling-2-small-4x-ref: Inkling-2-Small NVFP4 @e242a97e; vLLM inkling-2-small image + GB10 patch (image tp5): EP experts, Triton attention GEMV, CUDA graphs; TP=4/EP=4, 16 streams x 256K; tool parser inkling.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 131072
+ },
+ "concurrency": 16,
+ "tests": {
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.975,
+     "stderr": 0.01837508307902088
+    }
+   },
+   "started": "2026-11-18T02:13:46+00:00",
+   "completed": "2026-11-19T08:14:13+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-18T02-13-45-00-00_aime2025_Q3F8APJ5Qw4zU5TFyzFjAG.eval",
+   "request_seed": null
+  },
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.9040404040404041,
+     "stderr": 0.0209848086100479
+    }
+   },
+   "started": "2026-11-19T08:14:16+00:00",
+   "completed": "2026-11-19T21:15:28+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-11-19T08-14-16-00-00_gpqa-diamond_V5fYxmYYJaByhvX59CDXQ4.eval",
+   "request_seed": 2026
+  }
+ }
+}
