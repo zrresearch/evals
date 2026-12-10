@@ -1,0 +1,68 @@
+{
+ "label": "ornith-122b-lsb-v3x-q-bfcl",
+ "model": "Ornith-1.5-122B-lsb-v3x",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-B port (operator go 2026-12-09): Ornith v3x = v2a with EXL3 routed experts (K4, layers 24-39 K5, mul1; ExLlamaV3 fork 1881e5b conversions) + v2a-mtp draft head, engine lsb/r4-exl3 (v3c ab5e799 + EXL3 port) native server, NEMOTRON_KV8=1, drafts on, NEMOTRON_SHARED_STREAMS=1, 256K window, 4 streams, request timeout 21600 s. Paired against v3c-equivalent runs: ornith-122b-lsb-v2a-kv8-q-gpqa / -ifeval / -bfcl (v2a + kv8, no drafts; drafts are class D) and ornith-122b-lsb-v3c-q-ruler. Build ornith-v3x (Ornith-122B-lsb-v3x, engine tf-r4exl3, 4 streams) on spark-dell1. Job v3x-bfcl.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.79,
+     "stderr": 0.028873315391699354,
+     "live_multiple_acc": 0.79,
+     "all": 0.79,
+     "live_multiple_sterr": 0.028873315391699354,
+     "all2": 0.028873315391699354
+    }
+   },
+   "started": "2026-12-10T03:15:19+00:00",
+   "completed": "2026-12-10T03:29:52+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T03-15-19-00-00_bfcl_BfagU3N6263mNy4b9FZHPs.eval",
+   "request_seed": 2026
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.76,
+     "stderr": 0.04292346959909278,
+     "multi_turn_base_acc": 0.76,
+     "all": 0.76,
+     "multi_turn_base_sterr": 0.04292346959909278,
+     "all2": 0.04292346959909278
+    }
+   },
+   "started": "2026-12-10T03:29:56+00:00",
+   "completed": "2026-12-10T04:44:51+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T03-29-56-00-00_bfcl_F5LoNeeHtmzxcwTeWRK7vi.eval",
+   "request_seed": 2026
+  }
+ }
+}

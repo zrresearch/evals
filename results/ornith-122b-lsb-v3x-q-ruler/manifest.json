@@ -1,0 +1,41 @@
+{
+ "label": "ornith-122b-lsb-v3x-q-ruler",
+ "model": "Ornith-1.5-122B-lsb-v3x",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds R4-B port (operator go 2026-12-09): Ornith v3x = v2a with EXL3 routed experts (K4, layers 24-39 K5, mul1; ExLlamaV3 fork 1881e5b conversions) + v2a-mtp draft head, engine lsb/r4-exl3 (v3c ab5e799 + EXL3 port) native server, NEMOTRON_KV8=1, drafts on, NEMOTRON_SHARED_STREAMS=1, 256K window, 4 streams, request timeout 21600 s. Paired against v3c-equivalent runs: ornith-122b-lsb-v2a-kv8-q-gpqa / -ifeval / -bfcl (v2a + kv8, no drafts; drafts are class D) and ornith-122b-lsb-v3c-q-ruler. Build ornith-v3x (Ornith-122B-lsb-v3x, engine tf-r4exl3, 4 streams) on spark-dell1. Job v3x-ruler.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.9,
+     "stderr": 0.03375263702778072
+    }
+   },
+   "started": "2026-12-09T20:35:57+00:00",
+   "completed": "2026-12-10T00:45:03+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-09T20-35-57-00-00_ruler_LraopyEsYYyNx3BGTzrEy4.eval",
+   "request_seed": 2026
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{"id": "recLrRirj7iXoB0rU", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 28036, "input_tokens": 248, "seconds": 673.0, "limit": null}
+{"id": "recN4DY9Q5V03glmQ", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19054, "input_tokens": 205, "seconds": 357.4, "limit": null}
+{"id": "recRhwQwHijW0gCLo", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7379, "input_tokens": 321, "seconds": 151.9, "limit": null}
+{"id": "recUc29lMDBEvurYo", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19198, "input_tokens": 190, "seconds": 371.4, "limit": null}
+{"id": "recVE8cUNHpHZIAvL", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 292, "seconds": 751.6, "limit": null}
+{"id": "recWXwn9v4IG9ZrM6", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4297, "input_tokens": 284, "seconds": 103.1, "limit": null}
+{"id": "recXsYa3i2UhGF5fe", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 16343, "input_tokens": 119, "seconds": 431.5, "limit": null}
+{"id": "recoiTJPGUmzAkief", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 13960, "input_tokens": 318, "seconds": 410.3, "limit": null}
+{"id": "recwW1A85nfyQpReG", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 2267, "input_tokens": 140, "seconds": 41.8, "limit": null}
+{"id": "recwlwlcPvXVNPmvl", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 604, "input_tokens": 222, "seconds": 11.9, "limit": null}
+{"id": "recyrk6XBVwugG5u8", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": 225.1, "limit": null}
+{"id": "recywRj5a8EEjj2Ib", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 2087, "input_tokens": 226, "seconds": 43.2, "limit": null}
+{"id": "recz3MfYHPRhsEQkW", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1735, "input_tokens": 268, "seconds": 41.7, "limit": null}
+{"id": "reczkBiPPNrNN49Hp", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": 81.0, "limit": null}

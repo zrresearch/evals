@@ -1,0 +1,68 @@
+{
+ "label": "mia-ornith-122b-q-bfcl-a",
+ "model": "Ornith-1.5-122B-Mia",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds Mia phase M5 (2026-12-09): Mia AI Lab's Ornith build as her recipe serves it: MiaAI-Lab/Ornith-1.5-122B-TensorFold @0c8fd6a (TensorFold ashhart d1018b31 + patches 0001-0027, image tensorfold-ornith:zig-d1018b3 from her prepare.sh PULL=0, tf.patches f5683f4c5651), checkpoint Mia-AiLab/Ornith-1.5-122B-EXL3-EAQv1-4-bpw @9c5c913b + DFlash2 drafter incoai/Ornith-1.5-122B-DFlash2 @a5ed7396, her defaults: fp8 KV, DFlash2 drafts, 4 streams at 262144, reserve 10 GiB, thinking on. Same suite settings as ornith-122b-lsb-v3c (T=0.6, top_p 0.95, 32768 tokens, seed 42, conc 4, request timeout 21600 s). Her build is not exact under concurrency (3 of 5 replies change with 5 requests in flight; drafts serial-exact): an item's answer can depend on what else is in flight. Greedy hash 13a18bfbd6c1 (idle) on every host. Add-hosts queue (coordinator 2026-12-10 01:50: spark-pny1 + spark-dell1 freed after M4): this job was moved from mia-ornith-t2.json (its label there has an empty placeholder so that queue skips it). Build mia-ornith (Mia-AiLab/Ornith-1.5-122B-EXL3-EAQv1-4-bpw@9c5c913b, engine mia-ornith-tf@0c8fd6a, 4 streams) on spark-pny1. Job mo-bfcl-a.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.8,
+     "stderr": 0.02835524820033344,
+     "live_multiple_acc": 0.8,
+     "all": 0.8,
+     "live_multiple_sterr": 0.02835524820033344,
+     "all2": 0.02835524820033344
+    }
+   },
+   "started": "2026-12-10T12:24:34+00:00",
+   "completed": "2026-12-10T12:35:57+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T12-24-34-00-00_bfcl_cHW3XuzSCZpwkStuyZGxKa.eval",
+   "request_seed": 2026
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.71,
+     "stderr": 0.04560480215720687,
+     "multi_turn_base_acc": 0.71,
+     "all": 0.71,
+     "multi_turn_base_sterr": 0.04560480215720687,
+     "all2": 0.04560480215720687
+    }
+   },
+   "started": "2026-12-10T12:36:01+00:00",
+   "completed": "2026-12-10T13:50:12+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T12-36-01-00-00_bfcl_gWUVBTeyM4Ys7eNqvpPqiT.eval",
+   "request_seed": 2026
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "livebench_coding": {
+  "items": 128,
+  "a": 0.7265625,
+  "b": 0.734375,
+  "diff": -0.0078125,
+  "ci95": [
+   -0.0625,
+   0.046875
+  ],
+  "a_better": 6,
+  "b_better": 7,
+  "p_sign": 1.0,
+  "median_output_tokens": [
+   1849.0,
+   1887.5
+  ]
+ }
+}

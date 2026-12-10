@@ -1,0 +1,100 @@
+{
+ "model": "Nemotron-3.5-Bolt-Mia",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "mia-bolt-74b-q-livebench-herdefaults-m",
+ "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). SUPPLEMENTARY run at HER sampling defaults (coordinator 2026-12-10): T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93: TEMPERATURE 1.0, TOP_P 0.95, TOP_K empty, which start.sh line 43 turns into no --top-k; = the checkpoint's generation_config.json), same 32768-token cap, conc 4, request timeout 21600 s. The main table stays T=0.6 like for like. Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-pny1. [mia/split-merge.py: 58 rows of mia-bolt-74b-q-livebench-herdefaults kept = its final share in evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json, error-free]",
+ "concurrency": 4,
+ "tests": {
+  "livebench_coding": {
+   "status": "partial",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "request_seed": 2026,
+   "started": "2026-12-10T18:23:09+00:00",
+   "completed": "2026-12-10T19:31:20+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.609375,
+   "samples": 128,
+   "split_by_samples": [
+    {
+     "part": "mia-bolt-74b-q-livebench-herdefaults-share",
+     "log": "2026-12-10T18-23-09-00-00_livebench_KWXg6RgrLJksPZRkeDbar4.eval",
+     "samples": 58,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.711864406779661,
+       "livebench": 0.711864406779661
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). SUPPLEMENTARY run at HER sampling defaults (coordinator 2026-12-10): T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93: TEMPERATURE 1.0, TOP_P 0.95, TOP_K empty, which start.sh line 43 turns into no --top-k; = the checkpoint's generation_config.json), same 32768-token cap, conc 4, request timeout 21600 s. The main table stays T=0.6 like for like. Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-pny1. [mia/split-merge.py: 58 rows of mia-bolt-74b-q-livebench-herdefaults kept = its final share in evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-livebench-herdefaults-b-share",
+     "log": "2026-12-10T18-37-59-00-00_livebench_SP8EDDj2Mbfks9MwY6nkok.eval",
+     "samples": 24,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.5862068965517241,
+       "livebench": 0.5862068965517241
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). SUPPLEMENTARY run at HER sampling defaults (coordinator 2026-12-10): T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93: TEMPERATURE 1.0, TOP_P 0.95, TOP_K empty, which start.sh line 43 turns into no --top-k; = the checkpoint's generation_config.json), same 32768-token cap, conc 4, request timeout 21600 s. The main table stays T=0.6 like for like. Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. (extra3 queue: replaces mia-bolt-t2-extra/-extra2, stopped 11:21 after both jobs started on one host.) Split by sample ids (coordinator 2026-12-10 11:40, idle hosts): part b of mia-bolt-74b-q-livebench-herdefaults = the ids evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json lists under b, pre-claimed in balanced shares from the end of the dataset order (evals/mia/livebench-order.txt) while the front run on one host runs from the start; merged with mia/split-merge.py into mia-bolt-74b-q-livebench-herdefaults-m. Host spark-main. [mia/split-merge.py: 24 rows of mia-bolt-74b-q-livebench-herdefaults-b kept = its final share in evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-livebench-herdefaults-c-share",
+     "log": "2026-12-10T18-38-00-00-00_livebench_EysktVembVny3MsXPsynYp.eval",
+     "samples": 30,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.5882352941176471,
+       "livebench": 0.5882352941176471
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). SUPPLEMENTARY run at HER sampling defaults (coordinator 2026-12-10): T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93: TEMPERATURE 1.0, TOP_P 0.95, TOP_K empty, which start.sh line 43 turns into no --top-k; = the checkpoint's generation_config.json), same 32768-token cap, conc 4, request timeout 21600 s. The main table stays T=0.6 like for like. Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. (extra3 queue: replaces mia-bolt-t2-extra/-extra2, stopped 11:21 after both jobs started on one host.) Split by sample ids (coordinator 2026-12-10 11:40, idle hosts): part c of mia-bolt-74b-q-livebench-herdefaults = the ids evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json lists under c, pre-claimed in balanced shares from the end of the dataset order (evals/mia/livebench-order.txt) while the front run on one host runs from the start; merged with mia/split-merge.py into mia-bolt-74b-q-livebench-herdefaults-m. Host spark-shark. [mia/split-merge.py: 30 rows of mia-bolt-74b-q-livebench-herdefaults-c kept = its final share in evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-livebench-herdefaults-d-share",
+     "log": "2026-12-10T19-12-32-00-00_livebench_Yfd2qwuhHD6jm2YbhLDy2f.eval",
+     "samples": 8,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.2727272727272727,
+       "livebench": 0.2727272727272727
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). SUPPLEMENTARY run at HER sampling defaults (coordinator 2026-12-10): T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93: TEMPERATURE 1.0, TOP_P 0.95, TOP_K empty, which start.sh line 43 turns into no --top-k; = the checkpoint's generation_config.json), same 32768-token cap, conc 4, request timeout 21600 s. The main table stays T=0.6 like for like. Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. (extra3 queue: replaces mia-bolt-t2-extra/-extra2, stopped 11:21 after both jobs started on one host.) Split by sample ids (coordinator 2026-12-10 11:40, idle hosts): part d of mia-bolt-74b-q-livebench-herdefaults = the ids evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json lists under d, claimed automatically from the end of the dataset order (evals/mia/livebench-order.txt) while the front run on one host runs from the start; merged with mia/split-merge.py into mia-bolt-74b-q-livebench-herdefaults-m. Host spark-dell3. [mia/split-merge.py: 8 rows of mia-bolt-74b-q-livebench-herdefaults-d kept = its final share in evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-livebench-herdefaults-e-share",
+     "log": "2026-12-10T19-13-18-00-00_livebench_H4nH6fJNn6jZNQDbQpR89M.eval",
+     "samples": 8,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.5,
+       "livebench": 0.5
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). SUPPLEMENTARY run at HER sampling defaults (coordinator 2026-12-10): T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93: TEMPERATURE 1.0, TOP_P 0.95, TOP_K empty, which start.sh line 43 turns into no --top-k; = the checkpoint's generation_config.json), same 32768-token cap, conc 4, request timeout 21600 s. The main table stays T=0.6 like for like. Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. (extra3 queue: replaces mia-bolt-t2-extra/-extra2, stopped 11:21 after both jobs started on one host.) Split by sample ids (coordinator 2026-12-10 11:40, idle hosts): part e of mia-bolt-74b-q-livebench-herdefaults = the ids evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json lists under e, claimed automatically from the end of the dataset order (evals/mia/livebench-order.txt) while the front run on one host runs from the start; merged with mia/split-merge.py into mia-bolt-74b-q-livebench-herdefaults-m. Host spark-pny2. [mia/split-merge.py: 8 rows of mia-bolt-74b-q-livebench-herdefaults-e kept = its final share in evals/mia/mia-bolt-74b-q-livebench-herdefaults.claims.json, error-free]"
+    }
+   ]
+  }
+ }
+}

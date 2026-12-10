@@ -1,0 +1,43 @@
+{
+ "label": "mia-bolt-74b-q-ifeval-herdefaults-f",
+ "model": "Nemotron-3.5-Bolt-Mia",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). SUPPLEMENTARY run at HER sampling defaults (coordinator 2026-12-10): T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93: TEMPERATURE 1.0, TOP_P 0.95, TOP_K empty, which start.sh line 43 turns into no --top-k; = the checkpoint's generation_config.json), same 32768-token cap, conc 4, request timeout 21600 s. The main table stays T=0.6 like for like. Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. (extra3 queue: replaces mia-bolt-t2-extra/-extra2, stopped 11:21 after both jobs started on one host.) Split by sample ids (coordinator 2026-12-10 11:40, idle hosts): part f of mia-bolt-74b-q-ifeval-herdefaults = the ids evals/mia/mia-bolt-74b-q-ifeval-herdefaults.claims.json lists under f, claimed automatically from the end of the dataset order (evals/mia/ifeval-order.txt) while the front run on one host runs from the start; merged with mia/split-merge.py into mia-bolt-74b-q-ifeval-herdefaults-m. Host spark-pny2.",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.8181818181818182,
+     "prompt_strict_stderr": 0.052486388108147805,
+     "prompt_loose_acc": 0.8363636363636363,
+     "prompt_loose_stderr": 0.050343174926776216,
+     "inst_strict_acc": 0.8072289156626506,
+     "inst_strict_stderr": 0.057679959647260824,
+     "inst_loose_acc": 0.8313253012048193,
+     "inst_loose_stderr": 0.055070735261922125,
+     "final_acc": 0.8232749178532311,
+     "final_stderr": 0.06311828756218643
+    }
+   },
+   "started": "2026-12-10T18:53:59+00:00",
+   "completed": "2026-12-10T19:12:54+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T18-53-59-00-00_ifeval_25vBFvdxoenzujUUvLiobM.eval",
+   "request_seed": 2026
+  }
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "model": "Nemotron-3.5-Bolt-Mia",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "mia-bolt-74b",
+ "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Job mb-aime on spark-pny2.",
+ "concurrency": [
+  4
+ ],
+ "parts": [
+  "mia-bolt-74b-q-aime",
+  "mia-bolt-74b-q-livebench",
+  "mia-bolt-74b-q-ruler",
+  "mia-bolt-74b-q-ifeval",
+  "mia-bolt-74b-q-mmlu",
+  "mia-bolt-74b-q-bfcl-a",
+  "mia-bolt-74b-q-gpqa-m"
+ ],
+ "tests": {
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.7083333333333334,
+     "stderr": 0.06574433821754413
+    }
+   },
+   "started": "2026-12-10T10:48:22+00:00",
+   "completed": "2026-12-10T14:11:23+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T10-48-22-00-00_aime2025_STCvxRzJxcBVoezCQBETru.eval",
+   "request_seed": null,
+   "part": "mia-bolt-74b-q-aime",
+   "concurrency": 4
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.4765625,
+     "livebench": 0.4765625
+    }
+   },
+   "started": "2026-12-10T10:49:24+00:00",
+   "completed": "2026-12-10T13:15:15+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T10-49-24-00-00_livebench_YmkzZwLZ6HDvKfzcFA7JYE.eval",
+   "request_seed": 2026,
+   "part": "mia-bolt-74b-q-livebench",
+   "concurrency": 4
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7474999999999999,
+     "stderr": 0.048619388485550294
+    }
+   },
+   "started": "2026-12-10T13:15:41+00:00",
+   "completed": "2026-12-10T14:36:36+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-10T13-15-41-00-00_ruler_jf7SNeGoJXXMxPJ9NUiG6z.eval",
+   "request_seed": 2026,
+   "part": "mia-bolt-74b-q-ruler",
+   "concurrency": 4
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.7134935304990758,
+     "prompt_strict_stderr": 0.01945652858321169,
+     "prompt_loose_acc": 0.7190388170055453,
+     "prompt_loose_stderr": 0.019342047683776974,
+     "inst_strict_acc": 0.6798561151079137,
+     "inst_strict_stderr": 0.022188832212778824,
+     "inst_loose_acc": 0.6834532374100719,
+     "inst_loose_stderr": 0.02227381820078477,
+     "final_acc": 0.6989604250056518,
+     "final_stderr": 0.02299172806151812
+    }
+   },
+   "started": "2026-12-10T14:11:46+00:00",
+   "completed": "2026-12-10T18:52:53+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T14-11-46-00-00_ifeval_Ztj7rF5CHvwwsWYQmhyS56.eval",
+   "request_seed": 2026,
+   "part": "mia-bolt-74b-q-ifeval",
+   "concurrency": 4
+  },
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "request_seed": 2026,
+   "started": "2026-12-10T14:36:59+00:00",
+   "completed": "2026-12-10T18:28:21+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8085714285714286,
+   "samples": 700,
+   "split_by_samples": [
+    {
+     "part": "mia-bolt-74b-q-mmlu-p1",
+     "log": "2026-12-10T14-36-59-00-00_mmlu-pro_nsksn3gfKFBstjURBjsep3.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7657142857142857,
+       "stderr": 0.03210936039692624
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. mmlu_pro split 4 ways by sample id (the same parts as bolt-v2-mmlu-split.json: part 1 of 4 of sets/mmlu_pro_700.txt); merged with mergesamples.py into mia-bolt-74b-q-mmlu. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-ascent."
+    },
+    {
+     "part": "mia-bolt-74b-q-mmlu-p2",
+     "log": "2026-12-10T16-50-02-00-00_mmlu-pro_CK5BhTR7WV6Eqii3cJh22Z.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8057142857142857,
+       "stderr": 0.029994135011967182
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. mmlu_pro split 4 ways by sample id (the same parts as bolt-v2-mmlu-split.json: part 2 of 4 of sets/mmlu_pro_700.txt); merged with mergesamples.py into mia-bolt-74b-q-mmlu. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-ascent."
+    },
+    {
+     "part": "mia-bolt-74b-q-mmlu-a3",
+     "log": "2026-12-10T15-56-42-00-00_mmlu-pro_irpt3KMmZqDZh2g82myZPK.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8742857142857143,
+       "stderr": 0.02513300299505837
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. mmlu_pro split 4 ways by sample id (the same parts as bolt-v2-mmlu-split.json: part 3 of 4 of sets/mmlu_pro_700.txt); merged with mergesamples.py into mia-bolt-74b-q-mmlu. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-max. Bolt add-hosts queue (coordinator 2026-12-10: spark-dell2 / spark-max / spark-main cleared for Mia Bolt): this job was moved from mia-bolt-t2.json (its label there holds an empty placeholder so that queue skips it)."
+    },
+    {
+     "part": "mia-bolt-74b-q-mmlu-a4",
+     "log": "2026-12-10T15-57-52-00-00_mmlu-pro_2E5JfoKyNeciWW7yTDowQW.eval",
+     "samples": 175,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7885714285714286,
+       "stderr": 0.030954780758301468
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. mmlu_pro split 4 ways by sample id (the same parts as bolt-v2-mmlu-split.json: part 4 of 4 of sets/mmlu_pro_700.txt); merged with mergesamples.py into mia-bolt-74b-q-mmlu. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-dell2. Bolt add-hosts queue (coordinator 2026-12-10: spark-dell2 / spark-max / spark-main cleared for Mia Bolt): this job was moved from mia-bolt-t2.json (its label there holds an empty placeholder so that queue skips it)."
+    }
+   ],
+   "part": "mia-bolt-74b-q-mmlu",
+   "concurrency": 4
+  },
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.8,
+     "stderr": 0.02835524820033344,
+     "live_multiple_acc": 0.8,
+     "all": 0.8,
+     "live_multiple_sterr": 0.02835524820033344,
+     "all2": 0.02835524820033344
+    }
+   },
+   "started": "2026-12-10T15:59:08+00:00",
+   "completed": "2026-12-10T16:08:41+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T15-59-08-00-00_bfcl_Egw6Hpbk5rSwm8EckKBxJ3.eval",
+   "request_seed": 2026,
+   "part": "mia-bolt-74b-q-bfcl-a",
+   "concurrency": 4
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.71,
+     "stderr": 0.04560480215720686,
+     "multi_turn_base_acc": 0.71,
+     "all": 0.71,
+     "multi_turn_base_sterr": 0.04560480215720686,
+     "all2": 0.04560480215720686
+    }
+   },
+   "started": "2026-12-10T16:08:45+00:00",
+   "completed": "2026-12-10T16:29:56+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T16-08-45-00-00_bfcl_9ZFWUF9eZArbLvWNVqzc5h.eval",
+   "request_seed": 2026,
+   "part": "mia-bolt-74b-q-bfcl-a",
+   "concurrency": 4
+  },
+  "gpqa": {
+   "status": "partial",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "request_seed": 2026,
+   "started": "2026-12-10T16:30:20+00:00",
+   "completed": "2026-12-10T18:35:19+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.7929292929292929,
+   "samples": 198,
+   "split_by_samples": [
+    {
+     "part": "mia-bolt-74b-q-gpqa-share",
+     "log": "2026-12-10T17-43-46-00-00_gpqa-diamond_RGf2rzBXcCis94zBnkrZVH.eval",
+     "samples": 31,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8235294117647058,
+       "stderr": 0.06636189115503133
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Job mb-gpqa on spark-dell3. [mia/gpqa-merge.py: 31 rows of mia-bolt-74b-q-gpqa kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-gpqa-p-share",
+     "log": "2026-12-10T16-30-20-00-00_gpqa-diamond_AhjUrCYhMSTH8PwybVV6VG.eval",
+     "samples": 75,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7948717948717948,
+       "stderr": 0.046016742377954584
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. gpqa split by sample ids (v3c's method): part p = the ids evals/mia/mia-bolt-74b-q-gpqa.claims.json lists under p, claimed from the end of the dataset order while the front run (mia-bolt-74b-q-gpqa) runs the whole set from the front; merged with mia/gpqa-merge.py into mia-bolt-74b-q-gpqa-m. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-main. Bolt add-hosts queue (coordinator 2026-12-10: spark-dell2 / spark-max / spark-main cleared for Mia Bolt): a claim part like those in mia-bolt-t2.json (its label there holds an empty placeholder so that queue skips it). [mia/gpqa-merge.py: 75 rows of mia-bolt-74b-q-gpqa-p kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-gpqa-q-share",
+     "log": "2026-12-10T17-12-56-00-00_gpqa-diamond_75uwkxUqR2LJD5E6XgZZCU.eval",
+     "samples": 48,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7090909090909091,
+       "stderr": 0.06180629713445799
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. gpqa split by sample ids (v3c's method): part q = the ids evals/mia/mia-bolt-74b-q-gpqa.claims.json lists under q, claimed from the end of the dataset order while the front run (mia-bolt-74b-q-gpqa) runs the whole set from the front; merged with mia/gpqa-merge.py into mia-bolt-74b-q-gpqa-m. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-max. Bolt add-hosts queue (coordinator 2026-12-10: spark-dell2 / spark-max / spark-main cleared for Mia Bolt): a claim part like those in mia-bolt-t2.json (its label there holds an empty placeholder so that queue skips it). [mia/gpqa-merge.py: 48 rows of mia-bolt-74b-q-gpqa-q kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-gpqa-b-share",
+     "log": "2026-12-10T17-51-47-00-00_gpqa-diamond_Z3yycJhwdscZAcEkx3VfcE.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9285714285714286,
+       "stderr": 0.07142857142857142
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. gpqa split by sample ids (v3c's method): part b = the ids evals/mia/mia-bolt-74b-q-gpqa.claims.json lists under b, claimed from the end of the dataset order while the front run (mia-bolt-74b-q-gpqa) runs the whole set from the front; merged with mia/gpqa-merge.py into mia-bolt-74b-q-gpqa-m. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-shark. [mia/gpqa-merge.py: 9 rows of mia-bolt-74b-q-gpqa-b kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-gpqa-c-share",
+     "log": "2026-12-10T17-58-03-00-00_gpqa-diamond_jEFQgxokppuGarkbwrytPB.eval",
+     "samples": 15,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9375,
+       "stderr": 0.0625
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. gpqa split by sample ids (v3c's method): part c = the ids evals/mia/mia-bolt-74b-q-gpqa.claims.json lists under c, claimed from the end of the dataset order while the front run (mia-bolt-74b-q-gpqa) runs the whole set from the front; merged with mia/gpqa-merge.py into mia-bolt-74b-q-gpqa-m. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-pny1. [mia/gpqa-merge.py: 15 rows of mia-bolt-74b-q-gpqa-c kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-gpqa-d-share",
+     "log": "2026-12-10T18-04-34-00-00_gpqa-diamond_FQK5ybPey6MMZZLZeycHhe.eval",
+     "samples": 5,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9166666666666666,
+       "stderr": 0.08333333333333333
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. gpqa split by sample ids (v3c's method): part d = the ids evals/mia/mia-bolt-74b-q-gpqa.claims.json lists under d, claimed from the end of the dataset order while the front run (mia-bolt-74b-q-gpqa) runs the whole set from the front; merged with mia/gpqa-merge.py into mia-bolt-74b-q-gpqa-m. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-dell1. [mia/gpqa-merge.py: 5 rows of mia-bolt-74b-q-gpqa-d kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-gpqa-e-share",
+     "log": "2026-12-10T18-08-30-00-00_gpqa-diamond_bHAxfEtkVRsFT2Xcm7wApo.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. gpqa split by sample ids (v3c's method): part e = the ids evals/mia/mia-bolt-74b-q-gpqa.claims.json lists under e, claimed from the end of the dataset order while the front run (mia-bolt-74b-q-gpqa) runs the whole set from the front; merged with mia/gpqa-merge.py into mia-bolt-74b-q-gpqa-m. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-shark. [mia/gpqa-merge.py: 9 rows of mia-bolt-74b-q-gpqa-e kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    },
+    {
+     "part": "mia-bolt-74b-q-gpqa-f-share",
+     "log": "2026-12-10T18-16-09-00-00_gpqa-diamond_kiRxFZySF7P7D2deqdf9UW.eval",
+     "samples": 6,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. gpqa split by sample ids (v3c's method): part f = the ids evals/mia/mia-bolt-74b-q-gpqa.claims.json lists under f, claimed from the end of the dataset order while the front run (mia-bolt-74b-q-gpqa) runs the whole set from the front; merged with mia/gpqa-merge.py into mia-bolt-74b-q-gpqa-m. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-shark. [mia/gpqa-merge.py: 6 rows of mia-bolt-74b-q-gpqa-f kept = its final share in evals/mia/mia-bolt-74b-q-gpqa.claims.json, error-free]"
+    }
+   ],
+   "part": "mia-bolt-74b-q-gpqa-m",
+   "concurrency": 4
+  }
+ }
+}

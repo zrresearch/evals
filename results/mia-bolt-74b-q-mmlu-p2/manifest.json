@@ -1,0 +1,39 @@
+{
+ "label": "mia-bolt-74b-q-mmlu-p2",
+ "model": "Nemotron-3.5-Bolt-Mia",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds Mia phase M5 (2026-12-10): Mia AI Lab's Bolt build as her recipe serves it: MiaAI-Lab/Nemotron-3.5-Bolt-TensorFold-DGX-Spark @6b064a3 (TensorFold ashhart eea9dc9c v1.1.6 + patches/0002 + libbolt, image tensorfold-nemotron-bolt:zig-eea9dc9 from her prepare.sh PULL=0, tf.patches 4425be0c2259), checkpoint nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB @a326822a + LiLiCorr drafter @4c6a5613, her defaults (16 streams x 262144, bf16 KV lazily mapped, LiLiCorr drafts, NV4_FP4 prompt projections, thinking on, reserve 10 GiB). Same suite settings as bolt-74b-lsb-v2's Tier 2 (T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Greedy hash 2c7ef96cc778 (idle) on every host. mmlu_pro split 4 ways by sample id (the same parts as bolt-v2-mmlu-split.json: part 2 of 4 of sets/mmlu_pro_700.txt); merged with mergesamples.py into mia-bolt-74b-q-mmlu. Each job runs through evals/mia/bolt-job.sh: page-cache eviction while idle before the job (her libbolt refuses to grow KV past 4096 tokens when cudaMemGetInfo, which ignores page cache, shows < 3 GiB free), and errored samples are retried with eval-retry after another eviction; 'no memory to grow' errors are counted and reported, not scored as wrong. Host spark-ascent.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8057142857142857,
+     "stderr": 0.029994135011967182
+    }
+   },
+   "started": "2026-12-10T16:50:02+00:00",
+   "completed": "2026-12-10T18:28:21+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-10T16-50-02-00-00_mmlu-pro_CK5BhTR7WV6Eqii3cJh22Z.eval",
+   "request_seed": 2026
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "bfcl_live": {
+  "items": 200,
+  "a": 0.79,
+  "b": 0.79,
+  "diff": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "a_better": 0,
+  "b_better": 0,
+  "p_sign": 1.0,
+  "median_output_tokens": [
+   179.5,
+   179.5
+  ]
+ },
+ "bfcl_multi_turn": {
+  "items": 100,
+  "a": 0.76,
+  "b": 0.76,
+  "diff": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "a_better": 0,
+  "b_better": 0,
+  "p_sign": 1.0,
+  "median_output_tokens": [
+   1917.5,
+   1917.5
+  ]
+ }
+}
