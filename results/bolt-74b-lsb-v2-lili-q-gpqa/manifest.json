@@ -1,0 +1,76 @@
+{
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v2-lili",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "bolt-74b-lsb-v2-lili-q-gpqa",
+ "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-shark. Job lili-gpqa-a: gpqa part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-gpqa with mergesamples.py.",
+ "concurrency": 4,
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "request_seed": 2026,
+   "started": "2026-12-11T18:41:26+00:00",
+   "completed": "2026-12-11T21:16:26+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8282828282828283,
+   "samples": 198,
+   "split_by_samples": [
+    {
+     "part": "bolt-74b-lsb-v2-lili-q-gpqa-a",
+     "log": "2026-12-11T18-41-26-00-00_gpqa-diamond_PpwaZrNyc8GqYh8dmGWMVX.eval",
+     "samples": 66,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7575757575757576,
+       "stderr": 0.05315503147315328
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-shark. Job lili-gpqa-a: gpqa part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-gpqa with mergesamples.py."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-lili-q-gpqa-b",
+     "log": "2026-12-11T18-42-46-00-00_gpqa-diamond_fsKw9hCbDmhgrsHRJTYupC.eval",
+     "samples": 66,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8484848484848485,
+       "stderr": 0.04447269004274806
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-pny1. Job lili-gpqa-b: gpqa part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-gpqa with mergesamples.py."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-lili-q-gpqa-c",
+     "log": "2026-12-11T19-01-38-00-00_gpqa-diamond_QxPDa3oCWhGoSB6yZdf9wZ.eval",
+     "samples": 66,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8787878787878788,
+       "stderr": 0.04048166591345903
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-pny2. Job lili-gpqa-c: gpqa part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-gpqa with mergesamples.py."
+    }
+   ]
+  }
+ }
+}

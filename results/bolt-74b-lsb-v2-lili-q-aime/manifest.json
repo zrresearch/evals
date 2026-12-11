@@ -1,0 +1,35 @@
+{
+ "label": "bolt-74b-lsb-v2-lili-q-aime",
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v2-lili",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili (Bolt-74B-lsb-v2, engine release-bolt-v2-lili/engine, 4 streams) on spark-main. Job lili-aime.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.8333333333333334,
+     "stderr": 0.06920456654478331
+    }
+   },
+   "started": "2026-12-11T16:11:43+00:00",
+   "completed": "2026-12-11T21:07:02+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-11T16-11-43-00-00_aime2025_BM5FWLm3Y3Du2LVZ5zn5wq.eval",
+   "request_seed": null
+  }
+ }
+}

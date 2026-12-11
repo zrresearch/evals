@@ -1,0 +1,116 @@
+{
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v2-lili",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "bolt-74b-lsb-v2-lili-q-ifeval",
+ "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-shark. Job lili-ifeval-a: ifeval part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-ifeval with mergesamples.py.",
+ "concurrency": 4,
+ "tests": {
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "request_seed": 2026,
+   "started": "2026-12-11T20:52:00+00:00",
+   "completed": "2026-12-11T22:27:28+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8576709796672828,
+   "samples": 541,
+   "split_by_samples": [
+    {
+     "part": "bolt-74b-lsb-v2-lili-q-ifeval-a",
+     "log": "2026-12-11T20-52-00-00-00_ifeval_ZeJhbGGCKZND2kpqHGXnKs.eval",
+     "samples": 135,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.8222222222222222,
+       "prompt_strict_stderr": 0.03302789859901718,
+       "prompt_loose_acc": 0.837037037037037,
+       "prompt_loose_stderr": 0.03190541474482841,
+       "inst_strict_acc": 0.824390243902439,
+       "inst_strict_stderr": 0.03516776876472946,
+       "inst_loose_acc": 0.8341463414634146,
+       "inst_loose_stderr": 0.03492614289704602,
+       "final_acc": 0.8294489611562782,
+       "final_stderr": 0.039969503324186535
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-shark. Job lili-ifeval-a: ifeval part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-ifeval with mergesamples.py."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-lili-q-ifeval-b",
+     "log": "2026-12-11T20-55-35-00-00_ifeval_nnqvGkjH9uUmTxcDBXmws8.eval",
+     "samples": 134,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.8507462686567164,
+       "prompt_strict_stderr": 0.030898457881000933,
+       "prompt_loose_acc": 0.8582089552238806,
+       "prompt_loose_stderr": 0.030247891170812592,
+       "inst_strict_acc": 0.85,
+       "inst_strict_stderr": 0.0326307245274333,
+       "inst_loose_acc": 0.8590909090909091,
+       "inst_loose_stderr": 0.03185248695198191,
+       "final_acc": 0.8545115332428765,
+       "final_stderr": 0.036477616861508085
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-pny1. Job lili-ifeval-b: ifeval part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-ifeval with mergesamples.py."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-lili-q-ifeval-c",
+     "log": "2026-12-11T21-03-50-00-00_ifeval_HjbZ2J2dC6QMfVZpLNx6rb.eval",
+     "samples": 136,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.8602941176470589,
+       "prompt_strict_stderr": 0.029837603516731766,
+       "prompt_loose_acc": 0.8676470588235294,
+       "prompt_loose_stderr": 0.029165636824791202,
+       "inst_strict_acc": 0.827906976744186,
+       "inst_strict_stderr": 0.03851804384192456,
+       "inst_loose_acc": 0.8372093023255814,
+       "inst_loose_stderr": 0.03786433116203304,
+       "final_acc": 0.848264363885089,
+       "final_stderr": 0.040957841432795364
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-ascent. Job lili-ifeval-c: ifeval part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-ifeval with mergesamples.py."
+    },
+    {
+     "part": "bolt-74b-lsb-v2-lili-q-ifeval-d",
+     "log": "2026-12-11T21-07-07-00-00_ifeval_JDJXZg5VdjYdvhogENka8F.eval",
+     "samples": 136,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.8970588235294118,
+       "prompt_strict_stderr": 0.026154001274139672,
+       "prompt_loose_acc": 0.9044117647058824,
+       "prompt_loose_stderr": 0.025305704900275113,
+       "inst_strict_acc": 0.8917525773195877,
+       "inst_strict_stderr": 0.02964533322365834,
+       "inst_loose_acc": 0.8969072164948454,
+       "inst_loose_stderr": 0.029295792075175252,
+       "final_acc": 0.8975325955124318,
+       "final_stderr": 0.03232272944028396
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds LiLiCorr flip (2026-12-11): paired Tier 2 of the bolt-v2-lili release build vs bolt-v2's Tier 2 (operator go 12-10 ~23:00, conditional on the checks, met: drafter/gates.md). Engine lsb/lilicorr 03b40095 = upstream e7c523e + patches 0001-0027 and 0040-0047 (tree d89c97c, release/bolt-v2-lili/prepare.sh), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 (sha256-checked) via --drafter with the engine default (NEMOTRON_LILICORR on since the 0046 flip; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-74b-lsb-v2's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build lili on spark-main. Job lili-ifeval-d: ifeval part by sample ids (balanced by bolt-v2 output tokens), merged into bolt-74b-lsb-v2-lili-q-ifeval with mergesamples.py."
+    }
+   ]
+  }
+ }
+}
