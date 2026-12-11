@@ -1,0 +1,38 @@
+{
+ "label": "bolt-74b-lsb-v2-q-livebench-t1",
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v2",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds Mia phase M5 follow-up (operator go 2026-12-10 ~17:45, coordinator): OUR Bolt v2 (build of record) at Mia's sampling defaults, so the her-defaults comparison (paper Table 25) is like for like: checkpoint Bolt-74B-lsb-v2 (library zrresearch-Bolt-74B-lsb-v2, SHA256SUMS-checked), engine TensorFold lsb c281615 (tf-v2) native server, NEMOTRON_SHARED_STREAMS=1 (E0), no drafts, bf16 KV, 256K window, 4 streams; the same build and settings as bolt-74b-lsb-v2's Tier 2 (evals/sparkq/bolt-v2-rest.json) except sampling. Sampling = Mia's Bolt recipe defaults: T=1.0, top_p 0.95, no top_k (her scripts/config.sh lines 90-93; = the checkpoint's generation_config.json), 32768-token cap, conc 4, request timeout 21600 s: the exact flags of mia-bolt-74b-q-*-herdefaults. Greedy hash a2626fc8be3e (idle) on every host. Split by sample ids (evals/mia/split-plan.py, dataset order evals/mia/livebench-order.txt): this is the FRONT run: all ids from the start, stopped by SIGINT once its share is in its log. Merged with evals/mia/split-merge.py into bolt-74b-lsb-v2-q-livebench-t1-m. Host spark-dell1.",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "livebench_coding": {
+   "status": "cancelled",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.6938775510204082,
+     "livebench": 0.6938775510204082
+    }
+   },
+   "started": "2026-12-11T00:51:10+00:00",
+   "completed": "2026-12-11T02:20:37+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-11T00-51-10-00-00_livebench_FVs9zAMrj7mSon2BpHG7P5.eval",
+   "request_seed": 2026
+  }
+ }
+}
