@@ -1,0 +1,41 @@
+{
+ "label": "inkling-2-small-4x-tuned-nf8192-ruler",
+ "model": "Inkling-2-Small",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Inkling-2-Small NVFP4 @e242a97e with config.json log_scaling_n_floor 8192 (as released: 128000; weights identical); TUNED build on tp6 (MOE_TP NVFP4 layers, FP8 attention weights, attention GEMV); prefix caching on; cudagraph_mode FULL_DECODE_ONLY. RULER on its own, same settings as inkling-2-small-4x-tuned-ruler (conc 8, 10 h request limit).",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 8,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7625,
+     "stderr": 0.04787824087586227
+    }
+   },
+   "started": "2026-12-11T16:21:32+00:00",
+   "completed": "2026-12-12T00:52:47+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-11T16-21-32-00-00_ruler_MAwm96M5V5LZ8bTNHL9eAU.eval",
+   "request_seed": 2026
+  }
+ }
+}
