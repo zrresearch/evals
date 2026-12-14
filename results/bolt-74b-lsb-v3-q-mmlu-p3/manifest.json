@@ -1,0 +1,39 @@
+{
+ "label": "bolt-74b-lsb-v3-q-mmlu-p3",
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v3",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds bolt-v3 release (2026-12-13): paired Tier 2 of the bolt-v3 release build vs bolt-v2-lili's Tier 2 (operator go 12-13 ~08:50). Engine lsb/r8-int 9d2a2f53 = upstream e7c523e + patches 0001-0027 and 0040-0072 (tree 636f61b, fatbins 034be67c, release/bolt-v3/prepare.sh; served code = the R8 default a6fdae46: R7 + R8 flips PDL twins, segment launches, tensor-core decode attention for rows at positions >= 8192), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 with block-FP8 attention/conv projections (lili_fp8.py, sha256-checked) via --drafter (engine default on; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-v2-lili's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build v3 on spark-ascent. Job v3-mmlu-p3: mmlu_pro part by sample ids (bolt-v2-lili's part mmlu-p3), merged into bolt-74b-lsb-v3-q-mmlu with mergesamples.py.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8914285714285715,
+     "stderr": 0.02358448660549466
+    }
+   },
+   "started": "2026-12-14T00:50:33+00:00",
+   "completed": "2026-12-14T02:05:09+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-14T00-50-33-00-00_mmlu-pro_2rsfMF6oyUUkJHEudzZQW6.eval",
+   "request_seed": 2026
+  }
+ }
+}

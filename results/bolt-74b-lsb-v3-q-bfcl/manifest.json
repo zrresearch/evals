@@ -1,0 +1,68 @@
+{
+ "label": "bolt-74b-lsb-v3-q-bfcl",
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v3",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds bolt-v3 release (2026-12-13): paired Tier 2 of the bolt-v3 release build vs bolt-v2-lili's Tier 2 (operator go 12-13 ~08:50). Engine lsb/r8-int 9d2a2f53 = upstream e7c523e + patches 0001-0027 and 0040-0072 (tree 636f61b, fatbins 034be67c, release/bolt-v3/prepare.sh; served code = the R8 default a6fdae46: R7 + R8 flips PDL twins, segment launches, tensor-core decode attention for rows at positions >= 8192), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 with block-FP8 attention/conv projections (lili_fp8.py, sha256-checked) via --drafter (engine default on; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-v2-lili's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build v3 (Bolt-74B-lsb-v2, engine release-bolt-v3/engine, 4 streams) on spark-shark. Job v3-bfcl.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.795,
+     "stderr": 0.028617649261360224,
+     "live_multiple_acc": 0.795,
+     "all": 0.795,
+     "live_multiple_sterr": 0.028617649261360224,
+     "all2": 0.028617649261360224
+    }
+   },
+   "started": "2026-12-14T01:10:00+00:00",
+   "completed": "2026-12-14T01:21:42+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-14T01-10-00-00-00_bfcl_Acqt6GFmcXesL8EUfQyBLa.eval",
+   "request_seed": 2026
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.71,
+     "stderr": 0.045604802157206865,
+     "multi_turn_base_acc": 0.71,
+     "all": 0.71,
+     "multi_turn_base_sterr": 0.045604802157206865,
+     "all2": 0.045604802157206865
+    }
+   },
+   "started": "2026-12-14T01:21:46+00:00",
+   "completed": "2026-12-14T01:58:14+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-14T01-21-46-00-00_bfcl_R7XajvjpN9iLsgSunULG7V.eval",
+   "request_seed": 2026
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "label": "bolt-74b-lsb-v3-tc0-s2027-livebench-a",
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v3",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2027,
+ "note": "learning-spark-builds R8 T1b confirmation for the bolt-v3 release (2026-12-13; rounds/R8.md section 11, decision rule written before the run): one image (bolt-v3 release engine 9d2a2f53), served with the FP8-projection LiLiCorr drafter, NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144; arm tc8192 = engine default (tensor-core decode attention for rows at positions >= 8192), arm tc0 = NEMOTRON_ATTN_TC_FROM=0 (scalar attention everywhere, the bolt-v2-lili path). Request seed 2027 (suite seed 2026 otherwise; item sets unchanged) and server TENSORFOLD_SEED_SALT=2027 for AIME's seedless requests; AIME 1 epoch. Items: those whose bolt-v2-lili Tier 2 prompt + reply reached position 8192. Suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s. Arm tc0, livebench_coding part a of 2 (24 items).",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.5416666666666666,
+     "livebench": 0.5416666666666666
+    }
+   },
+   "started": "2026-12-14T09:10:51+00:00",
+   "completed": "2026-12-14T10:07:54+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-14T09-10-51-00-00_livebench_W6ehgZaPoDFnp4NqonzvsS.eval",
+   "request_seed": 2027
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v3",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2027,
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "bolt-74b-lsb-v3-tc0-s2027-gpqa",
+ "note": "learning-spark-builds R8 T1b confirmation for the bolt-v3 release (2026-12-13; rounds/R8.md section 11, decision rule written before the run): one image (bolt-v3 release engine 9d2a2f53), served with the FP8-projection LiLiCorr drafter, NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144; arm tc8192 = engine default (tensor-core decode attention for rows at positions >= 8192), arm tc0 = NEMOTRON_ATTN_TC_FROM=0 (scalar attention everywhere, the bolt-v2-lili path). Request seed 2027 (suite seed 2026 otherwise; item sets unchanged) and server TENSORFOLD_SEED_SALT=2027 for AIME's seedless requests; AIME 1 epoch. Items: those whose bolt-v2-lili Tier 2 prompt + reply reached position 8192. Suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s. Arm tc0, gpqa part a of 3 (37 items).",
+ "concurrency": 4,
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "request_seed": 2027,
+   "started": "2026-12-14T01:59:36+00:00",
+   "completed": "2026-12-14T07:10:48+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.7297297297297297,
+   "samples": 111,
+   "split_by_samples": [
+    {
+     "part": "bolt-74b-lsb-v3-tc0-s2027-gpqa-a",
+     "log": "2026-12-14T01-59-36-00-00_gpqa-diamond_fEbWMBxdHU46HHdwtpoSDd.eval",
+     "samples": 37,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7837837837837838,
+       "stderr": 0.06861056852129647
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R8 T1b confirmation for the bolt-v3 release (2026-12-13; rounds/R8.md section 11, decision rule written before the run): one image (bolt-v3 release engine 9d2a2f53), served with the FP8-projection LiLiCorr drafter, NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144; arm tc8192 = engine default (tensor-core decode attention for rows at positions >= 8192), arm tc0 = NEMOTRON_ATTN_TC_FROM=0 (scalar attention everywhere, the bolt-v2-lili path). Request seed 2027 (suite seed 2026 otherwise; item sets unchanged) and server TENSORFOLD_SEED_SALT=2027 for AIME's seedless requests; AIME 1 epoch. Items: those whose bolt-v2-lili Tier 2 prompt + reply reached position 8192. Suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s. Arm tc0, gpqa part a of 3 (37 items)."
+    },
+    {
+     "part": "bolt-74b-lsb-v3-tc0-s2027-gpqa-b",
+     "log": "2026-12-14T03-37-07-00-00_gpqa-diamond_XPg2BXCHAsJKAyDLCrCjiK.eval",
+     "samples": 37,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7567567567567568,
+       "stderr": 0.07150679219093488
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R8 T1b confirmation for the bolt-v3 release (2026-12-13; rounds/R8.md section 11, decision rule written before the run): one image (bolt-v3 release engine 9d2a2f53), served with the FP8-projection LiLiCorr drafter, NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144; arm tc8192 = engine default (tensor-core decode attention for rows at positions >= 8192), arm tc0 = NEMOTRON_ATTN_TC_FROM=0 (scalar attention everywhere, the bolt-v2-lili path). Request seed 2027 (suite seed 2026 otherwise; item sets unchanged) and server TENSORFOLD_SEED_SALT=2027 for AIME's seedless requests; AIME 1 epoch. Items: those whose bolt-v2-lili Tier 2 prompt + reply reached position 8192. Suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s. Arm tc0, gpqa part b of 3 (37 items)."
+    },
+    {
+     "part": "bolt-74b-lsb-v3-tc0-s2027-gpqa-c",
+     "log": "2026-12-14T05-27-01-00-00_gpqa-diamond_73FPdbcWYCvrvCAm3xmMoj.eval",
+     "samples": 37,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.6486486486486487,
+       "stderr": 0.07956541321016079
+      }
+     },
+     "concurrency": 4,
+     "note": "learning-spark-builds R8 T1b confirmation for the bolt-v3 release (2026-12-13; rounds/R8.md section 11, decision rule written before the run): one image (bolt-v3 release engine 9d2a2f53), served with the FP8-projection LiLiCorr drafter, NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144; arm tc8192 = engine default (tensor-core decode attention for rows at positions >= 8192), arm tc0 = NEMOTRON_ATTN_TC_FROM=0 (scalar attention everywhere, the bolt-v2-lili path). Request seed 2027 (suite seed 2026 otherwise; item sets unchanged) and server TENSORFOLD_SEED_SALT=2027 for AIME's seedless requests; AIME 1 epoch. Items: those whose bolt-v2-lili Tier 2 prompt + reply reached position 8192. Suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s. Arm tc0, gpqa part c of 3 (37 items)."
+    }
+   ]
+  }
+ }
+}

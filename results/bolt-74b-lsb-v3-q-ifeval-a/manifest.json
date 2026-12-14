@@ -1,0 +1,43 @@
+{
+ "label": "bolt-74b-lsb-v3-q-ifeval-a",
+ "model": "Nemotron-3.5-Bolt-74B-lsb-v3",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "learning-spark-builds bolt-v3 release (2026-12-13): paired Tier 2 of the bolt-v3 release build vs bolt-v2-lili's Tier 2 (operator go 12-13 ~08:50). Engine lsb/r8-int 9d2a2f53 = upstream e7c523e + patches 0001-0027 and 0040-0072 (tree 636f61b, fatbins 034be67c, release/bolt-v3/prepare.sh; served code = the R8 default a6fdae46: R7 + R8 flips PDL twins, segment launches, tensor-core decode attention for rows at positions >= 8192), checkpoint Bolt-74B-lsb-v2 (sha256-checked, as bolt-v2), NVIDIA LiLiCorr drafter @4c6a5613 with block-FP8 attention/conv projections (lili_fp8.py, sha256-checked) via --drafter (engine default on; class D), NEMOTRON_SHARED_STREAMS=1, bf16 KV, 4 streams x 262144. Same suite settings as bolt-v2-lili's Tier 2 (suite 2026.11-2, T=0.6, top_p 0.95, 32768 tokens, conc 4, request timeout 21600 s). Build v3 on spark-ascent. Job v3-ifeval-a: ifeval part by sample ids (bolt-v2-lili's part ifeval-a), merged into bolt-74b-lsb-v3-q-ifeval with mergesamples.py.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.8148148148148148,
+     "prompt_strict_stderr": 0.03355677216313144,
+     "prompt_loose_acc": 0.837037037037037,
+     "prompt_loose_stderr": 0.03190541474482841,
+     "inst_strict_acc": 0.8195121951219512,
+     "inst_strict_stderr": 0.03522086758387993,
+     "inst_loose_acc": 0.8341463414634146,
+     "inst_loose_stderr": 0.03492614289704602,
+     "final_acc": 0.8263775971093044,
+     "final_stderr": 0.040205689190065105
+    }
+   },
+   "started": "2026-12-13T22:51:02+00:00",
+   "completed": "2026-12-13T23:50:07+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-13T22-51-02-00-00_ifeval_dqKPfryVVDTmy8Piz54TaA.eval",
+   "request_seed": 2026
+  }
+ }
+}
