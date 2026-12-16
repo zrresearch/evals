@@ -1,0 +1,60 @@
+{
+ "label": "inkling-2-small-mul1-2x-final-c",
+ "model": "Inkling-2-Small-mul1-TP2",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Part c of inkling-2-small-mul1-2x-final: the same build (mix2n-l30-top24-dh sha-equal; image tensorfold-inkling2-small:mul1-0118 from the same source and label f126676ecb1d as part A's, but a separate build (build 3 of 3): tensorfold-native the same size, about 6.4K bytes differ, all in cubin internal-symbol hashes and the build id; the same .env but addresses; greedy reply hashes equal to part A's) on another pair of GB10s; merged into the main label.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.9,
+     "stderr": 0.04734320764739994
+    }
+   },
+   "started": "2026-12-15T01:37:18+00:00",
+   "completed": "2026-12-15T06:16:33+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-15T01-37-18-00-00_aime2025_Za9fsU997rmfW5S79CjhQn.eval",
+   "request_seed": null
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7875,
+     "stderr": 0.04602472505573168
+    }
+   },
+   "started": "2026-12-15T06:16:36+00:00",
+   "completed": "2026-12-15T11:31:02+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-15T06-16-36-00-00_ruler_h9woVPXziLkZjVpXyAhrny.eval",
+   "request_seed": 2026
+  }
+ }
+}

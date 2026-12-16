@@ -1,0 +1,174 @@
+{
+ "label": "inkling-2-small-mul1-2x-top24",
+ "model": "Inkling-2-Small-mul1-TP2",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Inkling-2-Small, our EXL3 mul1 2-node mix (2.0 bpw routed experts with 24 layers at 3.0, avg expert bpw 2.510; attention 6 bpw, head 8; drafter head BF16), TP=2 on two GB10s, Mia TensorFold recipe @bea5f8f (patches 0001-0089), fp8 KV, 2 x 262144, DSpark, prompt cache on, default memory reserve. Paired with inkling-2-small-tf2x (same suite, sampling, tests).",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": [
+  2
+ ],
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8838383838383839,
+     "stderr": 0.022828881775249357
+    }
+   },
+   "started": "2026-12-13T16:12:32+00:00",
+   "completed": "2026-12-13T23:31:20+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-13T16-12-32-00-00_gpqa-diamond_ZinasKtUiu5TVpWy2BPzCw.eval",
+   "request_seed": 2026,
+   "part": "inkling-2-small-mul1-2x-top24",
+   "concurrency": 2
+  },
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8714285714285714,
+     "stderr": 0.012660461716778659
+    }
+   },
+   "started": "2026-12-13T23:31:27+00:00",
+   "completed": "2026-12-14T08:56:00+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-13T23-31-27-00-00_mmlu-pro_Ap4ewSYoinx3jZ467whKxL.eval",
+   "request_seed": 2026,
+   "part": "inkling-2-small-mul1-2x-top24",
+   "concurrency": 2
+  },
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.8916666666666667,
+     "stderr": 0.04097120753338001
+    }
+   },
+   "started": "2026-12-14T08:56:04+00:00",
+   "completed": "2026-12-14T13:38:13+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-14T08-56-04-00-00_aime2025_6K7xmcTNDAHe8JcDs6ReWE.eval",
+   "request_seed": null,
+   "part": "inkling-2-small-mul1-2x-top24",
+   "concurrency": 2
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.9390018484288355,
+     "prompt_strict_stderr": 0.010298991057745859,
+     "prompt_loose_acc": 0.9482439926062847,
+     "prompt_loose_stderr": 0.00953330643861562,
+     "inst_strict_acc": 0.9568345323741008,
+     "inst_strict_stderr": 0.007477146644692618,
+     "inst_loose_acc": 0.9652278177458034,
+     "inst_loose_stderr": 0.0064818032040727,
+     "final_acc": 0.952327047788756,
+     "final_stderr": 0.012551498897302098
+    }
+   },
+   "started": "2026-12-14T13:38:18+00:00",
+   "completed": "2026-12-14T17:15:05+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-14T13-38-18-00-00_ifeval_Pzsmd4TU2vWRjSyg8xE4eQ.eval",
+   "request_seed": 2026,
+   "part": "inkling-2-small-mul1-2x-top24",
+   "concurrency": 2
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.78125,
+     "livebench": 0.78125
+    }
+   },
+   "started": "2026-12-14T11:19:03+00:00",
+   "completed": "2026-12-14T14:10:39+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-14T11-19-03-00-00_livebench_GnhYHRAsZfzbeNyCnX2SSZ.eval",
+   "request_seed": 2026,
+   "part": "inkling-2-small-mul1-2x-top24-b",
+   "concurrency": 2
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7625,
+     "stderr": 0.04787824087586227
+    }
+   },
+   "started": "2026-12-14T14:10:48+00:00",
+   "completed": "2026-12-14T21:33:18+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-14T14-10-48-00-00_ruler_2Q5Xy3NT2pdXZtgfqqs3Ub.eval",
+   "request_seed": 2026,
+   "part": "inkling-2-small-mul1-2x-top24-b",
+   "concurrency": 2
+  }
+ },
+ "parts": [
+  "inkling-2-small-mul1-2x-top24",
+  "inkling-2-small-mul1-2x-top24-b"
+ ]
+}

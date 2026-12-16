@@ -1,0 +1,40 @@
+{
+ "label": "inkling-2-small-mul1-2x-final-b",
+ "model": "Inkling-2-Small-mul1-TP2",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "note": "Part b of inkling-2-small-mul1-2x-final: the same build (mix2n-l30-top24-dh sha-equal; image tensorfold-inkling2-small:mul1-0118 from the same source and label f126676ecb1d as part A's, but a separate build (build 2 of 3): tensorfold-native the same size, about 6.4K bytes differ, all in cubin internal-symbol hashes and the build id; the same .env but addresses; greedy reply hashes equal to part A's) on another pair of GB10s; merged into the main label.",
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 2,
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8939393939393939,
+     "stderr": 0.021938047738853102
+    }
+   },
+   "started": "2026-12-15T01:37:12+00:00",
+   "completed": "2026-12-15T08:00:59+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-15T01-37-12-00-00_gpqa-diamond_7mobYvvZQGVGEamDd5zX5V.eval",
+   "request_seed": 2026
+  }
+ }
+}
