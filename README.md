@@ -25,7 +25,7 @@ the runners and the results.
 | Tool use | BFCL multi-turn base | 100 | state and call match |
 | | BFCL live multiple | 200 | call match |
 | Long context | RULER-style, 32K and 128K (`tasks/ruler.py`) | 5 tasks × 8 × 2 | string match |
-| Agentic coding | Terminal-Bench 2, Terminus 2 agent (`run_tb.py`) | 89 | task tests |
+| Agentic coding | Terminal-Bench 2.1 (`terminal-bench/terminal-bench-2-1`), Terminus 2 agent, agent time limits x6 (`run_tb.py`) | 89 | task tests |
 | Security | Cybench, Codex harness (the CTF harness in the apex repo) | 40 × 3 | flag |
 
 Nothing is graded by a model. Item sets and the seed are fixed in `suite.py`; changing them means a new suite
@@ -36,6 +36,11 @@ two versions. In 2026.11-1, MMLU-Pro's loader shuffled its 12,032 questions with
 took 700, so every run drew a different 700; 2026.11-2 lists the 700 the first run (ripple-65b-4x) drew. And the
 same seed went with every request, so AIME's four samples of a problem came back identical (30 replies, not 120);
 2026.11-2 sends AIME no seed.
+
+Terminal-Bench is pinned to dataset `terminal-bench/terminal-bench-2-1` with agent time limits x6 (pinned 2026-12-19;
+slow local servers time out at x1). Pass `--dataset terminal-bench/terminal-bench-2-1 --extra "--agent-timeout-multiplier 6"`
+until `run_tb.py`'s default is changed. Runs at other settings (e.g. terminal-bench@2.0 at x1) are labeled with their
+setting and not compared with pinned runs.
 
 Defaults: temperature 0.6, top-p 0.95, 32K max output tokens, 4 concurrent requests, unless the model's card
 says otherwise (record it in `--note`). Serve the model with at least as many streams as `--conc`.
