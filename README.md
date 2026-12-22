@@ -38,9 +38,25 @@ same seed went with every request, so AIME's four samples of a problem came back
 2026.11-2 sends AIME no seed.
 
 Terminal-Bench is pinned to dataset `terminal-bench/terminal-bench-2-1` with agent time limits x6 (pinned 2026-12-19;
-slow local servers time out at x1). Pass `--dataset terminal-bench/terminal-bench-2-1 --extra "--agent-timeout-multiplier 6"`
-until `run_tb.py`'s default is changed. Runs at other settings (e.g. terminal-bench@2.0 at x1) are labeled with their
+slow local servers time out at x1). These are `run_tb.py`'s defaults. Each Terminus 2 model call also gets a 32K reply
+cap and a 3-hour timeout (`--llm-kwargs`). Harbor sets neither: litellm then cuts any call longer than 600 s and the
+agent retries it from scratch, and a server with a small default reply cap truncates long replies. Both happened in
+our first runs. Runs at other settings (e.g. terminal-bench@2.0 at x1, or no per-call kwargs) are labeled with their
 setting and not compared with pinned runs.
+
+Terminal-Bench is the longest test in the suite (about 25-50 hours on 4 slots for the builds we have run). Measured on
+eleven finished x6 runs:
+
+- Most slot time (44-74%) goes to trials that run out their x6 limit, so only more concurrency or a faster server
+  shortens a run much.
+- Run the longest tasks first: `--task-order sets/tb21-order.json` lists the 89 tasks by measured duration on earlier
+  runs, averaged with each task's own time limit. In simulation it saves about an hour per run, and up to 3.5 hours.
+  Harbor runs a config's task list in order; `-i` only filters and keeps the dataset order.
+- Check the prompt cache after the first ten trials. Terminus 2 resends an append-only chat each turn, so 85% or more
+  of prompt tokens should come from the server's cache (we measured 93-95% on vLLM and TensorFold). A server that
+  reports none is reading every turn's full history again.
+- If a second server with the same build is free, split the run: give it a fixed, disjoint list of tasks the first
+  run has not started, count each task once from the run that owns it, and merge by task.
 
 Defaults: temperature 0.6, top-p 0.95, 32K max output tokens, 4 concurrent requests, unless the model's card
 says otherwise (record it in `--note`). Serve the model with at least as many streams as `--conc`.
