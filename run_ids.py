@@ -21,11 +21,14 @@ REPO = Path(__file__).resolve().parent
 
 
 def as_user(cmd, env):
-    e = " ".join(f"{k}={shlex.quote(v)}" for k, v in env.items())
-    full = f"cd {EVAL_HOME} && env {e} {cmd}"
+    # Variables reach the child through its process environment, not its command line, so secrets such as
+    # SPARK_API_KEY never show in ps (a command line is readable by every local user; an environment is not).
+    penv = {**os.environ, **env}
+    full = f"cd {shlex.quote(str(EVAL_HOME))} && {cmd}"
     if os.geteuid() == 0:
-        return subprocess.run(["runuser", "-u", EVAL_USER, "--", "bash", "-c", full], capture_output=True, text=True)
-    return subprocess.run(["bash", "-c", full], capture_output=True, text=True)
+        return subprocess.run(["runuser", "-u", EVAL_USER, "--", "bash", "-c", full], env=penv,
+                              capture_output=True, text=True)
+    return subprocess.run(["bash", "-c", full], env=penv, capture_output=True, text=True)
 
 
 def main():
