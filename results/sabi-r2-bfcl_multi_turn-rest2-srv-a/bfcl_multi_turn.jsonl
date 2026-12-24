@@ -1,0 +1,10 @@
+{"id": "multi_turn_base_101", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19887, "input_tokens": 11673, "seconds": 12534.8, "limit": null}
+{"id": "multi_turn_base_167", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 2340, "input_tokens": 10221, "seconds": 1552.9, "limit": null}
+{"id": "multi_turn_base_173", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 2386, "input_tokens": 11819, "seconds": 1574.9, "limit": null}
+{"id": "multi_turn_base_178", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 2966, "input_tokens": 7855, "seconds": 1915.5, "limit": null}
+{"id": "multi_turn_base_187", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 2476, "input_tokens": 8062, "seconds": 1630.8, "limit": null}
+{"id": "multi_turn_base_23", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 598, "input_tokens": 8439, "seconds": 460.6, "limit": null}
+{"id": "multi_turn_base_36", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1349, "input_tokens": 13106, "seconds": 952.0, "limit": null}
+{"id": "multi_turn_base_67", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1598, "input_tokens": 11190, "seconds": 1100.5, "limit": null}
+{"id": "multi_turn_base_79", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 1024, "input_tokens": 8345, "seconds": 745.4, "limit": null}
+{"id": "multi_turn_base_91", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 740, "input_tokens": 2882, "seconds": 553.4, "limit": null}

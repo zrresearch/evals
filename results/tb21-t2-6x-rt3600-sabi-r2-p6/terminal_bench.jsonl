@@ -1,0 +1,16 @@
+{"id": "terminal-bench/bn-fit-modify", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 22079, "input_tokens": 101398, "seconds": null, "limit": null}
+{"id": "terminal-bench/break-filter-js-from-html", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 8674, "input_tokens": 5750, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/caffe-cifar-10", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 47018, "input_tokens": 2600194, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/compile-compcert", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 32809, "input_tokens": 1741555, "seconds": null, "limit": null}
+{"id": "terminal-bench/constraints-scheduling", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 9189, "input_tokens": 18447, "seconds": null, "limit": null}
+{"id": "terminal-bench/distribution-search", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 6078, "input_tokens": 1060, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/filter-js-from-html", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 24685, "input_tokens": 46422, "seconds": null, "limit": null}
+{"id": "terminal-bench/gpt2-codegolf", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 12848, "input_tokens": 6980, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/modernize-scientific-stack", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4673, "input_tokens": 13870, "seconds": null, "limit": null}
+{"id": "terminal-bench/protein-assembly", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 23665, "input_tokens": 109748, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/prove-plus-comm", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7894, "input_tokens": 9187, "seconds": null, "limit": null}
+{"id": "terminal-bench/pytorch-model-recovery", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 9623, "input_tokens": 56342, "seconds": null, "limit": null}
+{"id": "terminal-bench/raman-fitting", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 13168, "input_tokens": 77759, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/rstan-to-pystan", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 23967, "input_tokens": 452255, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/torch-pipeline-parallelism", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 2280, "input_tokens": 1174, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/video-processing", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 32923, "input_tokens": 223844, "seconds": null, "limit": "AgentTimeoutError"}

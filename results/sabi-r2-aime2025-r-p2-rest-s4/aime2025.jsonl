@@ -1,0 +1,16 @@
+{"id": "10", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 15017, "input_tokens": 978, "seconds": 7427.7, "limit": null}
+{"id": "18", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 2901, "input_tokens": 342, "seconds": 1271.6, "limit": null}
+{"id": "22", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 13315, "input_tokens": 402, "seconds": 6499.4, "limit": null}
+{"id": "26", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8143, "input_tokens": 333, "seconds": 3798.1, "limit": null}
+{"id": "10", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 16254, "input_tokens": 146, "seconds": 8104.0, "limit": null}
+{"id": "18", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 2098, "input_tokens": 342, "seconds": 912.1, "limit": null}
+{"id": "22", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 12471, "input_tokens": 402, "seconds": 6045.2, "limit": null}
+{"id": "26", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 9111, "input_tokens": 333, "seconds": 4471.6, "limit": null}
+{"id": "10", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 19142, "input_tokens": 146, "seconds": 10035.7, "limit": null}
+{"id": "18", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 2373, "input_tokens": 342, "seconds": 1224.7, "limit": null}
+{"id": "22", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 15246, "input_tokens": 402, "seconds": 8431.7, "limit": null}
+{"id": "26", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 8305, "input_tokens": 333, "seconds": 4510.6, "limit": null}
+{"id": "10", "epoch": 4, "score": 1.0, "error": false, "output_tokens": 12194, "input_tokens": 146, "seconds": 6922.1, "limit": null}
+{"id": "18", "epoch": 4, "score": 1.0, "error": false, "output_tokens": 2427, "input_tokens": 342, "seconds": 1632.2, "limit": null}
+{"id": "22", "epoch": 4, "score": 1.0, "error": false, "output_tokens": 19165, "input_tokens": 402, "seconds": 10718.3, "limit": null}
+{"id": "26", "epoch": 4, "score": 1.0, "error": false, "output_tokens": 12325, "input_tokens": 333, "seconds": 7348.0, "limit": null}

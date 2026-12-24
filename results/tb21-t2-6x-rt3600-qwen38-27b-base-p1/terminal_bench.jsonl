@@ -1,0 +1,16 @@
+{"id": "terminal-bench/break-filter-js-from-html", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 21942, "input_tokens": 77682, "seconds": null, "limit": null}
+{"id": "terminal-bench/build-cython-ext", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 15441, "input_tokens": 114095, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/compile-compcert", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 50504, "input_tokens": 772436, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/extract-moves-from-video", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 36134, "input_tokens": 602207, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/filter-js-from-html", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 15351, "input_tokens": 57983, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-ocaml-gc", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 36946, "input_tokens": 885521, "seconds": null, "limit": null}
+{"id": "terminal-bench/gcode-to-text", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 20345, "input_tokens": 148609, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/git-multibranch", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 12907, "input_tokens": 133984, "seconds": null, "limit": null}
+{"id": "terminal-bench/gpt2-codegolf", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 781, "input_tokens": 2212, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/hf-model-inference", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4495, "input_tokens": 44084, "seconds": null, "limit": null}
+{"id": "terminal-bench/install-windows-3.11", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 75540, "input_tokens": 973976, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/make-doom-for-mips", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 16733, "input_tokens": 188986, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/modernize-scientific-stack", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7956, "input_tokens": 27891, "seconds": null, "limit": null}
+{"id": "terminal-bench/polyglot-rust-c", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 0, "input_tokens": 0, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/video-processing", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 66046, "input_tokens": 888695, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/vulnerable-secret", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 9643, "input_tokens": 59734, "seconds": null, "limit": null}

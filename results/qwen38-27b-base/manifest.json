@@ -1,0 +1,1275 @@
+{
+ "model": "qwen38-27b",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "qwen38-27b-base",
+ "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11.",
+ "concurrency": 7,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "request_seed": 2026,
+   "started": "2026-12-24T04:27:19+00:00",
+   "completed": "2026-12-24T11:37:44+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "mean": 0.8,
+   "samples": 80,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-ruler-s1",
+     "log": "2026-12-24T04-27-19-00-00_ruler_i4DJdJsbEJEvuL9qCbU7DX.eval",
+     "samples": 4,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ruler-s2",
+     "log": "2026-12-24T04-27-19-00-00_ruler_4swc7CpjgbiLT5ki4yreMf.eval",
+     "samples": 18,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.8333333333333334,
+       "stderr": 0.09038769075777342
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ruler-s3",
+     "log": "2026-12-24T04-27-19-00-00_ruler_RcwGwmM7hvtn9SJbJAjVkn.eval",
+     "samples": 20,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.85,
+       "stderr": 0.08191780219091253
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ruler-s4",
+     "log": "2026-12-24T04-27-19-00-00_ruler_BYpTMTNSSHExdQfn2KFaRD.eval",
+     "samples": 19,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.8421052631578947,
+       "stderr": 0.085947008518708
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ruler-s5",
+     "log": "2026-12-24T04-27-19-00-00_ruler_ifMdTfP5bc3sdojGsdeLUd.eval",
+     "samples": 19,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.8421052631578947,
+       "stderr": 0.085947008518708
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "request_seed": 2026,
+   "started": "2026-12-24T04:00:49+00:00",
+   "completed": "2026-12-24T10:09:41+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.67,
+   "samples": 100,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-bfcl_multi_turn",
+     "log": "2026-12-24T04-00-49-00-00_bfcl_PCAdyrqjnMU3kfR82APcs6.eval",
+     "samples": 100,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.67,
+       "stderr": 0.04725815626252609,
+       "multi_turn_base_acc": 0.67,
+       "all": 0.67,
+       "multi_turn_base_sterr": 0.04725815626252609,
+       "all2": 0.04725815626252609
+      }
+     },
+     "concurrency": 28,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  },
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "request_seed": 2026,
+   "started": "2026-12-24T11:31:13+00:00",
+   "completed": "2026-12-24T12:17:22+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.67,
+   "samples": 200,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-bfcl_live",
+     "log": "2026-12-24T11-31-13-00-00_bfcl_bfuByo6qTa2WfHvCJnNEHB.eval",
+     "samples": 200,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.67,
+       "stderr": 0.033332495801873425,
+       "live_multiple_acc": 0.67,
+       "all": 0.67,
+       "live_multiple_sterr": 0.033332495801873425,
+       "all2": 0.033332495801873425
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "request_seed": 2026,
+   "started": "2026-12-24T06:06:26+00:00",
+   "completed": "2026-12-24T12:55:46+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.922365988909427,
+   "samples": 541,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-ifeval-s1-s1-s1",
+     "log": "2026-12-24T06-06-26-00-00_ifeval_aUHuJm9ST2nLTqigMGELHf.eval",
+     "samples": 76,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.868421052631579,
+       "prompt_strict_stderr": 0.03903262361629296,
+       "prompt_loose_acc": 0.881578947368421,
+       "prompt_loose_stderr": 0.03730907073357322,
+       "inst_strict_acc": 0.9032258064516129,
+       "inst_strict_stderr": 0.02970628282739215,
+       "inst_loose_acc": 0.9193548387096774,
+       "inst_loose_stderr": 0.026081806965841427,
+       "final_acc": 0.8931451612903226,
+       "final_stderr": 0.040768993013450806
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ifeval-s3-s1-s1",
+     "log": "2026-12-24T06-06-26-00-00_ifeval_JsmdcJFW5zfVfbRXrUwAJC.eval",
+     "samples": 78,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9358974358974359,
+       "prompt_strict_stderr": 0.027912996874574568,
+       "prompt_loose_acc": 0.9487179487179487,
+       "prompt_loose_stderr": 0.025136562726294533,
+       "inst_strict_acc": 0.9583333333333334,
+       "inst_strict_stderr": 0.018057810104550487,
+       "inst_loose_acc": 0.9666666666666667,
+       "inst_loose_stderr": 0.016449888923602055,
+       "final_acc": 0.9524038461538462,
+       "final_stderr": 0.03131143592621532
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ifeval-s7-s1-s1",
+     "log": "2026-12-24T06-06-26-00-00_ifeval_XvGMc3hFRhkpx6tp4dzj3N.eval",
+     "samples": 78,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9102564102564102,
+       "prompt_strict_stderr": 0.032571535227231045,
+       "prompt_loose_acc": 0.9230769230769231,
+       "prompt_loose_stderr": 0.030367001305835493,
+       "inst_strict_acc": 0.9322033898305084,
+       "inst_strict_stderr": 0.025529820252780316,
+       "inst_loose_acc": 0.940677966101695,
+       "inst_loose_stderr": 0.024273844499451913,
+       "final_acc": 0.9265536723163842,
+       "final_stderr": 0.03842627315536611
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ifeval-s6-s1-s1",
+     "log": "2026-12-24T06-06-26-00-00_ifeval_ZrHKDmUd9V55ufRoZMypB6.eval",
+     "samples": 78,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9102564102564102,
+       "prompt_strict_stderr": 0.03257153522723105,
+       "prompt_loose_acc": 0.9487179487179487,
+       "prompt_loose_stderr": 0.025136562726294533,
+       "inst_strict_acc": 0.9421487603305785,
+       "inst_strict_stderr": 0.02130846744754058,
+       "inst_loose_acc": 0.9669421487603306,
+       "inst_loose_stderr": 0.01629610821831263,
+       "final_acc": 0.942016317016317,
+       "final_stderr": 0.0286109007012979
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ifeval-s4-s1-s1",
+     "log": "2026-12-24T06-45-27-00-00_ifeval_g4zmfcwkyDvr3J9ja6a8c2.eval",
+     "samples": 78,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9743589743589743,
+       "prompt_strict_stderr": 0.018012824956774587,
+       "prompt_loose_acc": 0.9871794871794872,
+       "prompt_loose_stderr": 0.012820512820512818,
+       "inst_strict_acc": 0.9834710743801653,
+       "inst_strict_stderr": 0.011555032425872172,
+       "inst_loose_acc": 0.9917355371900827,
+       "inst_loose_stderr": 0.008244627437898536,
+       "final_acc": 0.9841862682771774,
+       "final_stderr": 0.027858444416968976
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ifeval-s2-s1-s1",
+     "log": "2026-12-24T07-08-58-00-00_ifeval_bTthGwuhmwgThsTCpurDte.eval",
+     "samples": 75,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9066666666666666,
+       "prompt_strict_stderr": 0.033816320668333254,
+       "prompt_loose_acc": 0.9466666666666667,
+       "prompt_loose_stderr": 0.026120533728893863,
+       "inst_strict_acc": 0.9357798165137615,
+       "inst_strict_stderr": 0.023523636262450034,
+       "inst_loose_acc": 0.963302752293578,
+       "inst_loose_stderr": 0.018031595934301994,
+       "final_acc": 0.9381039755351681,
+       "final_stderr": 0.03204062603937314
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-ifeval-s5-s1-s1",
+     "log": "2026-12-24T07-50-31-00-00_ifeval_nXnutBSQpPL3AdwdewxLT5.eval",
+     "samples": 78,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9487179487179487,
+       "prompt_strict_stderr": 0.025136562726294533,
+       "prompt_loose_acc": 0.9615384615384616,
+       "prompt_loose_stderr": 0.021915495473007293,
+       "inst_strict_acc": 0.9669421487603306,
+       "inst_strict_stderr": 0.016045959446333722,
+       "inst_loose_acc": 0.9752066115702479,
+       "inst_loose_stderr": 0.013902838257813027,
+       "final_acc": 0.9631012926467472,
+       "final_stderr": 0.03361890744131375
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  },
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "request_seed": null,
+   "started": "2026-12-24T02:14:48+00:00",
+   "completed": "2026-12-24T13:46:56+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.7333333333333333,
+   "samples": 120,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s1-s1",
+     "log": "2026-12-24T02-14-48-00-00_aime2025_74BNqXHqKPua6yKG6HWduT.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s1-s1",
+     "log": "2026-12-24T02-14-48-00-00_aime2025_GmXCSyX5pajCNDTFvzEvgz.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s2-s1",
+     "log": "2026-12-24T02-20-18-00-00_aime2025_MzsuCqRN42ep5csppYJHEp.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s2-s1-s1",
+     "log": "2026-12-24T04-00-49-00-00_aime2025_gHZPNuUj82rKbHJdrqWLkq.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s3-s1-s1",
+     "log": "2026-12-24T04-27-20-00-00_aime2025_YxLUJMkdQe5Bzd6mpvLfQK.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.5,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s3-s1-s1",
+     "log": "2026-12-24T04-27-20-00-00_aime2025_Pj3xJwiYEPwLrvrnBHWjP7.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.25,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s4-s1-s1",
+     "log": "2026-12-24T04-27-20-00-00_aime2025_jEfKQjSsPFDvWnJYn5HPJg.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.5,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s4-s1-s1",
+     "log": "2026-12-24T04-27-20-00-00_aime2025_6oQvMfcctRefZhcgWyVyi3.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.5,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s8-s1-s1",
+     "log": "2026-12-24T11-10-13-00-00_aime2025_JrDnknxWbyjp2j5JmD8EFB.eval",
+     "samples": 20,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.95,
+       "stderr": 0.04999999999999999
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s7-s1-s1",
+     "log": "2026-12-24T11-10-13-00-00_aime2025_5aZsEZPTqFZXRigZeRQH8h.eval",
+     "samples": 12,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s7-s1-s1",
+     "log": "2026-12-24T11-14-13-00-00_aime2025_UrwqzsbQfcuu2hieY63LSK.eval",
+     "samples": 16,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.875,
+       "stderr": 0.125
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s6-s1-s1",
+     "log": "2026-12-24T11-14-14-00-00_aime2025_hrqoZp2wDeGTkCvv9AsVri.eval",
+     "samples": 8,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s8-s1-s1",
+     "log": "2026-12-24T11-14-13-00-00_aime2025_2D7GxFRLYeF5WaGbffpHMs.eval",
+     "samples": 16,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s6-s1-s1",
+     "log": "2026-12-24T11-14-14-00-00_aime2025_DbCpTVxPQc8jwuU2DjMgiP.eval",
+     "samples": 8,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.875,
+       "stderr": 0.125
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p1-s5-s1-s1",
+     "log": "2026-12-24T06-06-25-00-00_aime2025_HDVskZH8YemaoU7uNqpGfu.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.5,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-aime2025-p2r-s5-s1-s1",
+     "log": "2026-12-24T07-38-59-00-00_aime2025_KxFpHmngLAB8LoTxipVK8B.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.75,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "request_seed": 2026,
+   "started": "2026-12-24T04:27:21+00:00",
+   "completed": "2026-12-24T14:13:46+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.7578125,
+   "samples": 128,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-livebench_coding-s2-s1-s1",
+     "log": "2026-12-24T04-27-21-00-00_livebench_G6CWKF6P9zh8DcNmNjGQLM.eval",
+     "samples": 18,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.8333333333333334,
+       "livebench": 0.8333333333333334
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s3-s1-s1",
+     "log": "2026-12-24T05-07-53-00-00_livebench_dL88jrdkUPJk5wECX47CYt.eval",
+     "samples": 18,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.8333333333333334,
+       "livebench": 0.8333333333333334
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s7-s1-s1",
+     "log": "2026-12-24T05-14-23-00-00_livebench_JTJVJkwesVyWARBBDaSLdu.eval",
+     "samples": 18,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.7222222222222222,
+       "livebench": 0.7222222222222222
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s5-s1-s1",
+     "log": "2026-12-24T05-24-54-00-00_livebench_mJ7k5myTbywCCM72VbYbLc.eval",
+     "samples": 18,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.8333333333333334,
+       "livebench": 0.8333333333333334
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s6-s1-s1",
+     "log": "2026-12-24T05-54-55-00-00_livebench_khH77fxYU3U6MNtoNLZrGw.eval",
+     "samples": 18,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.6666666666666666,
+       "livebench": 0.6666666666666666
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s1-s2-s1",
+     "log": "2026-12-24T11-29-46-00-00_livebench_QUT7mdqC8HRNeTciuWGnn4.eval",
+     "samples": 10,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.8,
+       "livebench": 0.8
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s4-s1-s1",
+     "log": "2026-12-24T11-31-46-00-00_livebench_S5h7QpgWvdu9AiGpiCT7pQ.eval",
+     "samples": 9,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.5555555555555556,
+       "livebench": 0.5555555555555556
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s4-s2-s1",
+     "log": "2026-12-24T11-36-16-00-00_livebench_UC8qECsgkYVRniLaCSa5gr.eval",
+     "samples": 10,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.7,
+       "livebench": 0.7
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-livebench_coding-s1-s1-s1",
+     "log": "2026-12-24T11-40-16-00-00_livebench_JE37Sg3wnvgxcpLxhFTdk3.eval",
+     "samples": 9,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.7777777777777778,
+       "livebench": 0.7777777777777778
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  },
+  "gpqa": {
+   "status": "partial",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "request_seed": 2026,
+   "started": "2026-12-24T00:03:46+00:00",
+   "completed": "2026-12-24T14:16:22+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8333333333333334,
+   "samples": 198,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-gpqa-p1",
+     "log": "2026-12-24T00-03-46-00-00_gpqa-diamond_amVwPWLhurqoKSfUUXr8KW.eval",
+     "samples": 7,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8571428571428571,
+       "stderr": 0.14285714285714285
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2",
+     "log": "2026-12-24T00-03-46-00-00_gpqa-diamond_m5XTDMVWVf3dZqLByWj6Ud.eval",
+     "samples": 22,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest",
+     "log": "2026-12-24T02-14-19-00-00_gpqa-diamond_Ux9r59BuKXazrADAR8Asfg.eval",
+     "samples": 0,
+     "metrics": {},
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest",
+     "log": "2026-12-24T02-14-19-00-00_gpqa-diamond_FmkhVHZZv3NCCE7GbEbFxY.eval",
+     "samples": 0,
+     "metrics": {},
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s5-s1",
+     "log": "2026-12-24T07-56-00-00-00_gpqa-diamond_QGY5J6NQDKo86yCQFcsW69.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9,
+       "stderr": 0.09999999999999999
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s7-s1",
+     "log": "2026-12-24T07-58-30-00-00_gpqa-diamond_bYiVREjuGDupZgUSYixEWE.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7,
+       "stderr": 0.15275252316519464
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s4-s1",
+     "log": "2026-12-24T08-08-31-00-00_gpqa-diamond_X8kMLnFYJSFU89tvKkbdTc.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8,
+       "stderr": 0.13333333333333333
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s2-s1",
+     "log": "2026-12-24T08-11-01-00-00_gpqa-diamond_k7KFk38KcFn3DWAzuu83Fv.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9,
+       "stderr": 0.09999999999999999
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s1-s1",
+     "log": "2026-12-24T08-23-31-00-00_gpqa-diamond_BtbyY3tLJCTeMHRKnZkydd.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8888888888888888,
+       "stderr": 0.11111111111111112
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s3-s1",
+     "log": "2026-12-24T10-10-08-00-00_gpqa-diamond_EGEzNeuX6N2hQrYYY7ZChh.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8,
+       "stderr": 0.13333333333333333
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s8-s1",
+     "log": "2026-12-24T10-10-08-00-00_gpqa-diamond_MVQyt5GKCzur7ShTFm6cXU.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7777777777777778,
+       "stderr": 0.1469861839480328
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p2-rest-rest-s6-s1",
+     "log": "2026-12-24T10-20-09-00-00_gpqa-diamond_8Smp7DDcCfEKvdb2jfkabo.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7777777777777778,
+       "stderr": 0.1469861839480328
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s5-s1",
+     "log": "2026-12-24T10-23-09-00-00_gpqa-diamond_ChDiTmRb5V6dVNxUi3R5bA.eval",
+     "samples": 11,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8181818181818182,
+       "stderr": 0.12196734422726126
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s8-s1",
+     "log": "2026-12-24T10-39-40-00-00_gpqa-diamond_mzDA9hm86AcfG3wEMJaMkP.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9,
+       "stderr": 0.09999999999999999
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s9-s1",
+     "log": "2026-12-24T10-55-41-00-00_gpqa-diamond_BkdfLBq3ihNAkGYcXpMJav.eval",
+     "samples": 11,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9090909090909091,
+       "stderr": 0.09090909090909091
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s3-s1",
+     "log": "2026-12-24T10-56-11-00-00_gpqa-diamond_ba2CgmWCPDVycEhbDBZ36h.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7,
+       "stderr": 0.15275252316519464
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s7-s1",
+     "log": "2026-12-24T11-14-12-00-00_gpqa-diamond_4CwbT5GG42tvBVEU9ijuSj.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8,
+       "stderr": 0.13333333333333333
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s2-s1",
+     "log": "2026-12-24T11-14-12-00-00_gpqa-diamond_YB8Q9WwKgN9aHTvn9MLZf7.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9,
+       "stderr": 0.09999999999999999
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s1-s1",
+     "log": "2026-12-24T11-14-12-00-00_gpqa-diamond_LHDPf2dk6Q7BZxMog2xL2C.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7,
+       "stderr": 0.15275252316519464
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s4-s1",
+     "log": "2026-12-24T11-14-12-00-00_gpqa-diamond_HQqaeqnsViadPJhW9tbdmT.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8,
+       "stderr": 0.13333333333333333
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-gpqa-p1-rest-rest-s6-s1",
+     "log": "2026-12-24T11-16-42-00-00_gpqa-diamond_kPRMCvLEa2FFY2HCheDTtm.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7,
+       "stderr": 0.15275252316519464
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  },
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "request_seed": 2026,
+   "started": "2026-12-24T08:53:35+00:00",
+   "completed": "2026-12-24T14:35:27+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.84,
+   "samples": 700,
+   "split_by_samples": [
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p3-s5-s1-s1",
+     "log": "2026-12-24T08-53-35-00-00_mmlu-pro_QnLK4PWaQko74TKwAADaXi.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7647058823529411,
+       "stderr": 0.07384069581892327
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p2-s6-s1-s1",
+     "log": "2026-12-24T08-58-05-00-00_mmlu-pro_hrbApfQjh66jo6bqJYQ3A7.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8235294117647058,
+       "stderr": 0.06636189115503133
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p3-s2-s1-s1",
+     "log": "2026-12-24T08-58-36-00-00_mmlu-pro_Th2pH3EyE7X43ygHLwi5XP.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8235294117647058,
+       "stderr": 0.06636189115503133
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p2-s2-s1-s1",
+     "log": "2026-12-24T09-09-06-00-00_mmlu-pro_itfUzc5qUEfZdLBn6okZus.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9411764705882353,
+       "stderr": 0.0409594484601642
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p2-s3-s1-s1",
+     "log": "2026-12-24T09-11-06-00-00_mmlu-pro_oPHghLD3KbYftVGxZkfB8m.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8235294117647058,
+       "stderr": 0.06636189115503133
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p1-s6-s1-s1",
+     "log": "2026-12-24T09-18-07-00-00_mmlu-pro_k4puVag6UfQ2x2eM9bAUnU.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8235294117647058,
+       "stderr": 0.06636189115503133
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p3-s6-s1-s1",
+     "log": "2026-12-24T09-18-37-00-00_mmlu-pro_XzCEiU6KbpvXQvC2ViMNrr.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9117647058823529,
+       "stderr": 0.04937482703908926
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p1-s3-s1-s1",
+     "log": "2026-12-24T09-20-07-00-00_mmlu-pro_ZLhMnaLihfeMx7Rh6VVsjF.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9411764705882353,
+       "stderr": 0.0409594484601642
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p1-s1-s1-s1",
+     "log": "2026-12-24T09-20-07-00-00_mmlu-pro_YLmo69VVaTBEHSqFFUzTjJ.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8484848484848485,
+       "stderr": 0.06338333534349057
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p1-s2-s1-s1",
+     "log": "2026-12-24T09-24-07-00-00_mmlu-pro_jvpPqmAwHX6NKW3HK7gn3z.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8787878787878788,
+       "stderr": 0.057695250801999304
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p1-s5-s1-s1",
+     "log": "2026-12-24T09-24-07-00-00_mmlu-pro_383fxrrGhcXsFzFqQxhx27.eval",
+     "samples": 34,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7941176470588235,
+       "stderr": 0.07038741487212932
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p2-s4-s1-s1",
+     "log": "2026-12-24T09-27-37-00-00_mmlu-pro_3aZuphVw5Ck2z7Ah8TQcWh.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8787878787878788,
+       "stderr": 0.057695250801999304
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p2-s7-s1-s1",
+     "log": "2026-12-24T09-30-38-00-00_mmlu-pro_LUPZDq3YXXTo5ynM6Jjp9K.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7878787878787878,
+       "stderr": 0.07226812131946558
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p3-s7-s1-s1",
+     "log": "2026-12-24T09-43-38-00-00_mmlu-pro_FNhnuhho3DqJrFhBVinP6n.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8181818181818182,
+       "stderr": 0.06818181818181819
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p2-s1-s1-s1",
+     "log": "2026-12-24T09-49-39-00-00_mmlu-pro_Rfyr4gN49tCtYUTmNqy9Yj.eval",
+     "samples": 32,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.90625,
+       "stderr": 0.0523514603733822
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p3-s1-s1-s1",
+     "log": "2026-12-24T10-02-39-00-00_mmlu-pro_4zjwhuy9pjAT6VarLBt4P9.eval",
+     "samples": 32,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.875,
+       "stderr": 0.059398870413936426
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p3-s4-s1-s1",
+     "log": "2026-12-24T10-03-09-00-00_mmlu-pro_2jUufKtEXDq6kKKcAKgpUE.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7575757575757576,
+       "stderr": 0.07575757575757575
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p3-s3-s1-s1",
+     "log": "2026-12-24T10-03-09-00-00_mmlu-pro_EHwkVWDP8omwFGkYXDjqYa.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7575757575757576,
+       "stderr": 0.07575757575757575
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p2-s5-s1-s1",
+     "log": "2026-12-24T10-08-10-00-00_mmlu-pro_26Wuo8x6k69RMbRiJimSQS.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9090909090909091,
+       "stderr": 0.050819726761358854
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p1-s4-s1-s1",
+     "log": "2026-12-24T10-10-10-00-00_mmlu-pro_AEYzG5WoChwsYZV3aM2iN6.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7878787878787878,
+       "stderr": 0.07226812131946558
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    },
+    {
+     "part": "qwen38-27b-base-mmlu_pro-p1-s7-s1-s1",
+     "log": "2026-12-24T10-10-10-00-00_mmlu-pro_Jxyq6JKmWFLnzfU7DcxmaD.eval",
+     "samples": 33,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.7878787878787878,
+       "stderr": 0.07226812131946558
+      }
+     },
+     "concurrency": 7,
+     "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11."
+    }
+   ]
+  }
+ }
+}

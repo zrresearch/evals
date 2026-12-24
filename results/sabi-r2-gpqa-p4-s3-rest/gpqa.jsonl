@@ -1,0 +1,4 @@
+{"id": "recBhnXrUyTJ6WHIR", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 11896, "input_tokens": 278, "seconds": 7076.9, "limit": null}
+{"id": "recFaL6j8UMhutXrc", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 15391, "input_tokens": 524, "seconds": 9510.8, "limit": null}
+{"id": "recGee5m84dg5FZkc", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19393, "input_tokens": 289, "seconds": 11814.9, "limit": null}
+{"id": "recakFKZioXUuldcd", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 232, "seconds": 20012.3, "limit": null}

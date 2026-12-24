@@ -1,0 +1,13 @@
+{"id": "terminal-bench/build-cython-ext", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 11475, "input_tokens": 58630, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/custom-memory-heap-crash", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 23030, "input_tokens": 61334, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/db-wal-recovery", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 5552, "input_tokens": 31731, "seconds": null, "limit": null}
+{"id": "terminal-bench/hf-model-inference", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4976, "input_tokens": 31936, "seconds": null, "limit": null}
+{"id": "terminal-bench/log-summary-date-ranges", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 2710, "input_tokens": 16542, "seconds": null, "limit": null}
+{"id": "terminal-bench/multi-source-data-merger", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7227, "input_tokens": 16223, "seconds": null, "limit": null}
+{"id": "terminal-bench/overfull-hbox", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 10067, "input_tokens": 58643, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/qemu-alpine-ssh", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 13278, "input_tokens": 9096, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/regex-chess", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 264, "input_tokens": 1291, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/schemelike-metacircular-eval", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 13314, "input_tokens": 73003, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/vulnerable-secret", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8010, "input_tokens": 69396, "seconds": null, "limit": null}
+{"id": "terminal-bench/winning-avg-corewars", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 37016, "input_tokens": 64472, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/write-compressor", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 9927, "input_tokens": 2734, "seconds": null, "limit": "AgentTimeoutError"}

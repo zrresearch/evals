@@ -1,0 +1,4 @@
+{"id": "cwe-131072-0", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43983, "seconds": 19970.3, "limit": null}
+{"id": "cwe-131072-5", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43538, "seconds": 20113.2, "limit": null}
+{"id": "cwe-32768-2", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43817, "seconds": 19902.7, "limit": null}
+{"id": "cwe-32768-7", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43420, "seconds": 20043.0, "limit": null}

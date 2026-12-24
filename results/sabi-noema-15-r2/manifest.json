@@ -1,0 +1,1618 @@
+{
+ "model": "sabi-noema-1.5",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "label": "sabi-noema-15-r2",
+ "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load).",
+ "concurrency": 7,
+ "tests": {
+  "ruler": {
+   "status": "partial",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "request_seed": 2026,
+   "started": "2026-12-18T06:50:19+00:00",
+   "completed": "2026-12-19T17:04:04+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "mean": 0.8,
+   "samples": 80,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-ruler-p1",
+     "log": "2026-12-18T06-50-19-00-00_ruler_Q3ZKpjtidEZLuruzenBKGj.eval",
+     "samples": 32,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.96875,
+       "stderr": 0.03125
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-ruler-p2",
+     "log": "2026-12-18T06-50-19-00-00_ruler_Jpo6RZrurzS2eVeuf8u9GX.eval",
+     "samples": 35,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.9142857142857143,
+       "stderr": 0.04800960288096033
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-ruler-rest",
+     "log": "2026-12-19T06-12-27-00-00_ruler_X9Hh294DqSmS2aJYLKBQYy.eval",
+     "samples": 13,
+     "metrics": {
+      "string_match_all": {
+       "mean": 0.07692307692307693,
+       "stderr": 0.07692307692307693
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    }
+   ]
+  },
+  "aime2025": {
+   "status": "partial",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "request_seed": null,
+   "started": "2026-12-19T06:12:28+00:00",
+   "completed": "2026-12-20T02:44:46+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8416666666666667,
+   "samples": 120,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-aime2025-r-p1-rest-s2-rest",
+     "log": "2026-12-19T21-06-20-00-00_aime2025_bDHnmQHHqkcHM5g8BDPib8.eval",
+     "samples": 4,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.5,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 4,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p2",
+     "log": "2026-12-19T06-12-28-00-00_aime2025_H6GU5yex5d5XqFZgGGqB6F.eval",
+     "samples": 0,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p1",
+     "log": "2026-12-19T06-12-28-00-00_aime2025_GSrDiC6f6q3bdquvLj6iKS.eval",
+     "samples": 0,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p2-rest-s1",
+     "log": "2026-12-19T11-04-31-00-00_aime2025_cEAjhcqYgvJzwmatB4hANn.eval",
+     "samples": 16,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.75,
+       "stderr": 0.25
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p1-rest-s1",
+     "log": "2026-12-19T11-06-01-00-00_aime2025_EjwkoU3QKXosmvXzV8QABd.eval",
+     "samples": 12,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.6666666666666666,
+       "stderr": 0.33333333333333337
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p2-rest-s4",
+     "log": "2026-12-19T11-09-01-00-00_aime2025_ShdMT4ZPRR8hTPUMWDUJ9r.eval",
+     "samples": 16,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p1-rest-s4",
+     "log": "2026-12-19T11-15-02-00-00_aime2025_HNSDg95sUw4n3t6MwNVmnh.eval",
+     "samples": 16,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p2-rest-s2",
+     "log": "2026-12-19T11-21-32-00-00_aime2025_84gp5D5nLhwDpP3rL2X2b8.eval",
+     "samples": 12,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.8333333333333334,
+       "stderr": 0.08333333333333334
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p1-rest-s3",
+     "log": "2026-12-19T11-48-33-00-00_aime2025_AnZbEErqcL9MzXrwF2yaMa.eval",
+     "samples": 16,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.8125,
+       "stderr": 0.11967838846954226
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p1-rest-s2",
+     "log": "2026-12-19T11-51-03-00-00_aime2025_69ToKXr2tLLmuT98CgYLhP.eval",
+     "samples": 12,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.6458333333333334,
+       "stderr": 0.14583333333333334
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-aime2025-r-p2-rest-s3",
+     "log": "2026-12-19T11-51-03-00-00_aime2025_ZUQDtK6ThY6PVQUM4NtUN8.eval",
+     "samples": 16,
+     "metrics": {
+      "aime_scorer": {
+       "accuracy": 0.9375,
+       "stderr": 0.0625
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    }
+   ]
+  },
+  "bfcl_live": {
+   "status": "partial",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "request_seed": 2026,
+   "started": "2026-12-19T16:55:43+00:00",
+   "completed": "2026-12-19T23:56:05+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.745,
+   "samples": 200,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-bfcl_live-w",
+     "log": "2026-12-19T16-55-43-00-00_bfcl_A6mhrCaxH9Q5fAzCWKLX2w.eval",
+     "samples": 199,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.7437185929648241,
+       "stderr": 0.031026320485108748,
+       "live_multiple_acc": 0.7437185929648241,
+       "all": 0.7437185929648241,
+       "live_multiple_sterr": 0.031026320485108748,
+       "all2": 0.031026320485108748
+      }
+     },
+     "concurrency": 11,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s). Whole test (suite limit+shuffle seed 2026 selects the items, as Inkling 2 Mini v3 ran it); requeued 12-19 10:00 after the split shards failed (Inspect refuses --sample-id with --sample-shuffle)."
+    },
+    {
+     "part": "sabi-r2-bfcl_live-w-rest",
+     "log": "2026-12-19T18-20-58-00-00_bfcl_6PyKKXx3QLm5B8rAJXmxFy.eval",
+     "samples": 1,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 1.0,
+       "stderr": 0.0,
+       "live_multiple_acc": 1.0,
+       "all": 1.0,
+       "live_multiple_sterr": 0.0,
+       "all2": 0.0
+      }
+     },
+     "concurrency": 1,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s). Whole test (suite limit+shuffle seed 2026 selects the items, as Inkling 2 Mini v3 ran it); requeued 12-19 10:00 after the split shards failed (Inspect refuses --sample-id with --sample-shuffle). REST of sabi-r2-bfcl_live-w after the 12-19 11:19 DeepSeek drain stop on one server: run with run_ids.py (skips --sample-shuffle when ids are given) on srv-a, outside the dispatcher."
+    }
+   ]
+  },
+  "bfcl_multi_turn": {
+   "status": "partial",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "request_seed": 2026,
+   "started": "2026-12-19T16:55:43+00:00",
+   "completed": "2026-12-20T01:26:58+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.71,
+   "samples": 100,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-bfcl_multi_turn-w",
+     "log": "2026-12-19T16-55-43-00-00_bfcl_JPa55iiTacgj4ZToxj9Wie.eval",
+     "samples": 25,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.92,
+       "stderr": 0.05537749241945383,
+       "multi_turn_base_acc": 0.92,
+       "all": 0.92,
+       "multi_turn_base_sterr": 0.05537749241945383,
+       "all2": 0.05537749241945383
+      }
+     },
+     "concurrency": 11,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s). Whole test (suite limit+shuffle seed 2026 selects the items, as Inkling 2 Mini v3 ran it); requeued 12-19 10:00 after the split shards failed (Inspect refuses --sample-id with --sample-shuffle)."
+    },
+    {
+     "part": "sabi-r2-bfcl_multi_turn-w-rest",
+     "log": "2026-12-19T18-20-58-00-00_bfcl_dsG5QpXBPxPVuGRnKrF4Cb.eval",
+     "samples": 25,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.8,
+       "stderr": 0.08164965809277261,
+       "multi_turn_base_acc": 0.8,
+       "all": 0.8,
+       "multi_turn_base_sterr": 0.08164965809277261,
+       "all2": 0.08164965809277261
+      }
+     },
+     "concurrency": 12,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s). Whole test (suite limit+shuffle seed 2026 selects the items, as Inkling 2 Mini v3 ran it); requeued 12-19 10:00 after the split shards failed (Inspect refuses --sample-id with --sample-shuffle). REST of sabi-r2-bfcl_multi_turn-w after the 12-19 11:19 DeepSeek drain stop on one server: run with run_ids.py (skips --sample-shuffle when ids are given) on srv-a, outside the dispatcher."
+    },
+    {
+     "part": "sabi-r2-bfcl_multi_turn-rest2-srv-b",
+     "log": "2026-12-19T20-27-17-00-00_bfcl_et5fdHFcxBQnAMANQ8eP3f.eval",
+     "samples": 20,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.45,
+       "stderr": 0.11413288653790232,
+       "multi_turn_base_acc": 0.45,
+       "all": 0.45,
+       "multi_turn_base_sterr": 0.11413288653790232,
+       "all2": 0.11413288653790232
+      }
+     },
+     "concurrency": 8,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s). Whole test (suite limit+shuffle seed 2026 selects the items, as Inkling 2 Mini v3 ran it); requeued 12-19 10:00 after the split shards failed (Inspect refuses --sample-id with --sample-shuffle). REST of sabi-r2-bfcl_multi_turn-w after the 12-19 11:19 DeepSeek drain stop on one server: run with run_ids.py (skips --sample-shuffle when ids are given) outside the dispatcher. 12-19 13:27: the rest of that rest split by ids over srv-b/srv-c (TB servers, conc 4 TB beside it) and srv-a; this part on srv-b."
+    },
+    {
+     "part": "sabi-r2-bfcl_multi_turn-rest2-srv-c",
+     "log": "2026-12-19T20-27-17-00-00_bfcl_YHYkeYkg2KUw9WhfctQbSr.eval",
+     "samples": 20,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.65,
+       "stderr": 0.10942433098048308,
+       "multi_turn_base_acc": 0.65,
+       "all": 0.65,
+       "multi_turn_base_sterr": 0.10942433098048308,
+       "all2": 0.10942433098048308
+      }
+     },
+     "concurrency": 8,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s). Whole test (suite limit+shuffle seed 2026 selects the items, as Inkling 2 Mini v3 ran it); requeued 12-19 10:00 after the split shards failed (Inspect refuses --sample-id with --sample-shuffle). REST of sabi-r2-bfcl_multi_turn-w after the 12-19 11:19 DeepSeek drain stop on one server: run with run_ids.py (skips --sample-shuffle when ids are given) outside the dispatcher. 12-19 13:27: the rest of that rest split by ids over srv-b/srv-c (TB servers, conc 4 TB beside it) and srv-a; this part on srv-c."
+    },
+    {
+     "part": "sabi-r2-bfcl_multi_turn-rest2-srv-a",
+     "log": "2026-12-19T20-27-17-00-00_bfcl_YafEMGAMn2kmEi9tJ5fc87.eval",
+     "samples": 10,
+     "metrics": {
+      "bfcl_scorer": {
+       "accuracy": 0.6,
+       "stderr": 0.16329931618554522,
+       "multi_turn_base_acc": 0.6,
+       "all": 0.6,
+       "multi_turn_base_sterr": 0.16329931618554522,
+       "all2": 0.16329931618554522
+      }
+     },
+     "concurrency": 10,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s). Whole test (suite limit+shuffle seed 2026 selects the items, as Inkling 2 Mini v3 ran it); requeued 12-19 10:00 after the split shards failed (Inspect refuses --sample-id with --sample-shuffle). REST of sabi-r2-bfcl_multi_turn-w after the 12-19 11:19 DeepSeek drain stop on one server: run with run_ids.py (skips --sample-shuffle when ids are given) outside the dispatcher. 12-19 13:27: the rest of that rest split by ids over srv-b/srv-c (TB servers, conc 4 TB beside it) and srv-a; this part on srv-a."
+    }
+   ]
+  },
+  "gpqa": {
+   "status": "partial",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "request_seed": 2026,
+   "started": "2026-12-19T15:53:41+00:00",
+   "completed": "2026-12-20T03:34:10+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8484848484848485,
+   "samples": 198,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-gpqa-p1-s3-rest",
+     "log": "2026-12-19T19-03-46-00-00_gpqa-diamond_biTzsbNd6wSfAfJCsveZec.eval",
+     "samples": 2,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 2,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p3-s1-rest",
+     "log": "2026-12-19T20-52-19-00-00_gpqa-diamond_mxgRMFknyFrvuYTu6eknks.eval",
+     "samples": 3,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 3,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s1-rest",
+     "log": "2026-12-19T20-52-19-00-00_gpqa-diamond_TpjjXEptxFjFRbKcBEpinX.eval",
+     "samples": 2,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 2,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s3-rest",
+     "log": "2026-12-19T21-06-19-00-00_gpqa-diamond_BMMxVkH2MNX2HoP2erxXA7.eval",
+     "samples": 3,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.3333333333333333,
+       "stderr": 0.33333333333333337
+      }
+     },
+     "concurrency": 3,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p1-s1-rest",
+     "log": "2026-12-19T21-44-20-00-00_gpqa-diamond_mqxDmHBY2rb4HEmWjhXSaw.eval",
+     "samples": 5,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.4,
+       "stderr": 0.24494897427831783
+      }
+     },
+     "concurrency": 5,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s4-rest",
+     "log": "2026-12-19T20-52-19-00-00_gpqa-diamond_WxMTncoSWz43EjofLuncvA.eval",
+     "samples": 2,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 2,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s2-rest",
+     "log": "2026-12-19T21-59-50-00-00_gpqa-diamond_gcZteU334qHxYtimm4VyzA.eval",
+     "samples": 4,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.75,
+       "stderr": 0.25
+      }
+     },
+     "concurrency": 4,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p3-s4-rest",
+     "log": "2026-12-19T21-59-50-00-00_gpqa-diamond_FTyPP8ALtq8rPVj9o9XYag.eval",
+     "samples": 3,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 3,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p4-s3-rest",
+     "log": "2026-12-19T18-19-16-00-00_gpqa-diamond_K5SJnZFUs2hgYgaqhYXUEy.eval",
+     "samples": 4,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.75,
+       "stderr": 0.25
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p1-s2-rest",
+     "log": "2026-12-19T18-19-16-00-00_gpqa-diamond_YEK8CT9vSMfVTKvzYQZEpi.eval",
+     "samples": 5,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.4,
+       "stderr": 0.24494897427831783
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p3-s3-rest",
+     "log": "2026-12-19T18-19-16-00-00_gpqa-diamond_c59Qzi7TeHhQYhfCf9zEHo.eval",
+     "samples": 1,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p4-s4-rest",
+     "log": "2026-12-19T18-19-16-00-00_gpqa-diamond_66KykLFe9ZmEEVdE67U5N5.eval",
+     "samples": 2,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s4",
+     "log": "2026-12-19T15-53-41-00-00_gpqa-diamond_GBMmRrrMzJ3dv2dShkAwKG.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9,
+       "stderr": 0.09999999999999999
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p4-s4",
+     "log": "2026-12-19T16-11-42-00-00_gpqa-diamond_48RtjN3QgDqjbdMsCCuZ4K.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s1",
+     "log": "2026-12-19T16-19-41-00-00_gpqa-diamond_MRwMsS7EYqRkeKbjcdMo2q.eval",
+     "samples": 11,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9090909090909091,
+       "stderr": 0.09090909090909091
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p3-s3",
+     "log": "2026-12-19T16-22-11-00-00_gpqa-diamond_YEvWXiaundobTNz755ijpU.eval",
+     "samples": 12,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8333333333333334,
+       "stderr": 0.11236664374387367
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p1-s2",
+     "log": "2026-12-19T16-25-42-00-00_gpqa-diamond_2RmwPwJTZMuFzcDHreN6jz.eval",
+     "samples": 8,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p3-s4",
+     "log": "2026-12-19T16-31-42-00-00_gpqa-diamond_YoexvFEMf8EBmthmAnbcQi.eval",
+     "samples": 10,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9,
+       "stderr": 0.09999999999999999
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p1-s1",
+     "log": "2026-12-19T16-35-42-00-00_gpqa-diamond_4oCqTCWFN49wihroCMxKzR.eval",
+     "samples": 8,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p4-s1",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_nUh9tKZtBp462KYEnSB7sT.eval",
+     "samples": 13,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p4-s2",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_H5A9zu58Yta2ryKzRRmoya.eval",
+     "samples": 13,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8461538461538461,
+       "stderr": 0.10415433852097385
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p1-s4",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_brNJVL4sMgsUFAMACNJQtg.eval",
+     "samples": 12,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9166666666666666,
+       "stderr": 0.08333333333333333
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p3-s2",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_bvox8QchHFsvZbmDQPWjeq.eval",
+     "samples": 12,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8333333333333334,
+       "stderr": 0.11236664374387367
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p3-s1",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_YsoQixQhcKixQ7gUeHAxpt.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p4-s3",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_LvZBeyMbab7XTrHAPS9weo.eval",
+     "samples": 8,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.75,
+       "stderr": 0.16366341767699427
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s2",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_BceHkz2kYRe675K4JjH3Ws.eval",
+     "samples": 8,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p2-s3",
+     "log": "2026-12-19T16-36-42-00-00_gpqa-diamond_9VGk8PRsUdkHDvskioosNu.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-gpqa-p1-s3",
+     "log": "2026-12-19T16-44-12-00-00_gpqa-diamond_Q4M2nvrCKiVpT97iYnXC2F.eval",
+     "samples": 9,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    }
+   ]
+  },
+  "ifeval": {
+   "status": "partial",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "request_seed": 2026,
+   "started": "2026-12-19T06:12:29+00:00",
+   "completed": "2026-12-19T16:51:43+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.9149722735674677,
+   "samples": 541,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-ifeval-p2",
+     "log": "2026-12-19T06-12-29-00-00_ifeval_hkb3JscK77g7ggT6QPcjbe.eval",
+     "samples": 53,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9433962264150944,
+       "prompt_strict_stderr": 0.0320455764380546,
+       "prompt_loose_acc": 0.9433962264150944,
+       "prompt_loose_stderr": 0.0320455764380546,
+       "inst_strict_acc": 0.9550561797752809,
+       "inst_strict_stderr": 0.026502634565335536,
+       "inst_loose_acc": 0.9550561797752809,
+       "inst_loose_stderr": 0.026502634565335536,
+       "final_acc": 0.9492262030951876,
+       "final_stderr": 0.04517022689082978
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p3-s3",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_Gvf6QazTFKyg3oPdvaAERF.eval",
+     "samples": 45,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9555555555555556,
+       "prompt_strict_stderr": 0.031067790907534743,
+       "prompt_loose_acc": 0.9555555555555556,
+       "prompt_loose_stderr": 0.031067790907534743,
+       "inst_strict_acc": 0.9722222222222222,
+       "inst_strict_stderr": 0.01927257900254019,
+       "inst_loose_acc": 0.9722222222222222,
+       "inst_loose_stderr": 0.01927257900254019,
+       "final_acc": 0.9638888888888889,
+       "final_stderr": 0.04135937589401209
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p3-s4",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_KZvksXpynD8ev7n7aCnyjj.eval",
+     "samples": 46,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.8695652173913043,
+       "prompt_strict_stderr": 0.05020437123388052,
+       "prompt_loose_acc": 0.8913043478260869,
+       "prompt_loose_stderr": 0.046399450995890205,
+       "inst_strict_acc": 0.918918918918919,
+       "inst_strict_stderr": 0.03152847604807485,
+       "inst_loose_acc": 0.9324324324324325,
+       "inst_loose_stderr": 0.028793270998966603,
+       "final_acc": 0.9030552291421856,
+       "final_stderr": 0.04840800625897242
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p1-s1",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_Ci9eEzR37fsCNgNbPe4i35.eval",
+     "samples": 47,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.8085106382978723,
+       "prompt_strict_stderr": 0.05801446334976931,
+       "prompt_loose_acc": 0.851063829787234,
+       "prompt_loose_stderr": 0.052493102531400944,
+       "inst_strict_acc": 0.8732394366197183,
+       "inst_strict_stderr": 0.037538122220552764,
+       "inst_loose_acc": 0.9014084507042254,
+       "inst_loose_stderr": 0.03384539136199532,
+       "final_acc": 0.8585555888522626,
+       "final_stderr": 0.05351225205720255
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p1-s2",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_B5iwTFf7BuZeYjhSTjHWD6.eval",
+     "samples": 47,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9148936170212766,
+       "prompt_strict_stderr": 0.041142194186747624,
+       "prompt_loose_acc": 0.9574468085106383,
+       "prompt_loose_stderr": 0.02976079175235044,
+       "inst_strict_acc": 0.9365079365079365,
+       "inst_strict_stderr": 0.030599360550297675,
+       "inst_loose_acc": 0.9682539682539683,
+       "inst_loose_stderr": 0.022170026625534328,
+       "final_acc": 0.944275582573455,
+       "final_stderr": 0.04100511660244772
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p1-s3",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_VabkZ4N97tqEJVKyGnhQrU.eval",
+     "samples": 47,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9361702127659575,
+       "prompt_strict_stderr": 0.03604210867489021,
+       "prompt_loose_acc": 0.9574468085106383,
+       "prompt_loose_stderr": 0.029760791752350448,
+       "inst_strict_acc": 0.9605263157894737,
+       "inst_strict_stderr": 0.02212096338871492,
+       "inst_loose_acc": 0.9736842105263158,
+       "inst_loose_stderr": 0.01805829942528896,
+       "final_acc": 0.9569568868980964,
+       "final_stderr": 0.04580927664106892
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p1-s4",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_6iKSnf72F5pEHQEK22uoGd.eval",
+     "samples": 37,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.972972972972973,
+       "prompt_strict_stderr": 0.027027027027027025,
+       "prompt_loose_acc": 0.972972972972973,
+       "prompt_loose_stderr": 0.027027027027027025,
+       "inst_strict_acc": 0.9821428571428571,
+       "inst_strict_stderr": 0.01774782679247738,
+       "inst_loose_acc": 0.9821428571428571,
+       "inst_loose_stderr": 0.01774782679247738,
+       "final_acc": 0.9775579150579151,
+       "final_stderr": 0.04454048751633205
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p3-s2",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_7HvQbgXJ8oVUUkbb7JiAbE.eval",
+     "samples": 45,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9111111111111111,
+       "prompt_strict_stderr": 0.04290254662948545,
+       "prompt_loose_acc": 0.9555555555555556,
+       "prompt_loose_stderr": 0.031067790907534743,
+       "inst_strict_acc": 0.9295774647887324,
+       "inst_strict_stderr": 0.03520891803507619,
+       "inst_loose_acc": 0.9577464788732394,
+       "inst_loose_stderr": 0.03097925653600604,
+       "final_acc": 0.9384976525821597,
+       "final_stderr": 0.04826888419205058
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p3-s1",
+     "log": "2026-12-19T10-02-31-00-00_ifeval_U9ytFUjDPD4aU7c6QXp5eD.eval",
+     "samples": 45,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9777777777777777,
+       "prompt_strict_stderr": 0.022222222222222223,
+       "prompt_loose_acc": 0.9777777777777777,
+       "prompt_loose_stderr": 0.022222222222222223,
+       "inst_strict_acc": 0.984375,
+       "inst_strict_stderr": 0.015759066313101658,
+       "inst_loose_acc": 0.984375,
+       "inst_loose_stderr": 0.015759066313101658,
+       "final_acc": 0.9810763888888889,
+       "final_stderr": 0.03317787379793125
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p2-rest-s3",
+     "log": "2026-12-19T11-51-03-00-00_ifeval_3AAnQsX6yGDVKfNVB2euhp.eval",
+     "samples": 43,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9069767441860465,
+       "prompt_strict_stderr": 0.04481972612369449,
+       "prompt_loose_acc": 0.9302325581395349,
+       "prompt_loose_stderr": 0.039309500219931015,
+       "inst_strict_acc": 0.9420289855072463,
+       "inst_strict_stderr": 0.028376753905132696,
+       "inst_loose_acc": 0.9565217391304348,
+       "inst_loose_stderr": 0.024594280474208998,
+       "final_acc": 0.9339400067408157,
+       "final_stderr": 0.04329362305211158
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p2-rest-s1",
+     "log": "2026-12-19T11-51-03-00-00_ifeval_2kLt9uCMWFRLjuwHz3sWaL.eval",
+     "samples": 44,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.8863636363636364,
+       "prompt_strict_stderr": 0.04839833278309255,
+       "prompt_loose_acc": 0.9090909090909091,
+       "prompt_loose_stderr": 0.04384025656094656,
+       "inst_strict_acc": 0.9242424242424242,
+       "inst_strict_stderr": 0.029511446893423558,
+       "inst_loose_acc": 0.9393939393939394,
+       "inst_loose_stderr": 0.0275083174411265,
+       "final_acc": 0.9147727272727273,
+       "final_stderr": 0.05758354923826771
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    },
+    {
+     "part": "sabi-r2-ifeval-p2-rest-s2",
+     "log": "2026-12-19T12-20-05-00-00_ifeval_7Yve5r8hhGCUdbjAnkYGhn.eval",
+     "samples": 42,
+     "metrics": {
+      "instruction_following": {
+       "prompt_strict_acc": 0.9047619047619048,
+       "prompt_strict_stderr": 0.04584379641345076,
+       "prompt_loose_acc": 0.9523809523809523,
+       "prompt_loose_stderr": 0.03325858551283706,
+       "inst_strict_acc": 0.9206349206349206,
+       "inst_strict_stderr": 0.04018925256464306,
+       "inst_loose_acc": 0.9523809523809523,
+       "inst_loose_stderr": 0.03438337923529228,
+       "final_acc": 0.9325396825396826,
+       "final_stderr": 0.049588050018380944
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 21600 s (2.3 tok/s per stream under load)."
+    }
+   ]
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "request_seed": 2026,
+   "started": "2026-12-19T10:07:01+00:00",
+   "completed": "2026-12-19T14:23:33+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8046875,
+   "samples": 128,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-livebench_coding-p1-s1",
+     "log": "2026-12-19T10-07-01-00-00_livebench_ZMq4omPMh7MPipoBQS6tz4.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.8125,
+       "livebench": 0.8125
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-livebench_coding-p2-s1",
+     "log": "2026-12-19T10-07-01-00-00_livebench_2xdmEUrLRYhGwVjYeLBiZs.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.75,
+       "livebench": 0.75
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-livebench_coding-p1-s3",
+     "log": "2026-12-19T10-07-01-00-00_livebench_ZfSoP5yyaGuJcUFq2wgxAh.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.6875,
+       "livebench": 0.6875
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-livebench_coding-p2-s2",
+     "log": "2026-12-19T10-07-01-00-00_livebench_crGhhUhkJBXRyQs6nBFvkm.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.9375,
+       "livebench": 0.9375
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-livebench_coding-p1-s4",
+     "log": "2026-12-19T10-08-00-00-00_livebench_div8LSWjpuVbdnL7qLFfNx.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.75,
+       "livebench": 0.75
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-livebench_coding-p2-s3",
+     "log": "2026-12-19T10-08-00-00-00_livebench_HuQbdtYstEq5X2kfCVX2jM.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.9375,
+       "livebench": 0.9375
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-livebench_coding-p2-s4",
+     "log": "2026-12-19T10-08-00-00-00_livebench_Hk9vb2vdBeDszouTgQNcyg.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.8125,
+       "livebench": 0.8125
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-livebench_coding-p1-s2",
+     "log": "2026-12-19T10-08-00-00-00_livebench_NQNrMK3k8JQKYmYdLWp8zR.eval",
+     "samples": 16,
+     "metrics": {
+      "decide_scorer": {
+       "coding": 0.75,
+       "livebench": 0.75
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    }
+   ]
+  },
+  "mmlu_pro": {
+   "status": "partial",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "request_seed": 2026,
+   "started": "2026-12-19T10:37:01+00:00",
+   "completed": "2026-12-20T03:39:16+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "mean": 0.8528571428571429,
+   "samples": 700,
+   "split_by_samples": [
+    {
+     "part": "sabi-r2-mmlu_pro-p1-s3-rest",
+     "log": "2026-12-19T18-21-17-00-00_mmlu-pro_GpRZurzmbQhYmrmssUDtiH.eval",
+     "samples": 1,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 1,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p4-s1-rest",
+     "log": "2026-12-19T22-01-22-00-00_mmlu-pro_V3pBVEcNUSEqzHzquF5WZy.eval",
+     "samples": 3,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.6666666666666666,
+       "stderr": 0.33333333333333337
+      }
+     },
+     "concurrency": 3,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p1-s1-rest",
+     "log": "2026-12-19T19-03-47-00-00_mmlu-pro_VZEhPygGd7YuVQfvTjL3T6.eval",
+     "samples": 1,
+     "metrics": {
+      "choice": {
+       "accuracy": 1.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 1,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p1-s2-rest",
+     "log": "2026-12-19T22-01-22-00-00_mmlu-pro_mqaF7DZdi5fzbutHLei4Nr.eval",
+     "samples": 1,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 1,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p7-s4-rest",
+     "log": "2026-12-19T18-19-17-00-00_mmlu-pro_gqgXLzSgfXAobeSYqAafGc.eval",
+     "samples": 1,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.0,
+       "stderr": 0.0
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p6-s4",
+     "log": "2026-12-19T10-37-01-00-00_mmlu-pro_oJWUUhRwccvMFYtaQ3Fe6J.eval",
+     "samples": 26,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9615384615384616,
+       "stderr": 0.038461538461538464
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p6-s2",
+     "log": "2026-12-19T12-20-04-00-00_mmlu-pro_gL6JRKf6Qa2XZLgwjvXSUZ.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p3-s4",
+     "log": "2026-12-19T12-42-35-00-00_mmlu-pro_Gm89LrcaWyqe5iWitMBp3g.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.92,
+       "stderr": 0.05537749241945383
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p2-s4",
+     "log": "2026-12-19T12-49-35-00-00_mmlu-pro_bfeRUxT5xLvUuUyvKihL9C.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.76,
+       "stderr": 0.08717797887081347
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p4-s3",
+     "log": "2026-12-19T12-49-35-00-00_mmlu-pro_GxKhaqB7L2PLKiqCeZr8Ca.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.88,
+       "stderr": 0.066332495807108
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p7-s1",
+     "log": "2026-12-19T12-49-35-00-00_mmlu-pro_QQueTdhqByoqa7mXLvqZz3.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p3-s1",
+     "log": "2026-12-19T12-49-35-00-00_mmlu-pro_JJB9Dbvr4B6ceWdMjYfXnM.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.88,
+       "stderr": 0.066332495807108
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p1-s4",
+     "log": "2026-12-19T12-59-36-00-00_mmlu-pro_nHk42g8bPpevzxMkCnEids.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.96,
+       "stderr": 0.04
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p5-s4",
+     "log": "2026-12-19T13-08-06-00-00_mmlu-pro_fBstZDcGZY6Txo2iKJ9b3a.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p2-s2",
+     "log": "2026-12-19T13-15-36-00-00_mmlu-pro_mAVV936RZ4CFq7BkAQW7b8.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p2-s1",
+     "log": "2026-12-19T13-33-07-00-00_mmlu-pro_Sf2YYGPnJpe7LWVc7gcdTm.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p7-s2",
+     "log": "2026-12-19T13-46-07-00-00_mmlu-pro_2gxbckoqearoRMtxCjWnzJ.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p5-s1",
+     "log": "2026-12-19T13-46-07-00-00_mmlu-pro_fMACBszeJnrVAh7x2raXp9.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.8,
+       "stderr": 0.08164965809277261
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p4-s4",
+     "log": "2026-12-19T13-46-07-00-00_mmlu-pro_dGF2SqDmhQj6ybiyMFecFA.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.76,
+       "stderr": 0.08717797887081347
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p1-s3",
+     "log": "2026-12-19T14-07-38-00-00_mmlu-pro_fTCmemadauYcphE4VrZsRc.eval",
+     "samples": 24,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.625,
+       "stderr": 0.10094660663590604
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p3-s3",
+     "log": "2026-12-19T14-08-08-00-00_mmlu-pro_292wDQMBYvRtLMLPhhdKiU.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p1-s2",
+     "log": "2026-12-19T14-12-08-00-00_mmlu-pro_FutpQYmDqxC4SQ2vaCwwK6.eval",
+     "samples": 24,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9166666666666666,
+       "stderr": 0.05763033956734372
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p4-s2",
+     "log": "2026-12-19T14-14-08-00-00_mmlu-pro_ZM4qMWSdidAf5yr7jzuNeB.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.96,
+       "stderr": 0.04
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p6-s1",
+     "log": "2026-12-19T14-20-38-00-00_mmlu-pro_5n8BsFVsCjTqqaUZajxgPj.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.76,
+       "stderr": 0.08717797887081347
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p5-s3",
+     "log": "2026-12-19T14-24-08-00-00_mmlu-pro_6qyw5gP9Qh7kEjGjx3ETHu.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.96,
+       "stderr": 0.04
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p7-s4",
+     "log": "2026-12-19T14-24-39-00-00_mmlu-pro_F8ozmR8a2tDx8wD24BSJEo.eval",
+     "samples": 24,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.875,
+       "stderr": 0.06895966054592131
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p5-s2",
+     "log": "2026-12-19T14-26-38-00-00_mmlu-pro_V5c7snpLeTgjAKdisinaLc.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.76,
+       "stderr": 0.08717797887081347
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p7-s3",
+     "log": "2026-12-19T14-43-39-00-00_mmlu-pro_9xomEajZ6mAQxt9cMPr3Nk.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.88,
+       "stderr": 0.066332495807108
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p1-s1",
+     "log": "2026-12-19T15-19-40-00-00_mmlu-pro_hqsjBhSr6gVMChid7VbNhu.eval",
+     "samples": 24,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.875,
+       "stderr": 0.06895966054592131
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p4-s1",
+     "log": "2026-12-19T15-33-41-00-00_mmlu-pro_SGKBAa6QyL4Zu3ppsB2nUS.eval",
+     "samples": 22,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9545454545454546,
+       "stderr": 0.04545454545454546
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p3-s2",
+     "log": "2026-12-19T15-36-41-00-00_mmlu-pro_jzB6FnWYJXcZtBb2vfJy9i.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.88,
+       "stderr": 0.06633249580710801
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p2-s3",
+     "log": "2026-12-19T15-44-11-00-00_mmlu-pro_ffpnXshZaVZn7i6rBSwDFa.eval",
+     "samples": 25,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.84,
+       "stderr": 0.07483314773547882
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    },
+    {
+     "part": "sabi-r2-mmlu_pro-p6-s3",
+     "log": "2026-12-19T15-51-41-00-00_mmlu-pro_Q7j3tWWyjV3i8vBPn45uoL.eval",
+     "samples": 24,
+     "metrics": {
+      "choice": {
+       "accuracy": 0.9166666666666666,
+       "stderr": 0.05763033956734372
+      }
+     },
+     "concurrency": 7,
+     "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s)."
+    }
+   ]
+  }
+ }
+}

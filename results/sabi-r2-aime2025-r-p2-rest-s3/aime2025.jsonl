@@ -1,0 +1,16 @@
+{"id": "19", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 31418, "input_tokens": 637, "seconds": 16982.6, "limit": null}
+{"id": "23", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 5608, "input_tokens": 229, "seconds": 2865.5, "limit": null}
+{"id": "5", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1776, "input_tokens": 230, "seconds": 887.9, "limit": null}
+{"id": "6", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7484, "input_tokens": 291, "seconds": 3858.3, "limit": null}
+{"id": "19", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 24986, "input_tokens": 637, "seconds": 13931.2, "limit": null}
+{"id": "23", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 4673, "input_tokens": 229, "seconds": 2417.4, "limit": null}
+{"id": "5", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 2165, "input_tokens": 230, "seconds": 1086.0, "limit": null}
+{"id": "6", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 7125, "input_tokens": 291, "seconds": 3665.0, "limit": null}
+{"id": "19", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 24812, "input_tokens": 637, "seconds": 13610.3, "limit": null}
+{"id": "23", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 5468, "input_tokens": 229, "seconds": 2968.8, "limit": null}
+{"id": "5", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 4148, "input_tokens": 230, "seconds": 2147.3, "limit": null}
+{"id": "6", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 12529, "input_tokens": 291, "seconds": 6897.6, "limit": null}
+{"id": "19", "epoch": 4, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 637, "seconds": 17741.5, "limit": null}
+{"id": "23", "epoch": 4, "score": 1.0, "error": false, "output_tokens": 5375, "input_tokens": 229, "seconds": 3143.5, "limit": null}
+{"id": "5", "epoch": 4, "score": 1.0, "error": false, "output_tokens": 2315, "input_tokens": 230, "seconds": 1456.5, "limit": null}
+{"id": "6", "epoch": 4, "score": 1.0, "error": false, "output_tokens": 10728, "input_tokens": 291, "seconds": 6123.4, "limit": null}

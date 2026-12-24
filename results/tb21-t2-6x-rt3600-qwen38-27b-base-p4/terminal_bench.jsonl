@@ -1,0 +1,17 @@
+{"id": "terminal-bench/bn-fit-modify", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19142, "input_tokens": 106877, "seconds": null, "limit": null}
+{"id": "terminal-bench/cancel-async-tasks", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 14533, "input_tokens": 27246, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/circuit-fibsqrt", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 259, "input_tokens": 1052, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/cobol-modernization", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 20490, "input_tokens": 24168, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/configure-git-webserver", "epoch": 1, "score": 1.0, "error": true, "output_tokens": 19536, "input_tokens": 40188, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/crack-7z-hash", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19471, "input_tokens": 148986, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-git", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 12829, "input_tokens": 57164, "seconds": null, "limit": null}
+{"id": "terminal-bench/make-mips-interpreter", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 30598, "input_tokens": 230314, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/polyglot-c-py", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 0, "input_tokens": 0, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/protein-assembly", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 27813, "input_tokens": 178086, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/prove-plus-comm", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19069, "input_tokens": 20376, "seconds": null, "limit": null}
+{"id": "terminal-bench/pytorch-model-cli", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 15963, "input_tokens": 229222, "seconds": null, "limit": null}
+{"id": "terminal-bench/rstan-to-pystan", "epoch": 1, "score": 1.0, "error": true, "output_tokens": 40680, "input_tokens": 561956, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/sanitize-git-repo", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 11662, "input_tokens": 174595, "seconds": null, "limit": null}
+{"id": "terminal-bench/sparql-university", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 20531, "input_tokens": 62112, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/sqlite-with-gcov", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 14949, "input_tokens": 215395, "seconds": null, "limit": null}
+{"id": "terminal-bench/winning-avg-corewars", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 86671, "input_tokens": 632167, "seconds": null, "limit": "AgentTimeoutError"}

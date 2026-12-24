@@ -1,0 +1,40 @@
+{
+ "label": "sabi-r2-mmlu_pro-p2-s1",
+ "model": "sabi-noema-1.5",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "Sabi-Noema-1.5 @5124b31c BF16, LoopRes R=2 (vendor vllm-loopres 1.0.0 on vLLM 0.34.0, image sabi-loopres:v0.34.0-p5124b31c sha256:645b9a4c), one Spark per server, BF16 KV, prefix caching, Triton router, EOS guard on (plugin default). Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config). Shard of a split run (sabidispatch); servers (32 seqs each) share Tier 2 (conc 7 per shard) + TB2.1 (conc 4) load. Request timeout 43200 s (raised 12-18 23:45 before this shard started: 1.5 tok/s per stream measured at 28 streams on srv-a, so a 32,768-token reply needs ~21,800 s; shards started earlier used 21600 s).",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 7,
+ "tests": {
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.84,
+     "stderr": 0.07483314773547882
+    }
+   },
+   "started": "2026-12-19T13:33:07+00:00",
+   "completed": "2026-12-19T15:33:36+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-19T13-33-07-00-00_mmlu-pro_Sf2YYGPnJpe7LWVc7gcdTm.eval",
+   "request_seed": 2026
+  }
+ }
+}

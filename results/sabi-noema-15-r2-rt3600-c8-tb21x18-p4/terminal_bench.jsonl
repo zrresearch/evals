@@ -1,0 +1,8 @@
+{"id": "terminal-bench/crack-7z-hash", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 26372, "input_tokens": 430254, "seconds": null, "limit": null}
+{"id": "terminal-bench/feal-linear-cryptanalysis", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 71774, "input_tokens": 387595, "seconds": null, "limit": null}
+{"id": "terminal-bench/git-multibranch", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 14165, "input_tokens": 34104, "seconds": null, "limit": null}
+{"id": "terminal-bench/multi-source-data-merger", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 13246, "input_tokens": 30059, "seconds": null, "limit": null}
+{"id": "terminal-bench/polyglot-rust-c", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 12090, "input_tokens": 10032, "seconds": null, "limit": null}
+{"id": "terminal-bench/protein-assembly", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 66019, "input_tokens": 719231, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/sparql-university", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 18542, "input_tokens": 129441, "seconds": null, "limit": null}
+{"id": "terminal-bench/sqlite-with-gcov", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8004, "input_tokens": 134732, "seconds": null, "limit": null}

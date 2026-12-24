@@ -1,0 +1,9 @@
+{"id": "terminal-bench/build-pmars", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 5485, "input_tokens": 68993, "seconds": null, "limit": null}
+{"id": "terminal-bench/code-from-image", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 22314, "input_tokens": 312283, "seconds": null, "limit": null}
+{"id": "terminal-bench/constraints-scheduling", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 10047, "input_tokens": 9550, "seconds": null, "limit": null}
+{"id": "terminal-bench/custom-memory-heap-crash", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 26737, "input_tokens": 132279, "seconds": null, "limit": null}
+{"id": "terminal-bench/distribution-search", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19639, "input_tokens": 51020, "seconds": null, "limit": null}
+{"id": "terminal-bench/git-leak-recovery", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 3731, "input_tokens": 12253, "seconds": null, "limit": null}
+{"id": "terminal-bench/mailman", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 55282, "input_tokens": 1383641, "seconds": null, "limit": null}
+{"id": "terminal-bench/modernize-scientific-stack", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7632, "input_tokens": 15853, "seconds": null, "limit": null}
+{"id": "terminal-bench/tune-mjcf", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 18470, "input_tokens": 98797, "seconds": null, "limit": null}

@@ -1,0 +1,15 @@
+{"id": "terminal-bench/crack-7z-hash", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 17235, "input_tokens": 205622, "seconds": null, "limit": null}
+{"id": "terminal-bench/dna-assembly", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 21434, "input_tokens": 31684, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/dna-insert", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 15298, "input_tokens": 61089, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/financial-document-processor", "epoch": 1, "score": 1.0, "error": true, "output_tokens": 18430, "input_tokens": 264901, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/fix-git", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 5441, "input_tokens": 20623, "seconds": null, "limit": null}
+{"id": "terminal-bench/git-multibranch", "epoch": 1, "score": 1.0, "error": true, "output_tokens": 14401, "input_tokens": 19295, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/large-scale-text-editing", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 10822, "input_tokens": 24953, "seconds": null, "limit": null}
+{"id": "terminal-bench/mailman", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 27083, "input_tokens": 266961, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/nginx-request-logging", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 5915, "input_tokens": 6167, "seconds": null, "limit": null}
+{"id": "terminal-bench/path-tracing-reverse", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 12642, "input_tokens": 161675, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/polyglot-rust-c", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 0, "input_tokens": 0, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/portfolio-optimization", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 2103, "input_tokens": 4948, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/qemu-startup", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 8089, "input_tokens": 843, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/train-fasttext", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 45853, "input_tokens": 740610, "seconds": null, "limit": null}
+{"id": "terminal-bench/tune-mjcf", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 12899, "input_tokens": 30801, "seconds": null, "limit": "AgentTimeoutError"}

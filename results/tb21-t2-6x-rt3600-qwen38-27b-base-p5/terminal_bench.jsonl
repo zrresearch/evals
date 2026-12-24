@@ -1,0 +1,4 @@
+{"id": "terminal-bench/build-pmars", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 20658, "input_tokens": 477181, "seconds": null, "limit": null}
+{"id": "terminal-bench/constraints-scheduling", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8569, "input_tokens": 53333, "seconds": null, "limit": null}
+{"id": "terminal-bench/custom-memory-heap-crash", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 23385, "input_tokens": 157687, "seconds": null, "limit": null}
+{"id": "terminal-bench/modernize-scientific-stack", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 11853, "input_tokens": 90652, "seconds": null, "limit": null}

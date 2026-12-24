@@ -1,0 +1,13 @@
+{"id": "terminal-bench/cobol-modernization", "epoch": 1, "score": 1.0, "error": true, "output_tokens": 12302, "input_tokens": 16305, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/extract-elf", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 7742, "input_tokens": 16993, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/feal-differential-cryptanalysis", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 8967, "input_tokens": 2766, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/fix-code-vulnerability", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4838, "input_tokens": 36950, "seconds": null, "limit": null}
+{"id": "terminal-bench/install-windows-3.11", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 17352, "input_tokens": 191394, "seconds": null, "limit": null}
+{"id": "terminal-bench/largest-eigenval", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 12905, "input_tokens": 10719, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/mcmc-sampling-stan", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 18952, "input_tokens": 613117, "seconds": null, "limit": null}
+{"id": "terminal-bench/mteb-leaderboard", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 49812, "input_tokens": 1488696, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/openssl-selfsigned-cert", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 0, "input_tokens": 0, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/reshard-c4-data", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19145, "input_tokens": 44722, "seconds": null, "limit": null}
+{"id": "terminal-bench/sparql-university", "epoch": 1, "score": 1.0, "error": true, "output_tokens": 11991, "input_tokens": 36154, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/sqlite-with-gcov", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7291, "input_tokens": 206507, "seconds": null, "limit": null}
+{"id": "terminal-bench/torch-tensor-parallelism", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 2571, "input_tokens": 1078, "seconds": null, "limit": "AgentTimeoutError"}

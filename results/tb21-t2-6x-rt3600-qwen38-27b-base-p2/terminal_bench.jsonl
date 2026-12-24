@@ -1,0 +1,17 @@
+{"id": "terminal-bench/build-pov-ray", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 73193, "input_tokens": 2588688, "seconds": null, "limit": null}
+{"id": "terminal-bench/distribution-search", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 24562, "input_tokens": 27697, "seconds": null, "limit": null}
+{"id": "terminal-bench/dna-insert", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 7253, "input_tokens": 33232, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/extract-elf", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 18865, "input_tokens": 29294, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/feal-differential-cryptanalysis", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 136, "input_tokens": 890, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/git-leak-recovery", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 5306, "input_tokens": 3043, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/headless-terminal", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 16919, "input_tokens": 20273, "seconds": null, "limit": null}
+{"id": "terminal-bench/largest-eigenval", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 6545, "input_tokens": 5944, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/mailman", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 44426, "input_tokens": 244835, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/merge-diff-arc-agi-task", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 11170, "input_tokens": 74466, "seconds": null, "limit": null}
+{"id": "terminal-bench/mteb-retrieve", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 23020, "input_tokens": 179926, "seconds": null, "limit": null}
+{"id": "terminal-bench/multi-source-data-merger", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 10593, "input_tokens": 26004, "seconds": null, "limit": null}
+{"id": "terminal-bench/nginx-request-logging", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 12481, "input_tokens": 10756, "seconds": null, "limit": null}
+{"id": "terminal-bench/qemu-startup", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 4784, "input_tokens": 5104, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/raman-fitting", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 4991, "input_tokens": 24959, "seconds": null, "limit": null}
+{"id": "terminal-bench/sam-cell-seg", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 37577, "input_tokens": 388065, "seconds": null, "limit": null}
+{"id": "terminal-bench/sqlite-db-truncate", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 1776, "input_tokens": 4285, "seconds": null, "limit": "AgentTimeoutError"}

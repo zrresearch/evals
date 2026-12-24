@@ -1,0 +1,13 @@
+{"id": "cwe-131072-0", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43983, "seconds": 19685.8, "limit": null}
+{"id": "cwe-131072-1", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43517, "seconds": 19761.2, "limit": null}
+{"id": "cwe-131072-2", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43719, "seconds": 37699.5, "limit": null}
+{"id": "cwe-131072-3", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43635, "seconds": 16768.6, "limit": null}
+{"id": "cwe-131072-4", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43774, "seconds": 16701.0, "limit": null}
+{"id": "cwe-131072-5", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43538, "seconds": 16629.2, "limit": null}
+{"id": "cwe-131072-6", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43164, "seconds": 16559.8, "limit": null}
+{"id": "cwe-131072-7", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43437, "seconds": 16493.7, "limit": null}
+{"id": "cwe-32768-2", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43817, "seconds": 19363.6, "limit": null}
+{"id": "cwe-32768-5", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 44522, "seconds": 19528.5, "limit": null}
+{"id": "cwe-32768-6", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43414, "seconds": 19444.7, "limit": null}
+{"id": "cwe-32768-7", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 43420, "seconds": 19609.3, "limit": null}
+{"id": "vt-131072-6", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1192, "input_tokens": 119183, "seconds": 1396.4, "limit": null}

@@ -1,0 +1,42 @@
+{
+ "label": "qwen38-27b-base-ruler-s1",
+ "model": "qwen38-27b",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "Qwen3.8-27B @37561816 BF16 (Sabi Noema 1.5 base), stock vLLM 0.34.0 (vllm/vllm-openai:v0.34.0-aarch64 sha256:e40eb982, no plugin), one Spark, 32 seqs, BF16 KV, prefix caching, thinking default on. Sampling = card (T 1.0, top-p 0.95, top-k 20 from generation_config; identical to Sabi). Split run (sabidispatch, one server): Tier 2 conc 7 per job beside TB2.1 conc 4. Request timeout 43200 s. LSB2 sabi line 11.",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 7,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.0,
+     "stderr": 0.0
+    }
+   },
+   "started": "2026-12-24T04:27:19+00:00",
+   "completed": "2026-12-24T10:02:33+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-24T04-27-19-00-00_ruler_i4DJdJsbEJEvuL9qCbU7DX.eval",
+   "request_seed": 2026
+  }
+ }
+}

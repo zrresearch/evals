@@ -1,0 +1,4 @@
+{"id": "1", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 306, "seconds": 17537.0, "limit": null}
+{"id": "1", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 22922, "input_tokens": 306, "seconds": 13183.9, "limit": null}
+{"id": "1", "epoch": 3, "score": 1.0, "error": false, "output_tokens": 28234, "input_tokens": 306, "seconds": 15609.5, "limit": null}
+{"id": "1", "epoch": 4, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 306, "seconds": 17537.4, "limit": null}

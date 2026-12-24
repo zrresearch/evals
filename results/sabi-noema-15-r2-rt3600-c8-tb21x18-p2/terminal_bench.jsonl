@@ -1,0 +1,6 @@
+{"id": "terminal-bench/bn-fit-modify", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 22478, "input_tokens": 106340, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-code-vulnerability", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4743, "input_tokens": 57871, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-git", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 3142, "input_tokens": 27752, "seconds": null, "limit": null}
+{"id": "terminal-bench/headless-terminal", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 16769, "input_tokens": 116672, "seconds": null, "limit": null}
+{"id": "terminal-bench/portfolio-optimization", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7398, "input_tokens": 23662, "seconds": null, "limit": null}
+{"id": "terminal-bench/winning-avg-corewars", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 19199, "input_tokens": 110918, "seconds": null, "limit": null}

@@ -1,0 +1,15 @@
+{"id": "terminal-bench/build-pmars", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 6462, "input_tokens": 64488, "seconds": null, "limit": null}
+{"id": "terminal-bench/cancel-async-tasks", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 12859, "input_tokens": 6339, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/chess-best-move", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 13428, "input_tokens": 20296, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/circuit-fibsqrt", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 9239, "input_tokens": 11001, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/count-dataset-tokens", "epoch": 1, "score": 1.0, "error": true, "output_tokens": 12449, "input_tokens": 88531, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/extract-moves-from-video", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 27192, "input_tokens": 458562, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/headless-terminal", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 12184, "input_tokens": 23644, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/make-mips-interpreter", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 25306, "input_tokens": 150993, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/model-extraction-relu-logits", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 3219, "input_tokens": 2434, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/password-recovery", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8464, "input_tokens": 36755, "seconds": null, "limit": null}
+{"id": "terminal-bench/path-tracing", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 26761, "input_tokens": 528965, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/pypi-server", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 13461, "input_tokens": 14443, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/query-optimize", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 11875, "input_tokens": 30019, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/sam-cell-seg", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 24404, "input_tokens": 262156, "seconds": null, "limit": null}
+{"id": "terminal-bench/sanitize-git-repo", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 8958, "input_tokens": 36831, "seconds": null, "limit": null}

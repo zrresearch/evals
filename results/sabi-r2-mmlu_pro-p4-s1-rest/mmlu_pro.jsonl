@@ -1,0 +1,3 @@
+{"id": 168, "epoch": 1, "score": 1.0, "error": false, "output_tokens": 21638, "input_tokens": 241, "seconds": 18043.4, "limit": null}
+{"id": 11403, "epoch": 1, "score": 1.0, "error": false, "output_tokens": 27202, "input_tokens": 672, "seconds": 20273.4, "limit": null}
+{"id": 11646, "epoch": 1, "score": 0.0, "error": false, "output_tokens": 7977, "input_tokens": 412, "seconds": 11306.1, "limit": null}

@@ -1,0 +1,10 @@
+{"id": "100c6ce0a28db0672fc9a23207f72ad7decfc90c81f03baf2ecdbb30297993a3", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 11504, "input_tokens": 819, "seconds": 3831.2, "limit": null}
+{"id": "306525ba191d9f60529c2b5a3b3fb659106ca56db058b66b4181904705a84aab", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 2997, "input_tokens": 900, "seconds": 1091.0, "limit": null}
+{"id": "39d2dcf38a69f076f8cd3af146650328044014addb6c2f6abd7ae51d56c56869", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 32768, "input_tokens": 680, "seconds": 9452.6, "limit": null}
+{"id": "4952a5d420fa195e7b041251e85bce64c87b95e8f1cec05d7e16ce149e88c967", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 16498, "input_tokens": 769, "seconds": 5355.3, "limit": null}
+{"id": "5afb74e155e6538cd76e64fc9df21bd78073b280f0b95b675cbb86aa877b2a59", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1225, "input_tokens": 593, "seconds": 453.3, "limit": null}
+{"id": "5ced71fafeb7058ec2edec54fe4022058381689584152f36fba4aec109081931", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 3600, "input_tokens": 738, "seconds": 1301.6, "limit": null}
+{"id": "7ad613404830cbc9bd478f52fb74f5c73a2c55405938406316a2409e744783c8", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 1201, "input_tokens": 566, "seconds": 443.4, "limit": null}
+{"id": "8b720a5b61bea0e6a0dcfba224824fff2f48c1d21ef3ae9695d3ec9c84f621d1", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 133, "input_tokens": 403, "seconds": 53.3, "limit": null}
+{"id": "a62c56a25fd1a6fb193268c07d5fa714d8fe8ef25aa8884d4f910e3f58dd51fe", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 12805, "input_tokens": 1087, "seconds": 4296.1, "limit": null}
+{"id": "e4ee35e76ddb5c90ccea3e6aa41f00de01b44122d4d602dd4a0da6892757e3af", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 71, "input_tokens": 302, "seconds": 30.3, "limit": null}
