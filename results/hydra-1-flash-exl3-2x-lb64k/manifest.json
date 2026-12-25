@@ -1,0 +1,39 @@
+{
+ "label": "hydra-1-flash-exl3-2x-lb64k",
+ "model": "Hydra-1-Flash-EXL3-2x",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "Follow-up to hydra-1-flash-exl3-2x: only the 15 LiveBench coding items that hit the 32,768-token cap there, rerun at max_tokens 65,536 on the same build and server (uniform 4.0 bpw EXL3, TensorFold TP=2 on 2 DGX Spark, DFlash2 drafts, fp8 KV); reasoning effort template default (max); sampling T 1.0 top-p 0.95 per request. A different setting from the main run: report beside it, do not merge.",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 65536
+ },
+ "concurrency": 4,
+ "tests": {
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.26666666666666666,
+     "livebench": 0.26666666666666666
+    }
+   },
+   "started": "2026-12-20T04:54:21+00:00",
+   "completed": "2026-12-20T07:26:00+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-20T04-54-21-00-00_livebench_KCiCyHWFvWW3Tehm5RLbu2.eval",
+   "request_seed": 2026
+  }
+ }
+}

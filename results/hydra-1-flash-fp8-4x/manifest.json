@@ -1,0 +1,242 @@
+{
+ "label": "hydra-1-flash-fp8-4x",
+ "model": "Hydra-1-Flash",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "perplexity-ai/hydra-1-flash @0932da0b block FP8 as stored, vLLM 0.28.1rc1 (GLM-5.3-Flash day-0 image + GB10 patches), TP=4 on 4 DGX Spark, eager, BF16 KV, prefix caching on, max 16 seqs (GPQA ran at 8 concurrent requests, the later tests at 15); reasoning effort template default (max); sampling from generation_config. Engine is not run-to-run deterministic: identical prompts agree on top-1 97.6-97.7% (mean |dlogprob| 0.055), ppl stable to 0.05%. The run spans three server starts on two sets of 4 DGX Spark with the same image, weights and settings: GPQA and MMLU-Pro on the first set; AIME 2025 (restarted from the first problem), IFEval and LiveBench on the second until a power loss; LiveBench then finished on the second set after a restart (115 saved answers kept unchanged, the 13 in progress rerun; see the test's recovered record), followed by BFCL and RULER.",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 32768
+ },
+ "concurrency": 8,
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8131313131313131,
+     "stderr": 0.02777253333421894
+    }
+   },
+   "started": "2026-12-18T05:31:57+00:00",
+   "completed": "2026-12-18T16:22:26+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-18T05-31-57-00-00_gpqa-diamond_5osiRTLcHXyLnjQGro4b6x.eval",
+   "request_seed": 2026
+  },
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8557142857142858,
+     "stderr": 0.013290382193667575
+    }
+   },
+   "started": "2026-12-18T16:22:58+00:00",
+   "completed": "2026-12-19T02:45:51+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-18T16-22-58-00-00_mmlu-pro_kgjoJjGzWtnQgvwMVCJkye.eval",
+   "request_seed": 2026
+  },
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.7666666666666667,
+     "stderr": 0.06335147955403901
+    }
+   },
+   "started": "2026-12-20T12:08:58+00:00",
+   "completed": "2026-12-20T18:44:02+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-20T12-08-58-00-00_aime2025_Umi8KBRBkqYxURfRBxn4D8.eval",
+   "request_seed": null
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.9205175600739371,
+     "prompt_strict_stderr": 0.011640047542656398,
+     "prompt_loose_acc": 0.944547134935305,
+     "prompt_loose_stderr": 0.009848655183700419,
+     "inst_strict_acc": 0.9484412470023981,
+     "inst_strict_stderr": 0.007488357813748933,
+     "inst_loose_acc": 0.9640287769784173,
+     "inst_loose_stderr": 0.006361929057833932,
+     "final_acc": 0.9443836797475142,
+     "final_stderr": 0.012558901855413458
+    }
+   },
+   "started": "2026-12-20T18:44:07+00:00",
+   "completed": "2026-12-21T02:57:05+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-20T18-44-07-00-00_ifeval_oDoZAEkxNqe96MHZtqQFSe.eval",
+   "request_seed": 2026
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.6875,
+     "livebench": 0.6875
+    }
+   },
+   "started": "2026-12-21T20:58:58+00:00",
+   "completed": "2026-12-21T22:21:25+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-21T20-58-58-00-00_livebench_MwpopsGprFwHTmN2J9noeu.eval",
+   "request_seed": 2026,
+   "recovered": {
+    "crashed_log": "2026-12-21T02-57-11-00-00_livebench_MwpopsGprFwHTmN2J9noeu.eval",
+    "recovered_log": "2026-12-21T02-57-11-00-00_livebench_MwpopsGprFwHTmN2J9noeu.recovered.eval",
+    "cause": "power loss to the whole rack",
+    "kept_samples": 115,
+    "rerun_samples": 13,
+    "errored_after": 0,
+    "retry_started": "2026-12-21T20:58:51+00:00",
+    "method": "inspect log recover, then inspect eval-retry on the same server build and settings; the server was restarted between the two parts"
+   }
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.73,
+     "stderr": 0.044619604333847374,
+     "multi_turn_base_acc": 0.73,
+     "all": 0.73,
+     "multi_turn_base_sterr": 0.044619604333847374,
+     "all2": 0.044619604333847374
+    }
+   },
+   "started": "2026-12-21T22:21:48+00:00",
+   "completed": "2026-12-21T23:42:44+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-21T22-21-48-00-00_bfcl_iuVHs9bcVRyZJKgAzAyryY.eval",
+   "request_seed": 2026
+  },
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.665,
+     "stderr": 0.0334585170294358,
+     "live_multiple_acc": 0.665,
+     "all": 0.665,
+     "live_multiple_sterr": 0.0334585170294358,
+     "all2": 0.0334585170294358
+    }
+   },
+   "started": "2026-12-21T23:42:50+00:00",
+   "completed": "2026-12-21T23:54:20+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-21T23-42-50-00-00_bfcl_cbBP9yP7FRyKPTE3U98ySN.eval",
+   "request_seed": 2026
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.7875,
+     "stderr": 0.04602472505573168
+    }
+   },
+   "started": "2026-12-21T23:54:23+00:00",
+   "completed": "2026-12-22T03:21:25+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-21T23-54-23-00-00_ruler_4TwMmUpcRFtU4Fs6CeJp2W.eval",
+   "request_seed": 2026
+  },
+  "terminal_bench": {
+   "status": "success",
+   "dataset": "terminal-bench/terminal-bench-2-1",
+   "agent": "terminus-2",
+   "agent_timeout_multiplier": 6,
+   "concurrency": 4,
+   "llm_call_kwargs": {
+    "max_tokens": 32768,
+    "timeout": 10800
+   },
+   "result": {
+    "tasks": 89,
+    "solved": 56,
+    "mean_reward": 0.6292,
+    "agent_timeouts": 29,
+    "other_errors": 0,
+    "unscored": 0
+   },
+   "started": "2026-12-22T13:56:13+00:00",
+   "completed": "2026-12-23T18:03:38+00:00",
+   "results": "terminal_bench.jsonl",
+   "note": "Terminal-Bench 2.1, agent time limits x6, on this build (block FP8 as stored, vLLM TP=4 on 4 DGX Spark). Each model call has a 32,768-token cap and a 10,800 s request timeout (harbor llm_call_kwargs); 4 tasks at a time. One server start (default settings restored and canary-checked right before the run). 0 request timeouts in the trial logs. 13 model calls in 13 trials hit the 32,768-token per-call cap (counted, an outcome of the setting). AgentTimeoutError (the task's x6 time limit) is scored like any finished trial; 29 trials reached it. This build generated about half as many output tokens per trial-hour as the 2-Spark EXL3 builds (34,659 against 62,145 and 69,096), so the wall-clock limit binds more often. The last trial ran its final 30 minutes beside a 3-stream LiveBench rerun on the same server (at most 4 streams in total)."
+  }
+ }
+}

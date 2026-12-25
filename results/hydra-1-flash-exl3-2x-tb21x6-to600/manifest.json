@@ -1,0 +1,20 @@
+{
+ "label": "hydra-1-flash-exl3-2x-tb21x6-to600",
+ "model": "Hydra-1-Flash-EXL3-2x",
+ "suite": "2026.11-2",
+ "test": "terminal_bench",
+ "dataset": "terminal-bench/terminal-bench-2-1",
+ "agent": "terminus-2",
+ "agent_timeout_multiplier": 6,
+ "concurrency": 4,
+ "note": "OFF-SUITE, superseded by a rerun with llm_call_kwargs {\"max_tokens\": 32768, \"timeout\": 10800}. In this run harbor set no request timeout, so the client library's 600 s default cut every model call that ran longer than 600 s and the agent retried it from scratch. Engine logs for this run are gone; from the trajectories (a step gap over 780 s marks cut calls) about 156 calls were cut in 14 of the 83 trials with trajectories (about 7% of 2,060 agent steps; 6 trials have no trajectory), and 12 of its 19 agent-time-limit failures had cuts. On the other build's run, where engine logs exist, the same method gave 105 against 102 logged cuts. Terminal-Bench 2.1, agent time limits x6, on the same build as hydra-1-flash-exl3-2x (EXL3 uniform 4.0 bpw, TensorFold TP=2 on 2 DGX Spark, DFlash2 drafts, fp8 KV). The run spans two server starts: a power loss stopped it on 2026-12-20 with 77 of 89 tasks finished. 10 of those 77 had failed in the 13 s before the loss because the evaluation host's temporary disk was full (the task container could not be created); they are host failures, not model outcomes, and were moved aside (kept) and run again. 4 tasks cut off mid-run were also moved aside and run again from the start. The run was resumed with harbor's job resume on 2026-12-21, against the same launcher and settings, after a canary check: 67 trials ran on the first server start and 22 on the second. Each of the 89 tasks has exactly one scored trial.",
+ "result": {
+  "tasks": 89,
+  "solved": 66,
+  "mean_reward": 0.7416,
+  "agent_timeouts": 19,
+  "other_errors": 0,
+  "completed": "2026-12-21"
+ },
+ "off_suite": true
+}

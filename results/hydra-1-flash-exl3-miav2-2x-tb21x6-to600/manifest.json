@@ -1,0 +1,13 @@
+{
+ "label": "hydra-1-flash-exl3-miav2-2x-tb21x6-to600",
+ "model": "Hydra-1-Flash-EXL3-mia-v2-2x",
+ "suite": "2026.11-2",
+ "test": "terminal_bench",
+ "dataset": "terminal-bench/terminal-bench-2-1",
+ "agent": "terminus-2",
+ "agent_timeout_multiplier": 6,
+ "concurrency": 4,
+ "off_suite": true,
+ "note": "OFF-SUITE, stopped and superseded by a rerun with llm_call_kwargs {\"max_tokens\": 32768, \"timeout\": 10800}. In this run harbor set no request timeout, so the client library's 600 s default cut every model call that ran longer than 600 s and the agent retried it from scratch. The engine log of the second server start (2026-12-21 to 22) shows 102 requests ended by the client at 599-601 s against 1,054 completed requests (8.8% of calls); one prompt was cut 25 times in a row until the task's time limit. The run also spans two server starts (a power loss on 2026-12-20). It was stopped with 48 of 89 tasks finished (plus 4 cancelled at the stop) and is kept only as a record.",
+ "result": {"tasks_finished": 48, "cancelled_at_stop": 4, "completed": null}
+}

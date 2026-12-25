@@ -1,0 +1,24 @@
+{
+ "label": "hydra-1-flash-exl3-2x-tb21x6-t10800",
+ "model": "Hydra-1-Flash-EXL3-2x",
+ "suite": "2026.11-2",
+ "test": "terminal_bench",
+ "dataset": "terminal-bench/terminal-bench-2-1",
+ "agent": "terminus-2",
+ "agent_timeout_multiplier": 6,
+ "concurrency": 4,
+ "llm_call_kwargs": {
+  "max_tokens": 32768,
+  "timeout": 10800
+ },
+ "note": "Terminal-Bench 2.1, agent time limits x6, on the same build as hydra-1-flash-exl3-2x (EXL3 uniform 4.0 bpw, TensorFold TP=2 on 2 DGX Spark, DFlash2 drafts, fp8 KV). Each model call has a 32,768-token cap and a 10,800 s request timeout (harbor llm_call_kwargs). One server start (launcher start + canary PASS 2026-12-22 00:33, run 00:33-22:08 local). Replaces the off-suite run hydra-1-flash-exl3-2x-tb21x6-to600, whose model calls were cut at the client's 600 s default. In this run the engine log shows 0 calls ended by the client at 599-601 s; 14 calls ended by the client at other times, 13 of them within 5 min before an agent-time-limit trial end (the call in flight when the trial hit its x6 limit). 5 model calls in 5 trials hit the 32,768-token per-call cap (counted, an outcome of the setting). AgentTimeoutError (the task's x6 time limit) is scored like any finished trial.",
+ "result": {
+  "tasks": 89,
+  "solved": 67,
+  "mean_reward": 0.7528,
+  "agent_timeouts": 15,
+  "other_errors": 0,
+  "unscored": 0,
+  "completed": "2026-12-22"
+ }
+}
