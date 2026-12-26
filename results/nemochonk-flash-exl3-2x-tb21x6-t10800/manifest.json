@@ -1,0 +1,39 @@
+{
+ "label": "nemochonk-flash-exl3-2x-tb21x6-t10800",
+ "test": "terminal_bench",
+ "dataset": "terminal-bench/terminal-bench-2-1",
+ "agent": "terminus-2",
+ "agent_timeout_multiplier": 6,
+ "llm_call_kwargs": {
+  "llm_call_kwargs": {
+   "max_tokens": 32768,
+   "timeout": 10800
+  }
+ },
+ "accounting": {
+  "expected": 89,
+  "counted": 89,
+  "scored": 89,
+  "solved": 70,
+  "timed_out": 11,
+  "timed_out_passed": 1,
+  "unscored": 0,
+  "errored": 0,
+  "cap_hit": 0,
+  "per_part": {
+   "1": 89
+  },
+  "servers": {
+   "1": "instance B"
+  },
+  "uncounted_other_part": []
+ },
+ "parts": {
+  "1": {
+   "job": "nemochonk-flash-exl3-2x-tb21x6-t10800",
+   "server": "instance B (2 DGX Spark)",
+   "tasks": null
+  }
+ },
+ "note": "identical 2-Spark server instances, same build (same pack, engine, image and settings); disjoint task lists; each task counted once"
+}

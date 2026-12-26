@@ -1,0 +1,66 @@
+{
+ "label": "nemochonk-flash-exl3-2x-c",
+ "model": "NemoChonk-Flash-EXL3-2.97bpw",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "mistralai/NemoChonk-Flash-422B-A24B-Preview @418b84aa, routed experts converted by us to EXL3 (ExLlamaV3 1.7.5 + logit-router patch, mul1, out scales; 2/3/4 bits per layer by measured KL, 2.97 bits average; trunk and head BF16 as released; MTP and vision not served), TensorFold dd2860f5 + our 48-patch NemoChonk Flash series, TP=2 on 2 DGX Spark, K/V split by tokens, sorted DSA top-k, no drafts, eager decode, 4 streams x 262,144 context. Sampling: model card, temperature 1.0 top-p 1.0 per request, min_p 0.005 server flag, 32K cap; reasoning effort not sent (template default), as the Nano run. Greedy serving not repeatable run to run (exact up to the first near-tie). Instance C (third identical 2-Spark instance, split-run; PLAN line 11).",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 0.8875,
+     "stderr": 0.035550596854467306
+    }
+   },
+   "started": "2026-12-23T18:40:19+00:00",
+   "completed": "2026-12-24T01:29:23+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-23T18-40-19-00-00_ruler_nAiKAvxTnGEFRYG48qwqdi.eval",
+   "request_seed": 2026,
+   "accounting": {
+    "expected": 80,
+    "rows": 80,
+    "missing": 0,
+    "scored": 80,
+    "errored": 0,
+    "timed_out": 0,
+    "cap_hit": 9,
+    "tok_mean": 4409.6375,
+    "tok_median": 168.0,
+    "score": 0.8875,
+    "junk": {
+     "scanned": 80,
+     "loop": 0,
+     "run": 0,
+     "bad": 0,
+     "capped": 9,
+     "empty": 9,
+     "unreadable": 0,
+     "neg_control": "tools/junk_neg.py PASS"
+    },
+    "instance": "instance C (identical 2-Spark instance, split run)",
+    "expected_from": "hydra-1-flash-exl3-2x id set"
+   }
+  }
+ }
+}
