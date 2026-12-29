@@ -1,0 +1,16 @@
+{"id": "terminal-bench/build-pmars", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": null, "limit": "RuntimeError"}
+{"id": "terminal-bench/chess-best-move", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 31087, "input_tokens": 329527, "seconds": null, "limit": null}
+{"id": "terminal-bench/crack-7z-hash", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 5484, "input_tokens": 164074, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-code-vulnerability", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": null, "limit": "RuntimeError"}
+{"id": "terminal-bench/headless-terminal", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": null, "limit": "RuntimeError"}
+{"id": "terminal-bench/mailman", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": null, "limit": "RuntimeError"}
+{"id": "terminal-bench/path-tracing-reverse", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 122258, "input_tokens": 2715414, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/polyglot-rust-c", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 23697, "input_tokens": 83191, "seconds": null, "limit": null}
+{"id": "terminal-bench/portfolio-optimization", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": null, "limit": "RuntimeError"}
+{"id": "terminal-bench/protein-assembly", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 107035, "input_tokens": 1986418, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/prove-plus-comm", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 2600, "input_tokens": 10650, "seconds": null, "limit": null}
+{"id": "terminal-bench/sparql-university", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 23168, "input_tokens": 439333, "seconds": null, "limit": null}
+{"id": "terminal-bench/sqlite-with-gcov", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 7630, "input_tokens": 184432, "seconds": null, "limit": null}
+{"id": "terminal-bench/train-fasttext", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 82082, "input_tokens": 17813634, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/tune-mjcf", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": null, "limit": "RuntimeError"}
+{"id": "terminal-bench/winning-avg-corewars", "epoch": 1, "score": null, "error": true, "output_tokens": null, "input_tokens": null, "seconds": null, "limit": "RuntimeError"}

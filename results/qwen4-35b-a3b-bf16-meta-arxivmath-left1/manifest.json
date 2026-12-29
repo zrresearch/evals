@@ -1,0 +1,68 @@
+{
+ "model": "qwen4-35b-a3b",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "request_seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 65536
+ },
+ "concurrency": 12,
+ "label": "qwen4-35b-a3b-bf16-meta-arxivmath-left1",
+ "note": "Line 11b re-split (R-11B-SPLIT): 12 not-started samples moved from p5 (qwen4-35b-a3b-bf16-meta-arxivmath-p5) to a Dell Pro Max with GB10; same D1-A settings; run with --epochs 1, rows carry the moved epoch.",
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "epoch_runs": {
+    "2": {
+     "task": "arxivmath",
+     "status": "success",
+     "model": "qwen4-35b-a3b",
+     "inspect": {
+      "inspect_ai": "0.3.289"
+     },
+     "task_args": {
+      "rows": "",
+      "epochs": 1
+     },
+     "config": {
+      "timeout": 21600,
+      "max_connections": 12,
+      "max_tokens": 65536,
+      "top_p": 0.95,
+      "temperature": 1.0
+     },
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.08333333333333333,
+       "stderr": 0.08333333333333333
+      }
+     },
+     "started": "2026-12-27T16:44:21+00:00",
+     "completed": "2026-12-27T18:18:03+00:00",
+     "log": "2026-12-27T16-44-21-00-00_arxivmath_BSGA8NyftYs22vZeTcbW45.eval"
+    }
+   },
+   "request_seed": null,
+   "task_args": {
+    "rows": "",
+    "epochs": 1
+   },
+   "started": "2026-12-27T16:44:21+00:00",
+   "completed": "2026-12-27T18:18:03+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-27T16-44-21-00-00_arxivmath_BSGA8NyftYs22vZeTcbW45.eval",
+   "metrics": {
+    "arxivmath_scorer": {
+     "accuracy": 0.08333333333333333,
+     "stderr": 0.08333333333333333
+    }
+   }
+  }
+ }
+}

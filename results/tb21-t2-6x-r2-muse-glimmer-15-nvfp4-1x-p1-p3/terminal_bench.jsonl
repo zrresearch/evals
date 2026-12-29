@@ -1,0 +1,7 @@
+{"id": "terminal-bench/bn-fit-modify", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 15561, "input_tokens": 129353, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-code-vulnerability", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 5048, "input_tokens": 121893, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-git", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4582, "input_tokens": 69409, "seconds": null, "limit": null}
+{"id": "terminal-bench/git-leak-recovery", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 4921, "input_tokens": 50603, "seconds": null, "limit": null}
+{"id": "terminal-bench/mailman", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 52965, "input_tokens": 2368355, "seconds": null, "limit": null}
+{"id": "terminal-bench/modernize-scientific-stack", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 3947, "input_tokens": 41485, "seconds": null, "limit": null}
+{"id": "terminal-bench/protein-assembly", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 152088, "input_tokens": 3936626, "seconds": null, "limit": "AgentTimeoutError"}

@@ -1,0 +1,60 @@
+{
+ "model": "Inkling-2-Mini",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_tokens": 65536
+ },
+ "label": "inkling-2-mini-1x-v3-meta-arxivmath",
+ "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 1 of inkling-arxivmath on a DGX Spark; inkling at its D1-A suite settings (T 1.0, top_p 1.0, cap 65536, conc 8).",
+ "concurrency": 8,
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "task_args": {
+    "rows": "",
+    "epochs": 2
+   },
+   "request_seed": null,
+   "started": "2026-12-26T22:21:06+00:00",
+   "completed": "2026-12-27T10:31:46+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "mean": 0.28289473684210525,
+   "samples": 304,
+   "split_by_samples": [
+    {
+     "part": "inkling-2-mini-1x-v3-meta-arxivmath-p1",
+     "log": "2026-12-26T22-21-06-00-00_arxivmath_cyZJWirEL7EyX3rSTfoQAn.eval",
+     "samples": 152,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.3157894736842105,
+       "stderr": 0.0494195298982571
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 1 of inkling-arxivmath on a DGX Spark; inkling at its D1-A suite settings (T 1.0, top_p 1.0, cap 65536, conc 8)."
+    },
+    {
+     "part": "inkling-2-mini-1x-v3-meta-arxivmath-p2",
+     "log": "2026-12-26T23-28-09-00-00_arxivmath_TZcG7cdD8uarLjBbQs6qRF.eval",
+     "samples": 152,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.25,
+       "stderr": 0.04342769752451425
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 2 of inkling-arxivmath on a Dell Pro Max with GB10; inkling at its D1-A suite settings (T 1.0, top_p 1.0, cap 65536, conc 8)."
+    }
+   ]
+  }
+ }
+}

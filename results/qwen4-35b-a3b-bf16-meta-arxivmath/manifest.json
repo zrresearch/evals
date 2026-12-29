@@ -1,0 +1,138 @@
+{
+ "model": "qwen4-35b-a3b",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 65536
+ },
+ "label": "qwen4-35b-a3b-bf16-meta-arxivmath",
+ "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 1 of qwen4-arxivmath on a Lenovo PGX10; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12).",
+ "concurrency": 12,
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "task_args": {
+    "rows": "",
+    "epochs": 2
+   },
+   "request_seed": null,
+   "started": "2026-12-27T07:04:18+00:00",
+   "completed": "2026-12-27T18:46:20+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "mean": 0.16447368421052633,
+   "samples": 304,
+   "split_by_samples": [
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-p1",
+     "log": "2026-12-27T07-04-18-00-00_arxivmath_8peuevpuKHCKYqrW63vMEY.eval",
+     "samples": 52,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.15384615384615385,
+       "stderr": 0.06661733875264914
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 1 of qwen4-arxivmath on a Lenovo PGX10; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12)."
+    },
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-p2",
+     "log": "2026-12-27T09-09-51-00-00_arxivmath_VCp28UYmfxmKBCTzHgfsmC.eval",
+     "samples": 52,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.15384615384615385,
+       "stderr": 0.072160242458822
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 2 of qwen4-arxivmath on a DGX Spark; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12)."
+    },
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-p3",
+     "log": "2026-12-27T10-39-05-00-00_arxivmath_X5mxwVzAaxrEgjnTGYmUov.eval",
+     "samples": 50,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.3,
+       "stderr": 0.0816496580927726
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 3 of qwen4-arxivmath on a Dell Pro Max with GB10; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12)."
+    },
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-p4",
+     "log": "2026-12-27T11-45-06-00-00_arxivmath_ZmVdare35PrLUtYnAjyDEe.eval",
+     "samples": 50,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.04,
+       "stderr": 0.027688746209726917
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 4 of qwen4-arxivmath on a Lenovo PGX10; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12)."
+    },
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-p5",
+     "log": "2026-12-27T13-07-02-00-00_arxivmath_LqmC93VBxwnzn3Wp5ffHnh.eval",
+     "samples": 38,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.14,
+       "stderr": 0.061373175465073225
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 5 of qwen4-arxivmath on a Dell Pro Max with GB10; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12)."
+    },
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-p6",
+     "log": "2026-12-27T13-24-56-00-00_arxivmath_JqqxrMxGfvrgakmFgNvssv.eval",
+     "samples": 42,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.2,
+       "stderr": 0.07637626158259733
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 6 of qwen4-arxivmath on a Lenovo PGX10; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12)."
+    },
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-left1",
+     "log": "2026-12-27T16-44-21-00-00_arxivmath_BSGA8NyftYs22vZeTcbW45.eval",
+     "samples": 12,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.08333333333333333,
+       "stderr": 0.08333333333333333
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b re-split (R-11B-SPLIT): 12 not-started samples moved from p5 (qwen4-35b-a3b-bf16-meta-arxivmath-p5) to a Dell Pro Max with GB10; same D1-A settings; run with --epochs 1, rows carry the moved epoch."
+    },
+    {
+     "part": "qwen4-35b-a3b-bf16-meta-arxivmath-left2",
+     "log": "2026-12-27T16-56-04-00-00_arxivmath_LSVCWvru8oAkGwC7CKsBkm.eval",
+     "samples": 8,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.125,
+       "stderr": 0.125
+      }
+     },
+     "concurrency": 12,
+     "note": "Line 11b re-split (R-11B-SPLIT): 8 not-started samples moved from p6 (qwen4-35b-a3b-bf16-meta-arxivmath-p6) to a DGX Spark; same D1-A settings; run with --epochs 1, rows carry the moved epoch."
+    }
+   ]
+  }
+ }
+}

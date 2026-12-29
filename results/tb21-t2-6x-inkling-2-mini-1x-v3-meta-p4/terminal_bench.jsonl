@@ -1,0 +1,6 @@
+{"id": "terminal-bench/bn-fit-modify", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 11282, "input_tokens": 83531, "seconds": null, "limit": null}
+{"id": "terminal-bench/build-pmars", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8357, "input_tokens": 361671, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-code-vulnerability", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 3411, "input_tokens": 81520, "seconds": null, "limit": null}
+{"id": "terminal-bench/headless-terminal", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 9219, "input_tokens": 96441, "seconds": null, "limit": null}
+{"id": "terminal-bench/mailman", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 32027, "input_tokens": 1189800, "seconds": null, "limit": null}
+{"id": "terminal-bench/portfolio-optimization", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 36598, "input_tokens": 271166, "seconds": null, "limit": null}

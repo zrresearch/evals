@@ -1,0 +1,7 @@
+{"id": "terminal-bench/build-pmars", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 8702, "input_tokens": 350500, "seconds": null, "limit": null}
+{"id": "terminal-bench/fix-code-vulnerability", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 3436, "input_tokens": 51460, "seconds": null, "limit": null}
+{"id": "terminal-bench/headless-terminal", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 41499, "input_tokens": 486508, "seconds": null, "limit": null}
+{"id": "terminal-bench/mailman", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 85179, "input_tokens": 4642673, "seconds": null, "limit": null}
+{"id": "terminal-bench/portfolio-optimization", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 43091, "input_tokens": 1403697, "seconds": null, "limit": null}
+{"id": "terminal-bench/tune-mjcf", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 46336, "input_tokens": 1094158, "seconds": null, "limit": null}
+{"id": "terminal-bench/winning-avg-corewars", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 90283, "input_tokens": 2818933, "seconds": null, "limit": null}

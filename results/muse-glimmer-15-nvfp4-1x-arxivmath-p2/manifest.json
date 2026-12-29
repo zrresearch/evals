@@ -1,0 +1,38 @@
+{
+ "label": "muse-glimmer-15-nvfp4-1x-arxivmath-p2",
+ "model": "Muse-Glimmer-1.5-30B-NVFP4",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 2 of glimmer-arxivmath on an ASUS GX10; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8).",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 65536
+ },
+ "concurrency": 8,
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "task_args": {
+    "rows": "",
+    "epochs": 2
+   },
+   "metrics": {
+    "arxivmath_scorer": {
+     "accuracy": 0.4230769230769231,
+     "stderr": 0.08634593969478327
+    }
+   },
+   "started": "2026-12-27T03:56:20+00:00",
+   "completed": "2026-12-27T15:04:55+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-27T03-56-20-00-00_arxivmath_fLfViUtETCQJESNMYvvXyn.eval",
+   "request_seed": null
+  }
+ }
+}

@@ -40,6 +40,10 @@ TIER2 = {
 EXTRA = {
     "ruler128a": dict(task="tasks/ruler.py", args={"lengths": "131072", "per_task": 32}, ids="sets/ruler128-a.txt"),  # 80
     "ruler128b": dict(task="tasks/ruler.py", args={"lengths": "131072", "per_task": 32}, ids="sets/ruler128-b.txt"),  # 80
+    # arxivmath: post-cutoff math check (Muse Glimmer 1.5 paper). MathArena's arXivMath sets for 2026-03..06, 152 problems
+    # x 2 epochs, math-verify scorer; rows in tasks/arxivmath-clean.jsonl (sha256 1c178102881c..., from MathArena's
+    # datasets, CC BY-SA 4.0). No request seed.
+    "arxivmath": dict(task="tasks/arxivmath.py", epochs=2, seed=False),  # 304
 }
 
 TIERS = {"2": TIER2, "x": EXTRA}

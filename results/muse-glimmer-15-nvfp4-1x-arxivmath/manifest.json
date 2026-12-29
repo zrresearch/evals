@@ -1,0 +1,138 @@
+{
+ "model": "Muse-Glimmer-1.5-30B-NVFP4",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 65536
+ },
+ "label": "muse-glimmer-15-nvfp4-1x-arxivmath",
+ "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 1 of glimmer-arxivmath on a Dell Pro Max with GB10; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8).",
+ "concurrency": 8,
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "task_args": {
+    "rows": "",
+    "epochs": 2
+   },
+   "request_seed": null,
+   "started": "2026-12-27T03:24:27+00:00",
+   "completed": "2026-12-27T19:08:47+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "mean": 0.5,
+   "samples": 304,
+   "split_by_samples": [
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-p1",
+     "log": "2026-12-27T03-24-27-00-00_arxivmath_JW5Ri6WHrUmFCztpmHtPQS.eval",
+     "samples": 52,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.5192307692307693,
+       "stderr": 0.08978936561483655
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 1 of glimmer-arxivmath on a Dell Pro Max with GB10; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8)."
+    },
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-p2",
+     "log": "2026-12-27T03-56-20-00-00_arxivmath_fLfViUtETCQJESNMYvvXyn.eval",
+     "samples": 52,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.4230769230769231,
+       "stderr": 0.08634593969478327
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 2 of glimmer-arxivmath on an ASUS GX10; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8)."
+    },
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-p3",
+     "log": "2026-12-27T04-33-00-00-00_arxivmath_Wd2EXbRuPwDyiRUHGzAcPx.eval",
+     "samples": 50,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.7,
+       "stderr": 0.0816496580927726
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 3 of glimmer-arxivmath on a Lenovo PGX10; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8)."
+    },
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-p4",
+     "log": "2026-12-27T05-11-36-00-00_arxivmath_67NjK2hyFwrcJzEUYTgEDF.eval",
+     "samples": 50,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.42,
+       "stderr": 0.08981462390204988
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 4 of glimmer-arxivmath on a Dell Pro Max with GB10; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8)."
+    },
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-p5",
+     "log": "2026-12-27T08-47-28-00-00_arxivmath_3S62ExdXfgcS8byUM3SP7B.eval",
+     "samples": 42,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.42,
+       "stderr": 0.08981462390204988
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 5 of glimmer-arxivmath on a DGX Spark; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8)."
+    },
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-p6",
+     "log": "2026-12-27T10-28-26-00-00_arxivmath_nE59eBjxue57WW5a9EyE4E.eval",
+     "samples": 42,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.5,
+       "stderr": 0.09574271077563382
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 6 of glimmer-arxivmath on a Dell Pro Max with GB10; glimmer at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 8)."
+    },
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-left1",
+     "log": "2026-12-27T16-42-18-00-00_arxivmath_F3E7bnWkEaBfEzDL8x2JiN.eval",
+     "samples": 8,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.75,
+       "stderr": 0.16366341767699427
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b re-split (R-11B-SPLIT): 8 not-started samples moved from p6 (muse-glimmer-15-nvfp4-1x-arxivmath-p6) to a Dell Pro Max with GB10; same D1-A settings; run with --epochs 1, rows carry the moved epoch."
+    },
+    {
+     "part": "muse-glimmer-15-nvfp4-1x-arxivmath-left2",
+     "log": "2026-12-27T16-53-03-00-00_arxivmath_S7VDtsjLGjV8sCNeZ5isGm.eval",
+     "samples": 8,
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.5,
+       "stderr": 0.1889822365046136
+      }
+     },
+     "concurrency": 8,
+     "note": "Line 11b re-split (R-11B-SPLIT): 8 not-started samples moved from p5 (muse-glimmer-15-nvfp4-1x-arxivmath-p5) to an ASUS GX10; same D1-A settings; run with --epochs 1, rows carry the moved epoch."
+    }
+   ]
+  }
+ }
+}

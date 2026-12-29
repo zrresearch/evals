@@ -1,0 +1,8 @@
+{"id": "0626-03", "epoch": 2, "score": 0.0, "error": false, "output_tokens": 65536, "input_tokens": 177, "seconds": 4607.1, "limit": null, "epoch_run_as": 1}
+{"id": "0626-09", "epoch": 2, "score": 1.0, "error": false, "output_tokens": 19440, "input_tokens": 374, "seconds": 1446.0, "limit": null, "epoch_run_as": 1}
+{"id": "0626-16", "epoch": 2, "score": 0.0, "error": false, "output_tokens": 65536, "input_tokens": 145, "seconds": 4607.0, "limit": null, "epoch_run_as": 1}
+{"id": "0626-22", "epoch": 2, "score": 0.0, "error": false, "output_tokens": 65536, "input_tokens": 189, "seconds": 4607.0, "limit": null, "epoch_run_as": 1}
+{"id": "0626-28", "epoch": 2, "score": 0.0, "error": false, "output_tokens": 65536, "input_tokens": 212, "seconds": 4607.0, "limit": null, "epoch_run_as": 1}
+{"id": "0626-34", "epoch": 2, "score": 0.0, "error": false, "output_tokens": 65536, "input_tokens": 199, "seconds": 4607.0, "limit": null, "epoch_run_as": 1}
+{"id": "0626-40", "epoch": 2, "score": 0.0, "error": false, "output_tokens": 43208, "input_tokens": 314, "seconds": 3116.7, "limit": null, "epoch_run_as": 1}
+{"id": "0626-46", "epoch": 2, "score": 0.0, "error": false, "output_tokens": 65536, "input_tokens": 370, "seconds": 4607.0, "limit": null, "epoch_run_as": 1}

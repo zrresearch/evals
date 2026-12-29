@@ -1,0 +1,38 @@
+{
+ "label": "qwen4-35b-a3b-bf16-meta-arxivmath-p2",
+ "model": "qwen4-35b-a3b",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 2 of qwen4-arxivmath on a DGX Spark; qwen4 at its D1-A suite settings (T 1.0, top_p 0.95, cap 65536, conc 12).",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 65536
+ },
+ "concurrency": 12,
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "task_args": {
+    "rows": "",
+    "epochs": 2
+   },
+   "metrics": {
+    "arxivmath_scorer": {
+     "accuracy": 0.15384615384615385,
+     "stderr": 0.072160242458822
+    }
+   },
+   "started": "2026-12-27T09:09:51+00:00",
+   "completed": "2026-12-27T15:40:21+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-27T09-09-51-00-00_arxivmath_VCp28UYmfxmKBCTzHgfsmC.eval",
+   "request_seed": null
+  }
+ }
+}

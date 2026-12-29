@@ -1,0 +1,68 @@
+{
+ "model": "qwen4-35b-a3b",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "request_seed": 2026,
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_tokens": 65536
+ },
+ "concurrency": 12,
+ "label": "qwen4-35b-a3b-bf16-meta-arxivmath-left2",
+ "note": "Line 11b re-split (R-11B-SPLIT): 8 not-started samples moved from p6 (qwen4-35b-a3b-bf16-meta-arxivmath-p6) to a DGX Spark; same D1-A settings; run with --epochs 1, rows carry the moved epoch.",
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "epoch_runs": {
+    "2": {
+     "task": "arxivmath",
+     "status": "success",
+     "model": "qwen4-35b-a3b",
+     "inspect": {
+      "inspect_ai": "0.3.289"
+     },
+     "task_args": {
+      "rows": "",
+      "epochs": 1
+     },
+     "config": {
+      "timeout": 21600,
+      "max_connections": 12,
+      "max_tokens": 65536,
+      "top_p": 0.95,
+      "temperature": 1.0
+     },
+     "metrics": {
+      "arxivmath_scorer": {
+       "accuracy": 0.125,
+       "stderr": 0.125
+      }
+     },
+     "started": "2026-12-27T16:56:04+00:00",
+     "completed": "2026-12-27T18:12:51+00:00",
+     "log": "2026-12-27T16-56-04-00-00_arxivmath_LSVCWvru8oAkGwC7CKsBkm.eval"
+    }
+   },
+   "request_seed": null,
+   "task_args": {
+    "rows": "",
+    "epochs": 1
+   },
+   "started": "2026-12-27T16:56:04+00:00",
+   "completed": "2026-12-27T18:12:51+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-27T16-56-04-00-00_arxivmath_LSVCWvru8oAkGwC7CKsBkm.eval",
+   "metrics": {
+    "arxivmath_scorer": {
+     "accuracy": 0.125,
+     "stderr": 0.125
+    }
+   }
+  }
+ }
+}

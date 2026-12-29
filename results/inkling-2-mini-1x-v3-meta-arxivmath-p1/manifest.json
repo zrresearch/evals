@@ -1,0 +1,38 @@
+{
+ "label": "inkling-2-mini-1x-v3-meta-arxivmath-p1",
+ "model": "Inkling-2-Mini",
+ "suite": "2026.11-2",
+ "tier": "x",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "Line 11b AIME contamination check: MathArena arXiv-math clean set (2026-03..06, 152 x 2, sha256 1c178102881c), part 1 of inkling-arxivmath on a DGX Spark; inkling at its D1-A suite settings (T 1.0, top_p 1.0, cap 65536, conc 8).",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_tokens": 65536
+ },
+ "concurrency": 8,
+ "tests": {
+  "arxivmath": {
+   "status": "success",
+   "task": "arxivmath",
+   "task_args": {
+    "rows": "",
+    "epochs": 2
+   },
+   "metrics": {
+    "arxivmath_scorer": {
+     "accuracy": 0.3157894736842105,
+     "stderr": 0.0494195298982571
+    }
+   },
+   "started": "2026-12-26T22:21:06+00:00",
+   "completed": "2026-12-27T09:02:43+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-26T22-21-06-00-00_arxivmath_cyZJWirEL7EyX3rSTfoQAn.eval",
+   "request_seed": null
+  }
+ }
+}
