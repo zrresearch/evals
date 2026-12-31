@@ -1,0 +1,238 @@
+{
+ "tests": [
+  {
+   "test": "gpqa",
+   "items": 198,
+   "ref_mean": 3775.656565656566,
+   "mix_mean": 4106.156565656565,
+   "ratio": 1.08753444447417,
+   "ratio_ci95": [
+    0.9965292112716624,
+    1.1913736489259816
+   ],
+   "diff": 330.49999999999955,
+   "diff_ci95": [
+    -13.858585858585858,
+    689.3383838383838
+   ],
+   "rule": "ratio interval against 0.95..1.05",
+   "point_within": false,
+   "ref_cap": 1,
+   "mix_cap": 2,
+   "verdict": "inconclusive"
+  },
+  {
+   "test": "mmlu_pro",
+   "items": 700,
+   "ref_mean": 1160.6942857142858,
+   "mix_mean": 1335.847142857143,
+   "ratio": 1.1509035232607085,
+   "ratio_ci95": [
+    1.0612641804077165,
+    1.250959469547271
+   ],
+   "diff": 175.1528571428571,
+   "diff_ci95": [
+    73.95428571428572,
+    286.34714285714284
+   ],
+   "rule": "ratio interval against 0.95..1.05",
+   "point_within": false,
+   "ref_cap": 0,
+   "mix_cap": 0,
+   "verdict": "fail"
+  },
+  {
+   "test": "aime2025",
+   "items": 120,
+   "ref_mean": 5033.491666666667,
+   "mix_mean": 5000.983333333334,
+   "ratio": 0.9935415938902584,
+   "ratio_ci95": [
+    0.9322866098481549,
+    1.0605708870311048
+   ],
+   "diff": -32.50833333333321,
+   "diff_ci95": [
+    -359.1666666666667,
+    296.14166666666665
+   ],
+   "rule": "ratio interval against 0.95..1.05",
+   "point_within": true,
+   "ref_cap": 0,
+   "mix_cap": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "test": "ifeval",
+   "items": 541,
+   "ref_mean": 1517.373382624769,
+   "mix_mean": 1573.7024029574861,
+   "ratio": 1.037122715461951,
+   "ratio_ci95": [
+    0.9975303146776521,
+    1.0783378275599806
+   ],
+   "diff": 56.329020332717164,
+   "diff_ci95": [
+    -3.9741219963031424,
+    116.90573012939002
+   ],
+   "rule": "ratio interval against 0.95..1.05",
+   "point_within": true,
+   "ref_cap": 0,
+   "mix_cap": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "test": "livebench_coding",
+   "items": 128,
+   "ref_mean": 1739.1875,
+   "mix_mean": 1946.9921875,
+   "ratio": 1.119483774751141,
+   "ratio_ci95": [
+    0.898973073224344,
+    1.3445312904394637
+   ],
+   "diff": 207.8046875,
+   "diff_ci95": [
+    -191.828125,
+    583.3046875
+   ],
+   "rule": "ratio interval against 0.95..1.05",
+   "point_within": false,
+   "ref_cap": 0,
+   "mix_cap": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "test": "bfcl_multi_turn",
+   "items": 100,
+   "ref_mean": 1833.59,
+   "mix_mean": 1875.64,
+   "ratio": 1.0229331529949444,
+   "ratio_ci95": [
+    0.9617436529851746,
+    1.0956983817836448
+   ],
+   "diff": 42.05000000000018,
+   "diff_ci95": [
+    -73.08,
+    170.32
+   ],
+   "rule": "ratio interval against 0.95..1.05",
+   "point_within": true,
+   "ref_cap": 0,
+   "mix_cap": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "test": "bfcl_live",
+   "items": 200,
+   "ref_mean": 168.995,
+   "mix_mean": 169.745,
+   "ratio": 1.0044380011242937,
+   "ratio_ci95": [
+    0.8608384650549923,
+    1.1449266540872847
+   ],
+   "diff": 0.75,
+   "diff_ci95": [
+    -27.085,
+    22.725
+   ],
+   "rule": "difference interval against -50..+50 tokens",
+   "point_within": true,
+   "ref_cap": 0,
+   "mix_cap": 0,
+   "verdict": "pass"
+  },
+  {
+   "test": "ruler",
+   "items": 80,
+   "ref_mean": 366.025,
+   "mix_mean": 493.75,
+   "ratio": 1.3489515743460148,
+   "ratio_ci95": [
+    0.9693210518496509,
+    1.8796812089790966
+   ],
+   "diff": 127.72500000000002,
+   "diff_ci95": [
+    -11.675,
+    333.9625
+   ],
+   "rule": "difference interval against -50..+50 tokens",
+   "point_within": false,
+   "ref_cap": 0,
+   "mix_cap": 0,
+   "verdict": "inconclusive"
+  },
+  {
+   "test": "terminal_bench",
+   "items": 89,
+   "ref_mean": 45878.92134831461,
+   "mix_mean": 45543.7191011236,
+   "ratio": 0.992693763555465,
+   "ratio_ci95": [
+    0.8510065605626115,
+    1.1790739868237519
+   ],
+   "diff": -335.2022471910095,
+   "diff_ci95": [
+    -7032.6292134831465,
+    8129.662921348315
+   ],
+   "rule": "ratio interval against 0.95..1.05",
+   "point_within": true,
+   "ref_cap": 6,
+   "mix_cap": 8,
+   "verdict": "inconclusive"
+  }
+ ],
+ "overall": "fail",
+ "negatives": [
+  {
+   "test": "gpqa",
+   "variant": "x1.06",
+   "verdict": "fail",
+   "required": "not pass",
+   "as_required": true
+  },
+  {
+   "test": "bfcl_live",
+   "variant": "+51",
+   "verdict": "fail",
+   "required": "not pass",
+   "as_required": true
+  },
+  {
+   "test": "ifeval",
+   "variant": "drop1",
+   "verdict": "incomplete",
+   "required": "not pass",
+   "as_required": true
+  },
+  {
+   "test": "terminal_bench",
+   "variant": "x1.06",
+   "verdict": "fail",
+   "required": "not pass",
+   "as_required": true
+  },
+  {
+   "test": "gpqa",
+   "variant": "x1.03",
+   "verdict": "pass",
+   "required": "pass",
+   "as_required": true
+  },
+  {
+   "test": "mmlu_pro",
+   "variant": "x1.5 of reference",
+   "verdict": "fail",
+   "required": "not pass",
+   "as_required": true
+  }
+ ]
+}

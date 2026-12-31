@@ -1,0 +1,60 @@
+{
+ "label": "dsv41-1214-own-exl3-m2-2x-tb21x6",
+ "test": "terminal_bench",
+ "dataset": "terminal-bench/terminal-bench-2-1",
+ "agent": "terminus-2",
+ "agent_timeout_multiplier": 6,
+ "llm_call_kwargs": {
+  "llm_call_kwargs": {
+   "max_tokens": 32768,
+   "timeout": 10800
+  }
+ },
+ "accounting": {
+  "expected": 89,
+  "counted": 89,
+  "scored": 89,
+  "solved": 67,
+  "timed_out": 21,
+  "timed_out_passed": 3,
+  "unscored": 0,
+  "errored": 0,
+  "cap_hit": 8,
+  "per_part": {
+   "1": 46,
+   "2": 34,
+   "3": 9
+  },
+  "servers": {
+   "1": "instance A",
+   "2": "instance B",
+   "3": "instance B"
+  },
+  "uncounted_other_part": [
+   "terminal-bench/feal-differential-cryptanalysis (part 1)",
+   "terminal-bench/rstan-to-pystan (part 1)",
+   "terminal-bench/make-mips-interpreter (part 1)",
+   "terminal-bench/password-recovery (part 1)",
+   "terminal-bench/sqlite-db-truncate (part 1)"
+  ]
+ },
+ "parts": {
+  "1": {
+   "job": "dsv41-1214-own-exl3-m2-2x-tb21x6",
+   "server": "instance A (2 DGX Spark)",
+   "tasks": null
+  },
+  "2": {
+   "job": "dsv41-1214-own-exl3-m2-2x-tb21x6-p2",
+   "server": "instance B (2 DGX Spark)",
+   "tasks": 34
+  },
+  "3": {
+   "job": "dsv41-1214-own-exl3-m2-2x-tb21x6-p3",
+   "server": "instance B (2 DGX Spark)",
+   "tasks": 9
+  }
+ },
+ "note": "two server instances, same build (same pack, engine, image and settings); disjoint task lists; each task counted once",
+ "caveat": "Both server instances ran TensorFold's own idle warm_turns (a background prefill of each conversation's next turn, engine default with sessions; yields to live requests by design). Live requests' lane wait: instance B (parts 2, 3) median 0.08 s, max 4.4 s (790 requests); instance A (part 1) median 0.07 s, max 4.6 s (1,169 requests). The background work's own cost was not measured. Client-left requests during the parts (17 on A, 4 on B) equal the agent-time-limit stops (17 in part 1; 3 + 1 in parts 2 and 3)."
+}

@@ -1,0 +1,218 @@
+{
+ "label": "dsv41-1214-own-exl3-m2-2x",
+ "model": "DeepSeek-V4.1-Flash-1214-own-exl3",
+ "suite": "2026.11-2",
+ "tier": "2",
+ "seed": 2026,
+ "request_seed": 2026,
+ "note": "deepseek-ai/DeepSeek-V4.1-Flash-1214 @1589ebaa converted by us to EXL3 (ExLlamaV3 1.7.4 + Engram-wkv patch, mul1; routed experts 2.0/2.5/3.0 b per layer chosen by quantized-context KL, mean 2.725 b; dense, head 6 b; MTP 4 b; indexer wk FP16), TensorFold 40e7ef3d dsv41 TP=2 on 2 DGX Spark, DSpark drafts on (exact gate passed: drafts on = off = concurrent), 1M context, 4 slots; sampling T 1.0 top-p 1.0 (release recommendation) sent per request; reasoning template default; 32K output cap.",
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_tokens": 32768
+ },
+ "concurrency": 4,
+ "tests": {
+  "gpqa": {
+   "status": "success",
+   "task": "inspect_evals/gpqa_diamond",
+   "task_args": {
+    "cot": true,
+    "high_level_domain": null,
+    "subdomain": null,
+    "shuffle_choices": 42
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.9242424242424242,
+     "stderr": 0.01885267023499312
+    }
+   },
+   "started": "2026-12-20T22:25:09+00:00",
+   "completed": "2026-12-21T04:06:22+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-20T22-25-09-00-00_gpqa-diamond_NDkPPU5Up7tWAXBqVGVkas.eval",
+   "request_seed": 2026
+  },
+  "mmlu_pro": {
+   "status": "success",
+   "task": "inspect_evals/mmlu_pro",
+   "task_args": {
+    "subjects": [],
+    "fewshot": 0,
+    "shuffle": false
+   },
+   "metrics": {
+    "choice": {
+     "accuracy": 0.8557142857142858,
+     "stderr": 0.013290382193667575
+    }
+   },
+   "started": "2026-12-21T20:41:05+00:00",
+   "completed": "2026-12-22T00:57:28+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-21T20-41-05-00-00_mmlu-pro_KdrM9D6PgpN8uRZmmuLTpH.eval",
+   "request_seed": 2026,
+   "recovered": {
+    "crashed_log": "2026-12-21T04-06-29-00-00_mmlu-pro_KdrM9D6PgpN8uRZmmuLTpH.eval",
+    "recovered_log": "2026-12-21T04-06-29-00-00_mmlu-pro_KdrM9D6PgpN8uRZmmuLTpH.recovered.eval",
+    "method": "inspect log recover (249 final kept, 4 in-flight cancelled) + inspect eval-retry (451 run); power loss ended the first server boot",
+    "kept": 249,
+    "rerun": 451,
+    "retry_started": "2026-12-21T20:40:59+00:00",
+    "server_boots": 2
+   }
+  },
+  "aime2025": {
+   "status": "success",
+   "task": "inspect_evals/aime2025",
+   "task_args": {},
+   "metrics": {
+    "aime_scorer": {
+     "accuracy": 0.9916666666666667,
+     "stderr": 0.008333333333333331
+    }
+   },
+   "started": "2026-12-22T00:57:34+00:00",
+   "completed": "2026-12-22T04:24:45+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-22T00-57-34-00-00_aime2025_CC2PVkjQuyeZqBgA4WZ9zv.eval",
+   "request_seed": null
+  },
+  "ifeval": {
+   "status": "success",
+   "task": "inspect_evals/ifeval",
+   "task_args": {},
+   "metrics": {
+    "instruction_following": {
+     "prompt_strict_acc": 0.955637707948244,
+     "prompt_strict_stderr": 0.008860469753418386,
+     "prompt_loose_acc": 0.966728280961183,
+     "prompt_loose_stderr": 0.007717789905173993,
+     "inst_strict_acc": 0.9700239808153477,
+     "inst_strict_stderr": 0.006024819423667444,
+     "inst_loose_acc": 0.9784172661870504,
+     "inst_loose_stderr": 0.004965409500955313,
+     "final_acc": 0.9677018089779563,
+     "final_stderr": 0.01192778465662763
+    }
+   },
+   "started": "2026-12-22T04:24:50+00:00",
+   "completed": "2026-12-22T09:38:52+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-22T04-24-50-00-00_ifeval_G89pY5QvYcAkFWL4hStJwy.eval",
+   "request_seed": 2026
+  },
+  "livebench_coding": {
+   "status": "success",
+   "task": "inspect_evals/livebench",
+   "task_args": {
+    "livebench_release_date": "date",
+    "category": "coding"
+   },
+   "metrics": {
+    "decide_scorer": {
+     "coding": 0.8203125,
+     "livebench": 0.8203125
+    }
+   },
+   "started": "2026-12-22T09:38:58+00:00",
+   "completed": "2026-12-22T11:08:14+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-22T09-38-58-00-00_livebench_krxuqUomDcZMDAW7KMpbEq.eval",
+   "request_seed": 2026
+  },
+  "bfcl_multi_turn": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "multi_turn_base",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.74,
+     "stderr": 0.0440844002276808,
+     "multi_turn_base_acc": 0.74,
+     "all": 0.74,
+     "multi_turn_base_sterr": 0.0440844002276808,
+     "all2": 0.0440844002276808
+    }
+   },
+   "started": "2026-12-22T11:08:24+00:00",
+   "completed": "2026-12-22T12:31:12+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-22T11-08-24-00-00_bfcl_L4DTBcA3WS37jwLa2jTVsB.eval",
+   "request_seed": 2026
+  },
+  "bfcl_live": {
+   "status": "success",
+   "task": "inspect_evals/bfcl",
+   "task_args": {
+    "categories": "live_multiple",
+    "snapshot_id": null
+   },
+   "metrics": {
+    "bfcl_scorer": {
+     "accuracy": 0.755,
+     "stderr": 0.03048807329211419,
+     "live_multiple_acc": 0.755,
+     "all": 0.755,
+     "live_multiple_sterr": 0.03048807329211419,
+     "all2": 0.03048807329211419
+    }
+   },
+   "started": "2026-12-22T12:31:19+00:00",
+   "completed": "2026-12-22T12:47:14+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289",
+    "inspect_evals": "0.28.1.dev12+g50b8b19c3"
+   },
+   "log": "2026-12-22T12-31-19-00-00_bfcl_Pdho2TP84WcGC2ugU4ekQD.eval",
+   "request_seed": 2026
+  },
+  "ruler": {
+   "status": "success",
+   "task": "ruler",
+   "task_args": {
+    "lengths": [
+     "32768",
+     "131072"
+    ],
+    "per_task": 8,
+    "seed": 2026
+   },
+   "metrics": {
+    "string_match_all": {
+     "mean": 1.0,
+     "stderr": 0.0
+    }
+   },
+   "started": "2026-12-22T12:47:19+00:00",
+   "completed": "2026-12-22T14:13:00+00:00",
+   "inspect": {
+    "inspect_ai": "0.3.289"
+   },
+   "log": "2026-12-22T12-47-19-00-00_ruler_D7MQc8ySMDnezasXJvHq2s.eval",
+   "request_seed": 2026
+  }
+ }
+}

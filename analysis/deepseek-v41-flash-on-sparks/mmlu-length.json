@@ -1,0 +1,127 @@
+{
+ "items": 700,
+ "mix_mean": 1335.847142857143,
+ "release_mean": 1160.6942857142858,
+ "diff": 175.1528571428571,
+ "diff_reasoning": 170.21857142857152,
+ "diff_answer": 4.934285714285707,
+ "reasoning_share": 0.9718286884109398,
+ "ci95": {
+  "diff": [
+   73.91571428571429,
+   286.34714285714284
+  ],
+  "reasoning": [
+   69.31142857142858,
+   281.68
+  ],
+  "answer": [
+   2.9971428571428573,
+   6.9071428571428575
+  ]
+ },
+ "median_paired_diff": 13.0,
+ "mix_longer": 423,
+ "mix_shorter": 271,
+ "equal": 6,
+ "top10_share": 0.63581198463383,
+ "top10_release_right_mix_wrong": 5,
+ "by_outcome": {
+  "both right": {
+   "items": 586,
+   "release_mean": 759.1006825938566,
+   "mix_mean": 834.6672354948805,
+   "share_of_net_extra": 0.3611702431345682
+  },
+  "only mix wrong": {
+   "items": 21,
+   "release_mean": 2304.4285714285716,
+   "mix_mean": 4439.285714285715,
+   "share_of_net_extra": 0.3656561207761384
+  },
+  "only release wrong": {
+   "items": 13,
+   "release_mean": 4555.307692307692,
+   "mix_mean": 4691.307692307692,
+   "share_of_net_extra": 0.014420057582356635
+  },
+  "both wrong": {
+   "items": 80,
+   "release_mean": 3250.5125,
+   "mix_mean": 3647.075,
+   "share_of_net_extra": 0.2587535785069368
+  }
+ },
+ "by_subject": {
+  "law": {
+   "items": 67,
+   "diff_per_reply": 602.4626865671639,
+   "share_of_net_extra": 0.3292226381854217
+  },
+  "engineering": {
+   "items": 53,
+   "diff_per_reply": 455.6981132075475,
+   "share_of_net_extra": 0.1969871214530981
+  },
+  "other": {
+   "items": 55,
+   "diff_per_reply": 158.5454545454545,
+   "share_of_net_extra": 0.07112155097180423
+  },
+  "chemistry": {
+   "items": 69,
+   "diff_per_reply": 120.49275362318826,
+   "share_of_net_extra": 0.06781015765820875
+  },
+  "health": {
+   "items": 47,
+   "diff_per_reply": 156.3404255319149,
+   "share_of_net_extra": 0.059931325291378144
+  },
+  "philosophy": {
+   "items": 23,
+   "diff_per_reply": 313.0869565217391,
+   "share_of_net_extra": 0.05873237253990392
+  },
+  "economics": {
+   "items": 44,
+   "diff_per_reply": 156.25,
+   "share_of_net_extra": 0.05607347051962775
+  },
+  "computer science": {
+   "items": 34,
+   "diff_per_reply": 193.97058823529414,
+   "share_of_net_extra": 0.053789750993010185
+  },
+  "math": {
+   "items": 84,
+   "diff_per_reply": 69.11904761904759,
+   "share_of_net_extra": 0.04735455561264854
+  },
+  "biology": {
+   "items": 44,
+   "diff_per_reply": 122.59090909090907,
+   "share_of_net_extra": 0.04399422545205412
+  },
+  "psychology": {
+   "items": 43,
+   "diff_per_reply": 109.11627906976747,
+   "share_of_net_extra": 0.03826861435317722
+  },
+  "business": {
+   "items": 48,
+   "diff_per_reply": 17.875,
+   "share_of_net_extra": 0.006997969120849544
+  },
+  "history": {
+   "items": 19,
+   "diff_per_reply": -78.78947368421063,
+   "share_of_net_extra": -0.01220974332623749
+  },
+  "physics": {
+   "items": 70,
+   "diff_per_reply": -31.657142857142844,
+   "share_of_net_extra": -0.018074008824944744
+  }
+ }
+}

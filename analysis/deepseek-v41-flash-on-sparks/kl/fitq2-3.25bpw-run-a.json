@@ -1,0 +1,329 @@
+{
+ "label": "base",
+ "model": "AdrienBrault/DeepSeek-V4.1-Flash-1214-FITQ2-3.25bpw @22e72506, decoded to FP16",
+ "swaps": {},
+ "kl": 0.022681692615151405,
+ "top1": 0.9663649201393127,
+ "ppl_ref": 2.0865464210510254,
+ "ppl_model": 2.0918476581573486,
+ "positions": 15133,
+ "categories": {
+  "wiki": {
+   "kl": 0.032264022946726555,
+   "top1": 0.9495196222113662,
+   "positions": 6141
+  },
+  "cmu": {
+   "kl": 0.016889717394085395,
+   "top1": 0.9758996906041362,
+   "positions": 6141
+  },
+  "clp": {
+   "kl": 0.013550770081830829,
+   "top1": 0.9863214460185638,
+   "positions": 2047
+  },
+  "chat": {
+   "kl": 0.016978263892048033,
+   "top1": 0.9713930348258707,
+   "positions": 804
+  }
+ },
+ "windows": [
+  {
+   "window": "wiki4",
+   "kl": 0.029506970337092965,
+   "top1": 0.9462628236443575,
+   "ppl_ref": 3.5294103622436523,
+   "ppl_model": 3.492076873779297,
+   "positions": 2047
+  },
+  {
+   "window": "wiki5",
+   "kl": 0.03776531669065087,
+   "top1": 0.9531021006350757,
+   "ppl_ref": 2.3921477794647217,
+   "ppl_model": 2.4493513107299805,
+   "positions": 2047
+  },
+  {
+   "window": "wiki6",
+   "kl": 0.029519781812435836,
+   "top1": 0.9491939423546654,
+   "ppl_ref": 2.456129789352417,
+   "ppl_model": 2.439675807952881,
+   "positions": 2047
+  },
+  {
+   "window": "cmu0",
+   "kl": 0.023008707737887726,
+   "top1": 0.9765510503175379,
+   "ppl_ref": 2.058295965194702,
+   "ppl_model": 2.071950674057007,
+   "positions": 2047
+  },
+  {
+   "window": "cmu1",
+   "kl": 0.012396290847366475,
+   "top1": 0.9765510503175379,
+   "ppl_ref": 1.7767188549041748,
+   "ppl_model": 1.775429368019104,
+   "positions": 2047
+  },
+  {
+   "window": "cmu2",
+   "kl": 0.015264153597001978,
+   "top1": 0.9745969711773327,
+   "ppl_ref": 2.0221714973449707,
+   "ppl_model": 2.0261917114257812,
+   "positions": 2047
+  },
+  {
+   "window": "clp0",
+   "kl": 0.013550770081830829,
+   "top1": 0.9863214460185638,
+   "ppl_ref": 1.276572823524475,
+   "ppl_model": 1.278764009475708,
+   "positions": 2047
+  },
+  {
+   "window": "chat4",
+   "kl": 0.006810009479522705,
+   "top1": 0.9883720930232558,
+   "ppl_ref": 1.6044038534164429,
+   "ppl_model": 1.6163653135299683,
+   "positions": 172
+  },
+  {
+   "window": "chat5",
+   "kl": 0.02595283594696364,
+   "top1": 0.9581881533101045,
+   "ppl_ref": 1.518315315246582,
+   "ppl_model": 1.528894305229187,
+   "positions": 287
+  },
+  {
+   "window": "chat6",
+   "kl": 0.01642526745365845,
+   "top1": 0.9747292418772563,
+   "ppl_ref": 1.2674012184143066,
+   "ppl_model": 1.284749984741211,
+   "positions": 277
+  },
+  {
+   "window": "chat7",
+   "kl": 0.007072640254217035,
+   "top1": 0.9705882352941176,
+   "ppl_ref": 2.482989549636841,
+   "ppl_model": 2.4428250789642334,
+   "positions": 68
+  }
+ ],
+ "stats": [
+  {
+   "layer": 0,
+   "max_abs_state": 8.309615135192871,
+   "nonfinite": 0
+  },
+  {
+   "layer": 1,
+   "max_abs_state": 49.199214935302734,
+   "nonfinite": 0
+  },
+  {
+   "layer": 2,
+   "max_abs_state": 48.518367767333984,
+   "nonfinite": 0
+  },
+  {
+   "layer": 3,
+   "max_abs_state": 52.918006896972656,
+   "nonfinite": 0
+  },
+  {
+   "layer": 4,
+   "max_abs_state": 52.89975357055664,
+   "nonfinite": 0
+  },
+  {
+   "layer": 5,
+   "max_abs_state": 66.30162048339844,
+   "nonfinite": 0
+  },
+  {
+   "layer": 6,
+   "max_abs_state": 66.25538635253906,
+   "nonfinite": 0
+  },
+  {
+   "layer": 7,
+   "max_abs_state": 66.22162628173828,
+   "nonfinite": 0
+  },
+  {
+   "layer": 8,
+   "max_abs_state": 249.5259246826172,
+   "nonfinite": 0
+  },
+  {
+   "layer": 9,
+   "max_abs_state": 249.32435607910156,
+   "nonfinite": 0
+  },
+  {
+   "layer": 10,
+   "max_abs_state": 1038.828125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 11,
+   "max_abs_state": 1039.262939453125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 12,
+   "max_abs_state": 1039.2371826171875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 13,
+   "max_abs_state": 1039.5716552734375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 14,
+   "max_abs_state": 1303.048583984375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 15,
+   "max_abs_state": 10112.228515625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 16,
+   "max_abs_state": 10916.2724609375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 17,
+   "max_abs_state": 11147.732421875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 18,
+   "max_abs_state": 11516.4951171875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 19,
+   "max_abs_state": 11813.462890625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 20,
+   "max_abs_state": 41044.54296875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 21,
+   "max_abs_state": 46430.0625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 22,
+   "max_abs_state": 67051.3046875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 23,
+   "max_abs_state": 93785.1171875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 24,
+   "max_abs_state": 116605.671875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 25,
+   "max_abs_state": 138146.40625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 26,
+   "max_abs_state": 153278.625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 27,
+   "max_abs_state": 159896.1875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 28,
+   "max_abs_state": 195387.859375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 29,
+   "max_abs_state": 211568.140625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 30,
+   "max_abs_state": 213554.5,
+   "nonfinite": 0
+  },
+  {
+   "layer": 31,
+   "max_abs_state": 218074.171875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 32,
+   "max_abs_state": 218060.921875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 33,
+   "max_abs_state": 219775.125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 34,
+   "max_abs_state": 220727.953125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 35,
+   "max_abs_state": 220207.71875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 36,
+   "max_abs_state": 235576.328125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 37,
+   "max_abs_state": 234388.140625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 38,
+   "max_abs_state": 234961.28125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 39,
+   "max_abs_state": 234492.875,
+   "nonfinite": 0
+  }
+ ],
+ "nonfinite": 0,
+ "skip": [],
+ "kl_sha": "3e9d4a8808af072f65c2b59fe6456e4e17d7158d949b55453b66e3e2a5ab5fa3",
+ "windows_file": "held-out set (H)",
+ "wall_s": 3292.7
+}

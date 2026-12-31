@@ -1,0 +1,74 @@
+{
+ "gpqa": {
+  "items": 198,
+  "mix": 0.9242424242424242,
+  "release": 0.9141414141414141,
+  "only_mix": 3,
+  "only_release": 1,
+  "p_mcnemar": 0.625
+ },
+ "mmlu_pro": {
+  "items": 700,
+  "mix": 0.8557142857142858,
+  "release": 0.8671428571428571,
+  "only_mix": 13,
+  "only_release": 21,
+  "p_mcnemar": 0.22948101302608848
+ },
+ "aime2025": {
+  "items": 120,
+  "mix": 0.9916666666666667,
+  "release": 0.9916666666666667,
+  "only_mix": 1,
+  "only_release": 1,
+  "p_mcnemar": 1.0
+ },
+ "ifeval": {
+  "items": 541,
+  "mix": 0.955637707948244,
+  "release": 0.9463955637707948,
+  "only_mix": 13,
+  "only_release": 8,
+  "p_mcnemar": 0.38331031799316406
+ },
+ "livebench_coding": {
+  "items": 128,
+  "mix": 0.8203125,
+  "release": 0.796875,
+  "only_mix": 5,
+  "only_release": 2,
+  "p_mcnemar": 0.453125
+ },
+ "bfcl_multi_turn": {
+  "items": 100,
+  "mix": 0.74,
+  "release": 0.77,
+  "only_mix": 4,
+  "only_release": 7,
+  "p_mcnemar": 0.548828125
+ },
+ "bfcl_live": {
+  "items": 200,
+  "mix": 0.755,
+  "release": 0.78,
+  "only_mix": 6,
+  "only_release": 11,
+  "p_mcnemar": 0.332305908203125
+ },
+ "ruler": {
+  "items": 80,
+  "mix": 1.0,
+  "release": 1.0,
+  "only_mix": 0,
+  "only_release": 0,
+  "p_mcnemar": 1.0
+ },
+ "terminal_bench": {
+  "items": 89,
+  "mix": 0.7528089887640449,
+  "release": 0.6629213483146067,
+  "only_mix": 8,
+  "only_release": 0,
+  "p_mcnemar": 0.0078125
+ }
+}

@@ -1,0 +1,9 @@
+{"id": "terminal-bench/cancel-async-tasks", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 21494, "input_tokens": 22585, "seconds": null, "limit": null}
+{"id": "terminal-bench/feal-differential-cryptanalysis", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 35461, "input_tokens": 77609, "seconds": null, "limit": null}
+{"id": "terminal-bench/financial-document-processor", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 77483, "input_tokens": 869528, "seconds": null, "limit": null}
+{"id": "terminal-bench/install-windows-3.11", "epoch": 1, "score": 0.0, "error": false, "output_tokens": 378500, "input_tokens": 13066784, "seconds": null, "limit": null}
+{"id": "terminal-bench/make-mips-interpreter", "epoch": 1, "score": 0.0, "error": true, "output_tokens": 135187, "input_tokens": 1140159, "seconds": null, "limit": "AgentTimeoutError"}
+{"id": "terminal-bench/password-recovery", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 11370, "input_tokens": 103709, "seconds": null, "limit": null}
+{"id": "terminal-bench/query-optimize", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 39500, "input_tokens": 232038, "seconds": null, "limit": null}
+{"id": "terminal-bench/rstan-to-pystan", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 38715, "input_tokens": 461781, "seconds": null, "limit": null}
+{"id": "terminal-bench/sqlite-db-truncate", "epoch": 1, "score": 1.0, "error": false, "output_tokens": 20348, "input_tokens": 43275, "seconds": null, "limit": null}

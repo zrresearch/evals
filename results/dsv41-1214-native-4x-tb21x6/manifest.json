@@ -1,0 +1,38 @@
+{
+ "label": "dsv41-1214-native-4x-tb21x6",
+ "test": "terminal_bench",
+ "dataset": "terminal-bench/terminal-bench-2-1",
+ "agent": "terminus-2",
+ "agent_timeout_multiplier": 6,
+ "llm_call_kwargs": {
+  "llm_call_kwargs": {
+   "max_tokens": 32768,
+   "timeout": 10800
+  }
+ },
+ "accounting": {
+  "expected": 89,
+  "counted": 89,
+  "scored": 89,
+  "solved": 59,
+  "timed_out": 23,
+  "timed_out_passed": 2,
+  "unscored": 0,
+  "errored": 0,
+  "cap_hit": 6,
+  "exception_types": {
+   "AgentTimeoutError": 23
+  },
+  "per_part": {
+   "B1": 89
+  }
+ },
+ "parts": {
+  "B1": {
+   "job": "dsv41-1214-native-4x-tb21x6-pb1",
+   "server": "instance B (4 DGX Spark, native build)",
+   "tasks": 89
+  }
+ },
+ "note": "native 4x build; all 89 tasks ran on instance B (same build as instance A); instance A ran no TB part"
+}

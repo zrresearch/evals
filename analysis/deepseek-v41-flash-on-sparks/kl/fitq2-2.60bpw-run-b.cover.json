@@ -1,0 +1,23 @@
+{
+ "pack": "P260",
+ "weights_sha256": "be3e52ae23ef080c43b9bcc6b641ebbe1f7c7f68e2867275b9cb91bc7e7ee4cd",
+ "view_keys": 46415,
+ "covered": 46415,
+ "hidden_scales": 46410,
+ "served": 46415,
+ "unserved_count": 0,
+ "unserved": [],
+ "vm_not_in_release": [],
+ "pack_matrix_records_mapped": 31055,
+ "pack_records_served": 31055,
+ "release_quantized_from_release": [],
+ "late_redecode": [],
+ "decoder": {
+  "groups": 42,
+  "weights": 551742537728,
+  "t_wait": 2690.260945081711,
+  "t_fetch": 6718.3483736515045,
+  "t_decode": 130459.346326828,
+  "redecoded": 0
+ }
+}

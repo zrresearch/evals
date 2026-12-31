@@ -1,0 +1,329 @@
+{
+ "label": "base",
+ "model": "our EXL3 mix (2.725 bits a routed weight)",
+ "swaps": {},
+ "kl": 0.0367140918970108,
+ "top1": 0.9516949653625488,
+ "ppl_ref": 2.0865464210510254,
+ "ppl_model": 2.1252572536468506,
+ "positions": 15133,
+ "categories": {
+  "wiki": {
+   "kl": 0.04838457031448779,
+   "top1": 0.9360039081582804,
+   "positions": 6141
+  },
+  "cmu": {
+   "kl": 0.030468998679779306,
+   "top1": 0.9570102589154861,
+   "positions": 6141
+  },
+  "clp": {
+   "kl": 0.020197488706054836,
+   "top1": 0.9819247679531021,
+   "positions": 2047
+  },
+  "chat": {
+   "kl": 0.03732630995968681,
+   "top1": 0.9539800995024875,
+   "positions": 804
+  }
+ },
+ "windows": [
+  {
+   "window": "wiki4",
+   "kl": 0.042673932323819205,
+   "top1": 0.9408891060087934,
+   "ppl_ref": 3.5294103622436523,
+   "ppl_model": 3.585477590560913,
+   "positions": 2047
+  },
+  {
+   "window": "wiki5",
+   "kl": 0.055612340926192244,
+   "top1": 0.9330727894479727,
+   "ppl_ref": 2.3921477794647217,
+   "ppl_model": 2.477236032485962,
+   "positions": 2047
+  },
+  {
+   "window": "wiki6",
+   "kl": 0.046867437693451926,
+   "top1": 0.9340498290180752,
+   "ppl_ref": 2.456129789352417,
+   "ppl_model": 2.532256603240967,
+   "positions": 2047
+  },
+  {
+   "window": "cmu0",
+   "kl": 0.04690527857718493,
+   "top1": 0.9526135808500245,
+   "ppl_ref": 2.058295965194702,
+   "ppl_model": 2.0970211029052734,
+   "positions": 2047
+  },
+  {
+   "window": "cmu1",
+   "kl": 0.022033177414462226,
+   "top1": 0.9565217391304348,
+   "ppl_ref": 1.7767188549041748,
+   "ppl_model": 1.795936942100525,
+   "positions": 2047
+  },
+  {
+   "window": "cmu2",
+   "kl": 0.02246854004769076,
+   "top1": 0.961895456765999,
+   "ppl_ref": 2.0221714973449707,
+   "ppl_model": 2.019202470779419,
+   "positions": 2047
+  },
+  {
+   "window": "clp0",
+   "kl": 0.020197488706054836,
+   "top1": 0.9819247679531021,
+   "ppl_ref": 1.276572823524475,
+   "ppl_model": 1.2922831773757935,
+   "positions": 2047
+  },
+  {
+   "window": "chat4",
+   "kl": 0.01763251493143481,
+   "top1": 0.9709302325581395,
+   "ppl_ref": 1.6044038534164429,
+   "ppl_model": 1.6351085901260376,
+   "positions": 172
+  },
+  {
+   "window": "chat5",
+   "kl": 0.06173975708592644,
+   "top1": 0.9303135888501742,
+   "ppl_ref": 1.518315315246582,
+   "ppl_model": 1.6205767393112183,
+   "positions": 287
+  },
+  {
+   "window": "chat6",
+   "kl": 0.029907444323873694,
+   "top1": 0.9602888086642599,
+   "ppl_ref": 1.2674012184143066,
+   "ppl_model": 1.3067933320999146,
+   "positions": 277
+  },
+  {
+   "window": "chat7",
+   "kl": 0.014321886441286872,
+   "top1": 0.9852941176470589,
+   "ppl_ref": 2.482989549636841,
+   "ppl_model": 2.4553475379943848,
+   "positions": 68
+  }
+ ],
+ "stats": [
+  {
+   "layer": 0,
+   "max_abs_state": 8.095905303955078,
+   "nonfinite": 0
+  },
+  {
+   "layer": 1,
+   "max_abs_state": 48.962337493896484,
+   "nonfinite": 0
+  },
+  {
+   "layer": 2,
+   "max_abs_state": 48.27654266357422,
+   "nonfinite": 0
+  },
+  {
+   "layer": 3,
+   "max_abs_state": 51.97511672973633,
+   "nonfinite": 0
+  },
+  {
+   "layer": 4,
+   "max_abs_state": 51.95564270019531,
+   "nonfinite": 0
+  },
+  {
+   "layer": 5,
+   "max_abs_state": 66.12863159179688,
+   "nonfinite": 0
+  },
+  {
+   "layer": 6,
+   "max_abs_state": 66.07810974121094,
+   "nonfinite": 0
+  },
+  {
+   "layer": 7,
+   "max_abs_state": 66.04373168945312,
+   "nonfinite": 0
+  },
+  {
+   "layer": 8,
+   "max_abs_state": 243.84237670898438,
+   "nonfinite": 0
+  },
+  {
+   "layer": 9,
+   "max_abs_state": 243.63922119140625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 10,
+   "max_abs_state": 1016.4060668945312,
+   "nonfinite": 0
+  },
+  {
+   "layer": 11,
+   "max_abs_state": 1016.8469848632812,
+   "nonfinite": 0
+  },
+  {
+   "layer": 12,
+   "max_abs_state": 1016.8206787109375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 13,
+   "max_abs_state": 1017.1310424804688,
+   "nonfinite": 0
+  },
+  {
+   "layer": 14,
+   "max_abs_state": 1276.24755859375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 15,
+   "max_abs_state": 9982.4765625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 16,
+   "max_abs_state": 10787.41796875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 17,
+   "max_abs_state": 11013.6455078125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 18,
+   "max_abs_state": 11378.0810546875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 19,
+   "max_abs_state": 11673.5673828125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 20,
+   "max_abs_state": 40826.62109375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 21,
+   "max_abs_state": 46235.21484375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 22,
+   "max_abs_state": 66713.015625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 23,
+   "max_abs_state": 93081.234375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 24,
+   "max_abs_state": 115122.28125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 25,
+   "max_abs_state": 136405.84375,
+   "nonfinite": 0
+  },
+  {
+   "layer": 26,
+   "max_abs_state": 151787.0,
+   "nonfinite": 0
+  },
+  {
+   "layer": 27,
+   "max_abs_state": 157619.90625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 28,
+   "max_abs_state": 193557.6875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 29,
+   "max_abs_state": 209810.015625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 30,
+   "max_abs_state": 211777.1875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 31,
+   "max_abs_state": 216363.765625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 32,
+   "max_abs_state": 216352.53125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 33,
+   "max_abs_state": 218310.203125,
+   "nonfinite": 0
+  },
+  {
+   "layer": 34,
+   "max_abs_state": 219242.40625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 35,
+   "max_abs_state": 218685.046875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 36,
+   "max_abs_state": 233895.5625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 37,
+   "max_abs_state": 232711.890625,
+   "nonfinite": 0
+  },
+  {
+   "layer": 38,
+   "max_abs_state": 233267.71875,
+   "nonfinite": 0
+  },
+  {
+   "layer": 39,
+   "max_abs_state": 232827.84375,
+   "nonfinite": 0
+  }
+ ],
+ "nonfinite": 0,
+ "skip": [],
+ "kl_sha": "58633bb04b6b6cc610820f44d666db3ed3dbc9f69b2747150db7c5020fa511ab",
+ "windows_file": "held-out set (H)",
+ "wall_s": 510.5
+}
